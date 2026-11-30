@@ -42,6 +42,14 @@ if (!$isExplicitBlackPage) {
 $useWhiteLogo = !$isExplicitBlackPage
     && (in_array($currentPage, $whiteLogoPages, true)
         || in_array($currentScript, $whiteLogoScriptPaths, true));
+// Pages with a light top section: keep the Enquiry button text dark (as on the blog) so it stays visible.
+$darkEnquiryButtonPages = [
+    'seo.php',
+    'ppc.php',
+    'digital-marketing.php',
+    'social-media-marketing.php',
+];
+$useWhiteEnquiryButton = $useWhiteLogo && !in_array($currentPage, $darkEnquiryButtonPages, true);
 $normalHeaderLogo = $useWhiteLogo ? 'assets/images/new/logo.png' : 'assets/images/new/logo-black.png';
 $stickyHeaderLogo = 'assets/images/new/logo-black.png';
 $logoAssetVersion = max((int) @filemtime(__DIR__ . '/assets/images/new/logo.png'), (int) @filemtime(__DIR__ . '/assets/images/new/logo-black.png'));
@@ -52,7 +60,7 @@ $offcanvasLogoUrl = 'assets/images/new/logo.png?v=' . $logoAssetVersion;
 ?>
 
 <style>
-    <?php if ($useWhiteLogo): ?>.vs-header4 .btn-box .ibt-btn {
+    <?php if ($useWhiteEnquiryButton): ?>.vs-header4 .btn-box .ibt-btn {
         color: #ffffff !important;
     }
 

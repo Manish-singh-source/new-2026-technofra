@@ -1,83 +1,72 @@
 <?php
-$pageTitle = 'PPC Company in Mumbai | PPC Services | Technofra';
-$metaDescription = 'Technofra is a PPC company in Mumbai offering Google Ads, Meta Ads and pay per click services focused on leads, clear reporting and ROI.';
-$metaKeywords = ''; // meta keywords tag intentionally not output (search engines ignore it)
-$bodyClass = 'hero-video-page';
-$ogImage = 'https://technofra.com/assets/images/new/best-digital-marketing-agency-in-mumbai-team.webp'; // TODO: replace with a 1200x630 image for this page when ready
+$pageTitle = 'Social Media Marketing Agency in Mumbai | Technofra';
+$metaDescription = 'Technofra is a social media marketing agency in Mumbai offering social media marketing services, strategy, content and ads that turn followers into leads.';
+$metaKeywords = '';
+$ogImage = 'https://technofra.com/assets/images/new/best-digital-marketing-agency-in-mumbai-team.webp';
 
 // FAQ content: rendered in the accordion AND reused for FAQPage structured data so they always match
-// [question, plain answer (used in schema), optional HTML answer with links]
-$pgFaqs = [
-    ['What does a PPC company do?',
-     'A PPC company plans, launches, manages and reports on pay per click advertising. That includes keyword research, ad creation, bidding, tracking and regular optimization on platforms like Google, Microsoft and Meta.'],
-    ['How is a PPC agency different from a PPC company?',
-     'The two names are often used the same way. We think of ourselves as a PPC company because we handle the full cycle, from strategy and setup to tracking and reporting. Some agencies focus only on setup or only on creative work.'],
-    ['How long does it take to see results from PPC?',
-     'Some clicks and leads can arrive within days. Most accounts need a few weeks of testing before costs become steady. We explain the timeline before you spend, so there are no surprises.'],
-    ['Which platforms do you manage?',
-     'We manage Google Ads, Microsoft Ads and Meta, which includes Facebook and Instagram. We can advise on other platforms if they suit your audience better.'],
-    ['Do you offer Google Ads management services and Meta Ads management?',
-     'Yes. Some businesses need both. Search ads capture people who are already looking, while Meta ads help you reach people who don\'t know they need you yet.'],
-    ['How do you measure PPC success?',
-     'We track click-through rate, conversion rate, cost per acquisition and return on ad spend. Where possible, we also check lead quality, because a cheap lead that never buys isn\'t a win.'],
-    ['Will I receive regular reports?',
-     'Yes. You get scheduled reports covering spend, results and the changes we made. If something in the report is unclear, you can ask us directly.'],
-    ['Can PPC work for any business?',
-     'Most businesses can benefit from PPC, but the right approach depends on your industry, your margins and your website. If a business is better off fixing its site first, we\'ll say so.'],
-    ['How much do your PPC services cost?',
-     'Pricing depends on the scope of work, your monthly ad spend and the platforms you use. We give a custom quote after a short call about your goals. Contact us to get started.'],
-    ['What budget do I need to start PPC?',
-     'There is no single minimum. The right starting budget depends on your industry, the cost per click in your market, and what a lead or sale is worth to you. We discuss how much you can comfortably spend each month, then plan a budget small enough to learn from and flexible enough to grow when the numbers support it.'],
-    ['Do you guarantee leads or ROI?',
-     'No. Results depend on your market, competition, offer, website and budget, so nobody can honestly promise exact leads or returns. What we do commit to is careful budget monitoring, proper conversion tracking, ongoing testing and honest reports, so you can see what your spend is doing and decide with real data.'],
-    ['Who owns the ad account?',
-     'You do. Your ad accounts should be in your name, with us given access to manage them. That way you keep your campaign history, audiences and data if we ever stop working together. We\'re happy to walk you through the setup and show you how to view your own account at any time.'],
+$smFaqs = [
+    ['How much do social media marketing services cost in Mumbai?',
+     'It depends on how many platforms you need, how many posts and reels go out each month, whether video shoots are involved, and your ad budget. Most small businesses start with one or two platforms and grow from there. We price our social media marketing services as a fixed monthly quote, shared after a short call, so you know the cost before anything starts.'],
+    ['How long does social media marketing take to show results?',
+     'Paid ads can bring in leads within the first couple of weeks. Organic growth takes longer, and most brands see steady engagement and enquiries after about three months of consistent posting. We set realistic targets for the first 90 days so you can judge progress against them.'],
+    ['Which social media platforms should my business be on?',
+     'Go where your customers already spend time. For most consumer brands that means Instagram and Facebook, with YouTube for longer video. B2B companies usually get more out of LinkedIn. We\'d rather do two platforms well than five badly, and we\'ll recommend the right mix during your strategy session.'],
+    ['What is included in your Social Media Strategy and Planning?',
+     'You get an audit of your current pages, audience and competitor research, platform selection, content pillars, tone of voice, a posting schedule, campaign ideas for the next 90 days and the KPIs we\'ll report on. It all comes as a written plan you can refer back to.'],
+    ['How do I pick from the best social media marketing companies in Mumbai?',
+     'Ask for case studies with real numbers from businesses like yours. Find out who will actually handle your account, check whether content is made in-house, and read the contract for lock-in periods and account ownership. A good social media marketing agency will answer all of this without hesitation.'],
+    ['Do you run paid ads as well as organic content?',
+     'Yes. We manage Meta and LinkedIn ad campaigns alongside your organic posts, and our PPC team can add Google Ads when search makes sense for your business. We\'ll explain upfront how your ad spend and our management fee are split.'],
+    ['How often will you post on my pages?',
+     'We agree on a schedule at the start, based on your goals and budget. Consistency matters more than volume: three strong posts a week beat a daily post nobody remembers. You see the calendar in advance, so nothing goes live without your approval.'],
+    ['How do you measure the success of social media marketing?',
+     'We track reach and engagement, but the numbers we focus on are the ones tied to your business: enquiries, website visits, sales, cost per lead and return on ad spend. You\'ll see all of it in a monthly report, with a short note on what we\'re changing next.'],
+    ['Why hire a social media marketing agency instead of a freelancer?',
+     'One person rarely covers strategy, design, copy, video, ads and analytics equally well. An agency gives you a full team, often for less than building one yourself, plus experience from running campaigns across many brands. You also don\'t lose momentum when someone goes on leave or moves on.'],
+    ['Where is Technofra located?',
+     'Technofra\'s office is at Office No. 501, 5th Floor, Ghanshyam Enclave, New Link Road, Kandivali (West), Mumbai 400067. We\'re happy to meet Mumbai clients in person or work with you over video calls.'],
 ];
 
-// Areas shown in the local section. Edit this list to match the places you really serve.
-$pgAreas = ['Kandivali', 'Borivali', 'Malad', 'Goregaon', 'Andheri', 'Powai'];
-
-// Real proof (case studies / results). Leave empty and the section stays hidden. Fill in REAL figures only, e.g.:
-// $pgProof = [['metric' => 'Real figure', 'title' => 'Client or project', 'text' => 'What was done and what changed']];
-
-$pgProof = [];
-
-$pgServices = ['Google Search Ads', 'Display and Remarketing Ads', 'Meta Ads Management', 'Microsoft Ads Management', 'LinkedIn Ads Management', 'Shopping and Ecommerce Ads', 'Landing Page Optimization', 'Conversion Tracking and Reporting', 'Google Ads Management Services', 'PPC Management Services'];
-$pgFaqEntities = [];
-foreach ($pgFaqs as $pgF) {
-    $pgFaqEntities[] = ['@type' => 'Question', 'name' => $pgF[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $pgF[1]]];
+$smServices = ['Content Calendars and Campaign Planning', 'Creative Post Design', 'Instagram and Facebook Marketing', 'LinkedIn Brand Marketing', 'Reels and Short Video Content', 'Paid Social Ads', 'Analytics and Reporting'];
+$smFaqEntities = [];
+foreach ($smFaqs as $smFaq) {
+    $smFaqEntities[] = ['@type' => 'Question', 'name' => $smFaq[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $smFaq[1]]];
 }
-$pgOffers = [];
-foreach ($pgServices as $pgS) {
-    $pgOffers[] = ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => $pgS]];
+$smOffers = [];
+foreach ($smServices as $smName) {
+    $smOffers[] = ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => $smName]];
 }
-$pgUrl = 'https://technofra.com/ppc';
-$pgSchema = [
+$smOrg = ['@type' => 'ProfessionalService', '@id' => 'https://technofra.com/#organization', 'name' => 'Technofra', 'url' => 'https://technofra.com', 'logo' => 'https://technofra.com/assets/images/new/logo.png', 'image' => $ogImage, 'telephone' => '+918080803374', 'email' => 'info@technofra.com',
+    'address' => ['@type' => 'PostalAddress', 'streetAddress' => 'Office No. 501, 5th Floor, Ghanshyam Enclave, New Link Road, Kandivali (West)', 'addressLocality' => 'Mumbai', 'addressRegion' => 'Maharashtra', 'postalCode' => '400067', 'addressCountry' => 'IN'],
+    'areaServed' => ['@type' => 'City', 'name' => 'Mumbai'],
+    'sameAs' => ['https://www.facebook.com/technofra/', 'https://x.com/Technofra_', 'https://www.linkedin.com/company/technofra/', 'https://youtube.com/@technofra', 'https://www.instagram.com/technofra.company/']];
+$smSchema = [
     '@context' => 'https://schema.org',
     '@graph' => [
-        ['@type' => 'ProfessionalService', '@id' => 'https://technofra.com/#organization', 'name' => 'Technofra', 'url' => 'https://technofra.com', 'logo' => 'https://technofra.com/assets/images/new/logo.png', 'image' => $ogImage, 'telephone' => '+918080803374', 'email' => 'info@technofra.com',
-            'address' => ['@type' => 'PostalAddress', 'streetAddress' => 'Office No. 501, 5th Floor, Ghanshyam Enclave, New Link Road, Kandivali (West)', 'addressLocality' => 'Mumbai', 'addressRegion' => 'Maharashtra', 'postalCode' => '400067', 'addressCountry' => 'IN'],
-            'areaServed' => ['@type' => 'City', 'name' => 'Mumbai'],
-            'sameAs' => ['https://www.facebook.com/technofra/', 'https://x.com/Technofra_', 'https://www.linkedin.com/company/technofra/', 'https://youtube.com/@technofra', 'https://www.instagram.com/technofra.company/']],
-        ['@type' => 'WebPage', '@id' => $pgUrl . '#webpage', 'url' => $pgUrl, 'name' => $pageTitle, 'description' => $metaDescription, 'about' => ['@id' => $pgUrl . '#service']],
-        ['@type' => 'Service', '@id' => $pgUrl . '#service', 'name' => 'PPC Services in Mumbai', 'serviceType' => 'Pay Per Click Advertising', 'url' => $pgUrl, 'description' => $metaDescription, 'areaServed' => ['@type' => 'City', 'name' => 'Mumbai'], 'provider' => ['@id' => 'https://technofra.com/#organization'], 'hasOfferCatalog' => ['@type' => 'OfferCatalog', 'name' => 'PPC Services Services', 'itemListElement' => $pgOffers]],
+        $smOrg,
+        ['@type' => 'WebPage', '@id' => 'https://technofra.com/social-media-marketing#webpage', 'url' => 'https://technofra.com/social-media-marketing', 'name' => $pageTitle, 'description' => $metaDescription, 'about' => ['@id' => 'https://technofra.com/social-media-marketing#service']],
+        ['@type' => 'Service', '@id' => 'https://technofra.com/social-media-marketing#service', 'name' => 'Social Media Marketing Agency in Mumbai', 'serviceType' => 'Social Media Marketing', 'url' => 'https://technofra.com/social-media-marketing', 'description' => $metaDescription, 'areaServed' => ['@type' => 'City', 'name' => 'Mumbai'], 'provider' => ['@id' => 'https://technofra.com/#organization'], 'hasOfferCatalog' => ['@type' => 'OfferCatalog', 'name' => 'Social Media Marketing Services', 'itemListElement' => $smOffers]],
         ['@type' => 'BreadcrumbList', 'itemListElement' => [
             ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => 'https://technofra.com/'],
-            ['@type' => 'ListItem', 'position' => 2, 'name' => 'PPC Company in Mumbai', 'item' => $pgUrl],
+            ['@type' => 'ListItem', 'position' => 2, 'name' => 'Social Media Marketing Agency in Mumbai', 'item' => 'https://technofra.com/social-media-marketing'],
         ]],
-        ['@type' => 'FAQPage', 'mainEntity' => $pgFaqEntities],
+        ['@type' => 'FAQPage', 'mainEntity' => $smFaqEntities],
     ],
 ];
-$pgFlags = JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG;
+$flags = JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG;
 $extraHead = '<meta name="twitter:card" content="summary_large_image">'
     . '<meta name="twitter:title" content="' . htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') . '">'
     . '<meta name="twitter:description" content="' . htmlspecialchars($metaDescription, ENT_QUOTES, 'UTF-8') . '">'
     . '<meta name="twitter:image" content="' . htmlspecialchars($ogImage, ENT_QUOTES, 'UTF-8') . '">'
-    . '<script type="application/ld+json">' . json_encode($pgSchema, $pgFlags) . '</script>';
-$forceBlackHeader = true; // light hero: use dark logo + dark header button
-$extraHead = ($extraHead ?? '') . '<link rel="preload" as="image" href="./assets/images/new/svc/ppc-performance.webp" fetchpriority="high">';
+    . '<script type="application/ld+json">' . json_encode($smSchema, $flags) . '</script>';
+$bodyClass = 'hero-video-page';
+$extraHead .= '<link rel="preload" as="image" href="./assets/images/new/svc/smm-hero-specialist.webp" fetchpriority="high">';
+$forceBlackHeader = true; // light hero (matches live site): use dark logo + dark header button
 include __DIR__ . '/header.php';
 ?>
+
+
 <style>
 /* =========================================================
    SOCIAL MEDIA MARKETING — compact premium layout (scoped to .sx)
@@ -422,196 +411,6 @@ include __DIR__ . '/header.php';
   .sx-js .sx-reveal{opacity:1!important;transform:none!important}
   .sx-steps::after{width:80%}
 }
-</style>
-<style>
-/* ===== shared extras for service pages (same design system as social media page) ===== */
-.sx-hero-img.land{max-width:600px}
-.sx-hero h1{font-size:clamp(1.9rem,1rem + 2.3vw,2.95rem)}
-.sx-chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.3rem}
-.sx-chips li{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem .9rem;border-radius:999px;font-size:.86rem;font-weight:700;color:#193463;background:#fff;border:1px solid var(--line);box-shadow:0 6px 16px rgba(25,52,99,.05);transition:transform .3s,border-color .3s}
-.sx-chips li i{color:var(--v);font-size:.75rem}
-.sx-chips li:hover{transform:translateY(-3px);border-color:rgba(109,93,246,.45)}
-.sx-dark .sx-chips li,.sx-ind .sx-chips li{color:#fff;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);box-shadow:none}
-.sx-dark .sx-chips li i,.sx-ind .sx-chips li i{color:#8fe0fa}
-.sx-card2{position:relative;margin-top:clamp(1.6rem,1.2rem + 1.4vw,2.4rem);display:grid;grid-template-columns:.95fr 1.05fr;gap:1.4rem 2.4rem;padding:clamp(1.4rem,1rem + 1.4vw,2.2rem);border-radius:28px;background:linear-gradient(135deg,#fff,#f4f2ff);border:1px solid #e4e0fb;box-shadow:0 20px 50px rgba(25,52,99,.08)}
-.sx-card2::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:5px;border-radius:5px;background:linear-gradient(180deg,#36c5f3,#6d5df6)}
-.sx-card2 .sx-btn{margin-top:1.3rem}
-.sx-list{display:grid;gap:.6rem;align-content:start}
-.sx-list .sx-wy{padding:.9rem 1rem}
-.sx-list.c2{grid-template-columns:repeat(2,1fr)}
-.sx-wy.mini{align-items:center}
-.sx-wy.mini h3{font-size:.95rem;line-height:1.35}
-.sx-about.rev{grid-template-columns:1.08fr .92fr}
-.sx-about-visual.tall img{max-height:520px;width:auto;margin:0 auto;object-fit:cover}
-.sx-about-visual.plain::before{display:none}
-.sx-about-visual.plain img{box-shadow:none;border-radius:0;filter:drop-shadow(0 26px 40px rgba(25,52,99,.22))}
-/* tab panel without photo: animated art block */
-.sx-panel.art{grid-template-columns:.8fr 1.2fr}
-.sx-art{position:relative;display:grid;place-items:center;min-height:100%;overflow:hidden;background:radial-gradient(circle at 50% 50%,rgba(109,93,246,.45),transparent 60%),radial-gradient(circle at 20% 80%,rgba(54,197,243,.35),transparent 55%),#0a1838}
-.sx-art::before,.sx-art::after{content:"";position:absolute;width:62%;aspect-ratio:1;border-radius:50%;border:1.5px dashed rgba(143,224,250,.35);animation:sxSpin 30s linear infinite}
-.sx-art::after{width:84%;border-color:rgba(184,173,255,.22);animation-duration:46s;animation-direction:reverse}
-.sx-art .orb{position:relative;z-index:2;width:clamp(110px,10vw,150px);aspect-ratio:1;border-radius:36px;display:grid;place-items:center;font-size:clamp(2.6rem,2rem + 2vw,3.6rem);color:#fff;background:linear-gradient(135deg,#36c5f3,#6d5df6);box-shadow:0 30px 60px rgba(54,197,243,.35),inset 0 0 0 1px rgba(255,255,255,.3);transform:rotate(-6deg);animation:sxFloat 6s ease-in-out infinite}
-.sx-art .big{position:absolute;right:1rem;bottom:.2rem;font-family:var(--font-primary,'Sora',sans-serif);font-size:clamp(4rem,3rem + 3vw,6.5rem);font-weight:800;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.14)}
-.sx-art .lbl{position:absolute;left:1rem;top:1rem;padding:.35rem .8rem;border-radius:999px;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2)}
-.sx-panel .cp p a{color:#8fe0fa;font-weight:700;border-bottom:2px solid rgba(143,224,250,.45)}
-/* small grid of short items (dark or light) */
-.sx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem}
-.sx-grid.c4{grid-template-columns:repeat(4,1fr)}
-.sx-grid.c2{grid-template-columns:repeat(2,1fr)}
-.sx-grid.c5{grid-template-columns:repeat(5,1fr)}
-.sx-dark .sx-wy{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.13)}
-.sx-dark .sx-wy h3{color:#fff}.sx-dark .sx-wy p{color:rgba(255,255,255,.74)}
-.sx-dark .sx-wy p a{color:#8fe0fa}
-.sx-dark .sx-wy .sx-ico{background:linear-gradient(135deg,#36c5f3,#6d5df6)}
-.sx-dark .sx-wy:hover{border-color:rgba(143,224,250,.5);box-shadow:0 20px 44px rgba(3,10,30,.4)}
-.sx-dark .sx-wy::before{background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(54,197,243,.22),transparent 50%)}
-.sx-wy.col{flex-direction:column;gap:.7rem}
-.sx-wy.ctr{flex-direction:column;align-items:center;text-align:center;gap:.6rem}
-a.sx-wy{text-decoration:none}
-.sx-wy .go{display:inline-flex;align-items:center;gap:.4rem;margin-top:.5rem;font-size:.85rem;font-weight:800;color:var(--pt)}
-.sx-endline{margin:1.5rem auto 0;max-width:860px;text-align:center;font-weight:700;line-height:1.7;color:var(--ink)}
-.sx-dark .sx-endline{color:#fff}
-/* industries aside: titled items */
-.sx-ind li.t{display:grid;grid-template-columns:auto 1fr;align-items:start;gap:.15rem .65rem}
-.sx-ind li.t i{grid-row:span 2}
-.sx-ind li.t small{display:block;font-weight:500;font-size:.8rem;line-height:1.45;color:rgba(255,255,255,.72)}
-/* testimonials */
-.sx-tst-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-.sx-tst{position:relative;display:flex;flex-direction:column;margin:0;padding:1.5rem 1.4rem 1.2rem;border-radius:24px;background:#fff;border:1px solid var(--line);box-shadow:0 14px 36px rgba(25,52,99,.07);transition:transform .4s,box-shadow .4s}
-.sx-tst:hover{transform:translateY(-6px);box-shadow:0 26px 56px rgba(25,52,99,.15)}
-.sx-tst .q{position:absolute;right:1.2rem;top:.6rem;font-family:Georgia,serif;font-size:3.6rem;line-height:1;color:rgba(109,93,246,.18)}
-.sx-stars{color:#f5b301;font-size:.78rem;letter-spacing:.12em}
-.sx-tst blockquote{margin:.7rem 0 0;padding:0;border:0;flex:1;font-style:normal;color:var(--ink);line-height:1.7;font-size:.93rem;font-weight:500}
-.sx-tst footer{display:flex;align-items:center;gap:.8rem;margin-top:1.1rem;padding-top:1rem;border-top:1px solid var(--line)}
-.sx-tst footer img.av{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid #d3edf9;flex:none}
-.sx-tst footer b{font-family:var(--font-primary,'Sora',sans-serif);font-size:.95rem;color:var(--ink)}
-.sx-tst footer img.lg{margin-left:auto;max-height:28px;max-width:88px;width:auto;object-fit:contain}
-.sx-chips.ctr{justify-content:center;margin:0 0 1.4rem}
-/* proof */
-.sx-proof{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-.sx-pr{padding:1.6rem;border-radius:24px;color:#fff;background:linear-gradient(135deg,#193463,#0b1b3d)}
-.sx-pr b{display:block;font-family:var(--font-primary,'Sora',sans-serif);font-size:2.2rem;font-weight:800;line-height:1;background:linear-gradient(90deg,#7fd9f8,#b8adff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.sx-pr h3{margin-top:.8rem;font-size:1.05rem;color:#fff}
-.sx-pr p{margin-top:.4rem;color:rgba(255,255,255,.76);line-height:1.65;font-size:.93rem}
-/* link strip */
-.sx-links{display:flex;flex-wrap:wrap;justify-content:center;gap:.55rem;margin-top:1.5rem}
-.sx-links a{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem 1rem;border-radius:999px;font-weight:700;font-size:.88rem;color:#193463;background:#fff;border:1px solid var(--line);transition:transform .3s,border-color .3s,box-shadow .3s}
-.sx-links a:hover{transform:translateY(-3px);border-color:rgba(109,93,246,.5);box-shadow:0 12px 26px rgba(25,52,99,.12);color:#193463}
-.sx-links i{color:var(--v)}
-/* local + map */
-.sx-local{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:stretch}
-.sx-areas{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1rem}
-.sx-areas span{padding:.35rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;color:#fff;background:rgba(54,197,243,.16);border:1px solid rgba(143,224,250,.35)}
-.sx-dark .sx-contact{grid-template-columns:1fr 1fr;margin-top:1.2rem}
-.sx-dark .sx-contact .sx-ct:first-child{grid-column:1/-1}
-.sx-dark .sx-ct{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14)}
-.sx-dark .sx-ct .sx-ico{background:linear-gradient(135deg,#36c5f3,#6d5df6);color:#fff}
-.sx-dark .sx-ct h3{color:#8fe0fa}
-.sx-btn-sm{padding:.75rem 1.2rem;font-size:.88rem}
-.sx-map{position:relative;min-height:320px;height:100%;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.18);background:radial-gradient(circle at 50% 42%,rgba(109,93,246,.4),transparent 55%),linear-gradient(135deg,#14305e,#0b1b3d)}
-.sx-map::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:40px 40px;-webkit-mask-image:radial-gradient(circle at 50% 45%,#000 20%,transparent 75%);mask-image:radial-gradient(circle at 50% 45%,#000 20%,transparent 75%)}
-.sx-map-in{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.9rem;padding:1.5rem;text-align:center;color:#fff}
-.sx-pin{width:66px;height:66px;border-radius:50%;display:grid;place-items:center;font-size:1.5rem;color:#fff;background:linear-gradient(135deg,#36c5f3,#6d5df6);box-shadow:0 0 0 12px rgba(54,197,243,.16),0 0 0 24px rgba(54,197,243,.08)}
-.sx-map-in p{max-width:30ch;font-weight:600;line-height:1.6;color:rgba(255,255,255,.9)}
-.sx-map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-/* tech stack */
-.sx-stk{padding:1.2rem 1.2rem 1.3rem;border-radius:22px;background:#fff;border:1px solid var(--line);transition:transform .4s,box-shadow .4s}
-.sx-stk:hover{transform:translateY(-5px);box-shadow:0 20px 44px rgba(25,52,99,.12)}
-.sx-stk .hd{display:flex;align-items:center;gap:.75rem}
-.sx-stk .sx-ico{width:40px;height:40px;border-radius:12px;font-size:.88rem}
-.sx-stk h3{font-size:1rem;color:var(--ink)}
-.sx-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.85rem}
-.sx-tags span{padding:.32rem .7rem;border-radius:999px;font-size:.8rem;font-weight:700;color:#193463;background:#f3f1ff;border:1px solid #e4e0fb}
-/* portfolio */
-.sx-work{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem}
-.sx-wk{position:relative;display:block;overflow:hidden;border-radius:22px;background:#0b1b3d;aspect-ratio:1/1;text-decoration:none;box-shadow:0 14px 34px rgba(25,52,99,.12)}
-.sx-wk img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
-.sx-wk:hover img{transform:scale(1.07)}
-.sx-wk .tx{position:absolute;left:0;right:0;bottom:0;padding:2.6rem 1rem .9rem;background:linear-gradient(180deg,transparent,rgba(8,20,48,.92) 60%)}
-.sx-wk h3{font-size:1rem;color:#fff}
-.sx-wk p{font-size:.8rem;font-weight:600;color:rgba(255,255,255,.78)}
-.sx-wk.more{display:grid;place-items:center;text-align:center;color:#fff;background:linear-gradient(135deg,#193463,#6d5df6)}
-.sx-wk.more i{font-size:1.8rem;color:#8fe0fa}
-.sx-wk.more h3{margin-top:.6rem}
-/* price note */
-.sx-price{display:flex;align-items:center;gap:1rem;margin-top:1.2rem;padding:1rem 1.2rem;border-radius:18px;background:#fff;border:1px solid var(--line)}
-.sx-price p{color:var(--ink);font-weight:600;line-height:1.65;font-size:.95rem}
-/* 6-step process: 3 x 2 horizontal cards */
-.sx-steps.n6{grid-template-columns:repeat(3,1fr);row-gap:1rem}
-.sx-steps.n6::before,.sx-steps.n6::after{display:none}
-.sx-steps.n6 .sx-step{display:block;position:relative;text-align:left}
-.sx-steps.n6 .dot{position:absolute;left:1rem;top:1.1rem;width:44px;height:44px;font-size:.95rem;margin:0;box-shadow:0 10px 22px rgba(109,93,246,.3)}
-.sx-steps.n6 .card{margin-top:0;height:100%;padding:1.1rem 1.1rem 1.2rem 4.6rem}
-/* cta single column variant */
-.sx-cta-in.one{grid-template-columns:1fr;max-width:860px;margin:0 auto;text-align:center}
-.sx-cta-in.one .sx-actions{justify-content:center}
-.sx-cta-card h2 span{color:#d6f4fe}
-.sx-faq-side .sx-lead a{white-space:nowrap}
-
-@media (max-width:1199.98px){
-  .sx-grid.c4,.sx-grid.c5{grid-template-columns:repeat(3,1fr)}
-  .sx-work{grid-template-columns:repeat(3,1fr)}
-  .sx-steps.n6{grid-template-columns:repeat(2,1fr)}
-}
-@media (max-width:991.98px){
-  .sx-about.rev{grid-template-columns:1fr}
-  .sx-about.rev .sx-about-visual{order:-1}
-  .sx-card2{grid-template-columns:1fr}
-  .sx-local{grid-template-columns:1fr}
-  .sx-map{min-height:240px}
-  .sx-tst-grid,.sx-proof{grid-template-columns:1fr 1fr}
-  .sx-grid{grid-template-columns:repeat(2,1fr)}
-  .sx-grid.c4,.sx-grid.c5{grid-template-columns:repeat(2,1fr)}
-}
-@media (max-width:767.98px){
-  .sx-panel.art{grid-template-columns:1fr}
-  .sx-art{min-height:150px;height:150px}
-  .sx-art .orb{width:84px;border-radius:24px;font-size:2rem}
-  .sx-art .big{font-size:3.6rem}
-  .sx-list.c2,.sx-grid,.sx-grid.c2,.sx-grid.c4,.sx-grid.c5{grid-template-columns:1fr}
-  .sx-grid.keep2{grid-template-columns:1fr 1fr}
-  .sx-tst-grid,.sx-proof{grid-template-columns:1fr}
-  .sx-work{grid-template-columns:repeat(2,1fr);gap:.6rem}
-  .sx-steps.n6{grid-template-columns:1fr;gap:.6rem}
-  .sx-steps.n6 .dot{left:.9rem;top:1rem;width:38px;height:38px;font-size:.85rem}
-  .sx-steps.n6 .card{padding:.95rem 1rem 1rem 4.1rem}
-  .sx-card2{padding:1.2rem 1.1rem 1.2rem 1.3rem;gap:1rem;margin-top:1.4rem}
-  .sx-dark .sx-contact{grid-template-columns:1fr}
-  .sx-chips{gap:.4rem}
-  .sx-chips li{padding:.42rem .75rem;font-size:.8rem}
-  .sx-tst{padding:1.2rem 1.1rem 1rem}
-  .sx-tst blockquote{font-size:.9rem}
-  .sx-wy.ctr{flex-direction:row;text-align:left;align-items:flex-start}
-  .sx-links a{padding:.5rem .8rem;font-size:.82rem}
-}
-@media (prefers-reduced-motion:reduce){.sx-art::before,.sx-art::after,.sx-art .orb{animation:none!important}}
-
-.sx-tst blockquote{background:none!important;box-shadow:none}
-.sx-tst blockquote::before,.sx-tst blockquote::after{display:none}
-@media (max-width:767.98px){
-  .sx-card2{padding:0;margin-top:1.8rem;background:none;border:0;box-shadow:none}
-  .sx-card2::before{display:none}
-  .sx-wy{padding:.8rem .9rem;gap:.7rem;border-radius:16px}
-  .sx-wy .sx-ico,.sx-list .sx-wy .sx-ico{width:32px;height:32px;border-radius:10px;font-size:.78rem}
-  .sx-wy p{font-size:.86rem;line-height:1.55}
-  .sx-wy.col{flex-direction:row}
-  .sx-grid.keep2 .sx-wy.col{flex-direction:column;gap:.5rem}
-  .sx-step p{font-size:.86rem;line-height:1.55}
-  .sx-art{display:none}
-  .sx-map{display:none}
-  .sx-about-visual.tall{max-width:300px!important}
-  .sx-about-visual.tall img{max-height:300px;width:100%;object-fit:cover;object-position:top}
-  .sx-tst blockquote{font-size:.88rem;line-height:1.6}
-  .sx-lead{line-height:1.65}
-  .sx-ind{padding:1.3rem 1.1rem;border-radius:24px}
-  .sx-ind li{font-size:.84rem}
-  .sx-faq-img{max-width:160px}
-  .sx-panel .cp p{font-size:.92rem;line-height:1.65}
-  .sx-endline{font-size:.92rem}
-  .sx-grid.keep2{gap:.5rem}
-  .sx-grid.keep2 .sx-wy.mini{flex-direction:column;align-items:flex-start;gap:.5rem;padding:.75rem}
-  .sx-grid.keep2 .sx-wy.mini h3{font-size:.84rem}
-}
 
 /* ===== v3 fixes ===== */
 /* lists: restore spacing that the ".sx ul{margin:0}" reset was removing */
@@ -621,42 +420,15 @@ a.sx-wy{text-decoration:none}
 .sx ol.sx-qs{margin-top:1.3rem}
 @media (max-width:767.98px){.sx ul.sx-checks{margin-top:1.4rem}.sx ul.sx-chips{margin-top:1rem}}
 
-/* hero: wider copy column on desktop only */
-@media (min-width:992px){.sx-hero-grid{grid-template-columns:1.12fr .88fr}}
-/* tab panel with real illustration */
-.sx-panel.vis{grid-template-columns:1fr 1fr}
-.sx-vis{position:relative;min-height:100%;overflow:hidden;background:radial-gradient(circle at 30% 25%,#ffffff 0%,#eef3ff 45%,#ece7ff 100%)}
-.sx-vis::after{content:"";position:absolute;inset:auto -20% -40% auto;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(109,93,246,.18),transparent 65%);pointer-events:none}
-.sx-vis img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:1.6rem 1.4rem;transition:transform 1.2s cubic-bezier(.2,.7,.2,1);z-index:1}
-.sx-vis.cover img{object-fit:cover;padding:0}
-.sx-panel:hover .sx-vis img{transform:scale(1.04)}
-.sx-vis .badge{position:absolute;z-index:2;left:1rem;top:1rem;width:50px;height:50px;border-radius:16px;display:grid;place-items:center;font-size:1.15rem;color:#fff;background:linear-gradient(135deg,#36c5f3,#6d5df6);box-shadow:0 12px 26px rgba(109,93,246,.4)}
-.sx-vis .chip{position:absolute;z-index:2;right:1rem;bottom:1rem;padding:.4rem .85rem;border-radius:999px;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#193463;background:rgba(255,255,255,.92);box-shadow:0 8px 20px rgba(25,52,99,.15)}
-@media (max-width:767.98px){.sx-panel.vis{grid-template-columns:1fr}.sx-vis{min-height:0;height:210px}.sx-vis img{padding:.8rem}.sx-vis .badge{width:40px;height:40px;font-size:.9rem;border-radius:12px}}
-/* stacked card: heading row on top, items in a row below (no empty column) */
-.sx-card2.stack{grid-template-columns:1fr}
-.sx-card2 .top{display:grid;grid-template-columns:1fr 1fr;gap:1rem 2.6rem;align-items:center}
-.sx-card2 .top .sx-lead{margin-top:0}
-.sx-card2 .top .sx-btn{margin-top:1.1rem}
-.sx-grid.c5{grid-template-columns:repeat(5,1fr)}
-@media (max-width:1199.98px){.sx-grid.c5{grid-template-columns:repeat(6,1fr)}.sx-grid.c5>*{grid-column:span 2}.sx-grid.c5>*:nth-last-child(-n+2):nth-child(n+4){grid-column:span 3}}
-@media (max-width:767.98px){.sx-card2 .top{grid-template-columns:1fr}.sx-grid.c5{grid-template-columns:1fr}.sx-grid.c5>*,.sx-grid.c5>*:nth-last-child(-n+2):nth-child(n+4){grid-column:auto}}
-
-/* FAQ: heading row + two balanced columns of questions */
 .sx-faq-top{display:grid;grid-template-columns:1fr auto;gap:1.5rem 3rem;align-items:center;margin-bottom:clamp(1.4rem,1rem + 1.2vw,2.2rem)}
 .sx-faq-top>div{max-width:760px}
-.sx-faq-top .sx-faq-img{width:240px;max-width:240px;margin:0;border-radius:0}
+.sx-faq-top .sx-faq-img{width:240px;max-width:240px;margin:0;border-radius:18px}
 .sx-acc.sx-acc2{display:grid;grid-template-columns:1fr 1fr;gap:.6rem 1rem;align-items:start}
 .sx-acc-col{display:grid;gap:.6rem}
 @media (max-width:991.98px){.sx-acc.sx-acc2{grid-template-columns:1fr}.sx-faq-top .sx-faq-img{width:170px}}
 @media (max-width:575.98px){.sx-faq-top{grid-template-columns:1fr}.sx-faq-top .sx-faq-img{display:none}}
-
-.sx-split.even{grid-template-columns:1fr 1fr}
-.sx-pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
-.sx-pair+.sx-pair{margin-top:clamp(2.2rem,1.6rem + 2vw,3.4rem);padding-top:clamp(2.2rem,1.6rem + 2vw,3.4rem);border-top:1px solid rgba(255,255,255,.1)}
-.sx-pair .sx-tiles{margin-top:0}
-@media (max-width:991.98px){.sx-split.even,.sx-pair{grid-template-columns:1fr}}
-
+</style>
+<style>
 /* ===== service illustrations ===== */
 .sx-panel.mock{grid-template-columns:1fr 1fr}
 .sx-mock{position:relative;display:grid;place-items:center;min-height:100%;padding:2.2rem 1.6rem;overflow:hidden;background:radial-gradient(circle at 20% 15%,#ffffff 0%,#eef3ff 45%,#e9e4ff 100%)}
@@ -829,7 +601,6 @@ a.sx-wy{text-decoration:none}
 @media (max-width:1199.98px){.mk-f{display:none}}
 @media (max-width:767.98px){.sx-panel.mock{grid-template-columns:1fr}.sx-mock{min-height:0;padding:1.3rem 1rem}.mk{max-width:340px}}
 @media (prefers-reduced-motion:reduce){.mk,.mk-chart .bars i,.mk-f{animation:none!important}}
-
 </style>
 
 <script>document.documentElement.classList.add('sx-js');</script>
@@ -841,50 +612,70 @@ a.sx-wy{text-decoration:none}
     <div class="sx-wrap">
         <div class="sx-hero-grid">
             <div class="sx-hero-copy">
-                <span class="sx-badge sx-in"><span class="sx-dot"></span>Google Ads &middot; Meta Ads &middot; Pay Per Click</span>
-                <h1 class="sx-in" style="animation-delay:.1s"><span class="ln">PPC Company in Mumbai</span><span class="ln sx-grad">Focused on Leads, Sales</span><span class="ln">and Clear ROI</span></h1>
-                <p class="sx-hero-desc sx-in" style="animation-delay:.2s">Technofra is a PPC company in Mumbai. We run Google Ads, Meta Ads and other pay per click campaigns for businesses that want customers, not just clicks. You get a team that plans the campaigns, watches the budget closely and explains the results in plain language.</p>
-                <div class="sx-actions sx-in" style="animation-delay:.3s"><a href="enquirynow.php" class="sx-btn">Enquiry Now <i class="fa-solid fa-arrow-right"></i></a><a href="contact.php" class="sx-btn sx-btn-line">Contact Us <i class="fa-solid fa-arrow-right"></i></a></div>
+                <span class="sx-badge sx-in"><span class="sx-dot"></span>Top Social Media Marketing Agency in Mumbai</span>
+                <h1 class="sx-in" style="animation-delay:.1s">
+                    <span class="ln">Social Media Marketing</span>
+                    <span class="ln sx-grad">Agency in Mumbai</span>
+                    <span class="ln">That Turns Followers Into Customers</span>
+                </h1>
+                <p class="sx-hero-desc sx-in" style="animation-delay:.2s">Technofra is a social media marketing agency in Mumbai, based in Kandivali West, that helps businesses get seen, get talked about and get real enquiries from Instagram, Facebook and LinkedIn. Anyone can post every day. Posting things people actually stop scrolling for, and turning that attention into calls, DMs and orders, is the hard part. That's the part we're good at.</p>
+                <div class="sx-actions sx-in" style="animation-delay:.3s">
+                    <a href="enquirynow.php" class="sx-btn">Talk to Our Team <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="portfolios.php" class="sx-btn sx-btn-line">View Our Work <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
                 <ul class="sx-checks sx-in" style="animation-delay:.4s">
-                    <li><i class="fa-solid fa-circle-check"></i>Google Ads &amp; Meta Ads</li>
-                    <li><i class="fa-solid fa-circle-check"></i>Budget watched closely</li>
-                    <li><i class="fa-solid fa-circle-check"></i>Plain-language reporting</li>
-                    <li><i class="fa-solid fa-circle-check"></i>Customers, not just clicks</li>
+                    <li><i class="fa-solid fa-circle-check"></i>Strategy &amp; 90-Day Plan</li>
+                    <li><i class="fa-solid fa-circle-check"></i>Reels &amp; Creative Design</li>
+                    <li><i class="fa-solid fa-circle-check"></i>Meta &amp; LinkedIn Ads</li>
+                    <li><i class="fa-solid fa-circle-check"></i>Reports on Leads, Not Likes</li>
                 </ul>
             </div>
             <div class="sx-hero-visual sx-in" style="animation-delay:.25s">
-                <div class="sx-hero-img land"><img src="./assets/images/new/svc/ppc-performance.webp" width="1000" height="750" fetchpriority="high" decoding="async" onerror="this.onerror=null;this.src='./assets/images/about/hero-dashboard.png'" alt="PPC campaign dashboard showing clicks, conversions, cost per conversion and CTR with Google Ads and Meta ads for a PPC company in Mumbai"></div>
+                <div class="sx-hero-img">
+                    <img src="./assets/images/new/svc/smm-hero-specialist.webp" width="900" height="900" fetchpriority="high" decoding="async" onerror="this.onerror=null;this.src='./assets/images/new/smmbanner.png'" alt="Smiling social media marketing specialist with a tablet surrounded by follower growth, engagement rate and top performing post cards">
+                </div>
             </div>
         </div>
+
         <div class="sx-stats sx-in" style="animation-delay:.45s" aria-label="At a glance">
-            <div class="sx-st"><span class="sx-ico"><i class="fa-solid fa-layer-group"></i></span><div><b data-count="6" data-suffix="+">6+</b><span class="l">PPC services under one roof</span></div></div>
-            <div class="sx-st"><span class="sx-ico"><i class="fa-solid fa-rectangle-ad"></i></span><div><b data-count="4">4</b><span class="l">Ad platforms: Google, Microsoft, Meta, LinkedIn</span></div></div>
-            <div class="sx-st"><span class="sx-ico"><i class="fa-solid fa-chart-simple"></i></span><div><b data-count="4">4</b><span class="l">Core metrics: CTR, conversion rate, CPA, ROAS</span></div></div>
+            <div class="sx-st"><span class="sx-ico"><i class="fa-solid fa-award"></i></span><div><b data-count="49" data-suffix="+">49+</b><span class="l">Brands supported so far</span></div></div>
+            <div class="sx-st"><span class="sx-ico"><i class="fa-solid fa-face-smile"></i></span><div><b data-count="98" data-suffix="%">98%</b><span class="l">Client satisfaction rating</span></div></div>
+            <div class="sx-st"><span class="sx-ico"><i class="fa-solid fa-calendar-check"></i></span><div><b data-count="90" data-suffix="-Day">90-Day</b><span class="l">Written plan for every new brand</span></div></div>
             <div class="sx-st"><span class="sx-ico"><i class="fa-solid fa-location-dot"></i></span><div><b>Kandivali</b><span class="l">Office in Mumbai</span></div></div>
         </div>
     </div>
 </section>
 
-<!-- ================= WHY HIRE ================= -->
+<!-- ================= ABOUT + THE BASICS ================= -->
 <section class="sx-sec">
     <div class="sx-wrap">
-        <div class="sx-about rev">
-            <div class="sx-body">
-                <span class="sx-eyebrow sx-reveal">PPC Company in Mumbai</span>
-                <h2 class="sx-h2 sx-reveal" style="--d:.06s">Why hire a PPC company <span class="sx-grad">instead of running ads yourself</span></h2>
-                <p class="sx-lead sx-reveal" style="--d:.12s">Running ads yourself is possible. Many business owners start that way, usually after a friend tells them how easy it is. The trouble shows up a few weeks later, when the budget is gone, the clicks don't convert and nobody can say which keyword wasted the money.</p>
-                <p class="sx-lead sx-reveal" style="--d:.18s">A PPC company spends its days inside these accounts, so it spots those problems early. We keep your spend focused on searches that match what you sell, and we stop what doesn't work before it drains your budget.</p>
+        <div class="sx-about">
+            <div class="sx-about-visual sx-reveal">
+                <img src="./assets/images/new/smm-hero-social-media-marketing-mumbai-900.webp" srcset="./assets/images/new/smm-hero-social-media-marketing-mumbai-600.webp 600w, ./assets/images/new/smm-hero-social-media-marketing-mumbai-900.webp 900w" sizes="(max-width: 991px) 90vw, 540px" width="900" height="900" loading="lazy" decoding="async" alt="Social media marketing agency in Mumbai dashboard showing a content calendar, top performing post, new reel and audience growth across Instagram, Facebook and LinkedIn" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='./assets/images/new/smmabout.png'">
+                <div class="tag" aria-hidden="true"><span class="sx-ico"><i class="fa-solid fa-chart-line"></i></span><div><b>98%</b><span>Client satisfaction</span></div></div>
             </div>
-            <div class="sx-list sx-reveal" style="--d:.1s">
-                <div class="sx-wy" data-spot><span class="sx-ico"><i class="fa-brands fa-google"></i></span><div><h3>Google Ads</h3><p>Search, display, remarketing and shopping campaigns.</p></div></div>
-                <div class="sx-wy" data-spot><span class="sx-ico"><i class="fa-brands fa-meta"></i></span><div><h3>Meta Ads</h3><p>Facebook and Instagram ads for awareness, leads and sales.</p></div></div>
-                <div class="sx-wy" data-spot><span class="sx-ico"><i class="fa-brands fa-microsoft"></i></span><div><h3>Microsoft Ads</h3><p>Search ads across Bing and other Microsoft results.</p></div></div>
+            <div class="sx-body">
+                <span class="sx-eyebrow sx-reveal">Social Media Marketing Agency in Mumbai</span>
+                <h2 class="sx-h2 sx-reveal" style="--d:.06s">Every Post Ties Back to <span class="sx-grad">Something You Care About</span></h2>
+                <p class="sx-lead sx-reveal" style="--d:.12s">If you've worked with an agency before, you probably know the drill. A pretty content calendar, a few stock-photo quotes, and a monthly report full of "impressions" nobody can explain. We work differently. Every post we plan ties back to something you care about, whether that's footfall at your store, leads for your sales team or orders on your website.</p>
+                <p class="sx-lead sx-reveal" style="--d:.18s">So far we've supported 49+ brands, and our clients rate us at 98% satisfaction. If you're looking for a social media marketing agency in Mumbai that treats your money like its own, <a href="enquirynow.php">talk to our team</a>.</p>
             </div>
         </div>
-        <div class="sx-grid sx-reveal" style="margin-top:1.4rem">
-            <div class="sx-wy" data-spot><span class="sx-ico" style="background:linear-gradient(135deg,#193463,#0b1b3d)"><i class="fa-solid fa-fire-flame-curved"></i></span><div><h3>Budget gone too fast</h3><p>Without close monitoring, spend drains on searches that were never going to buy.</p></div></div>
-            <div class="sx-wy" data-spot><span class="sx-ico" style="background:linear-gradient(135deg,#193463,#0b1b3d)"><i class="fa-solid fa-arrow-pointer"></i></span><div><h3>Clicks that don't convert</h3><p>Traffic without the right keywords, ads and landing pages rarely turns into leads or sales.</p></div></div>
-            <div class="sx-wy" data-spot><span class="sx-ico" style="background:linear-gradient(135deg,#193463,#0b1b3d)"><i class="fa-solid fa-circle-question"></i></span><div><h3>No idea what wasted money</h3><p>We spot the keyword and campaign problems early and stop what doesn't work.</p></div></div>
+
+        <div class="sx-answer sx-reveal">
+            <div>
+                <span class="sx-eyebrow">The Basics</span>
+                <h2 style="margin-top:.6rem">What Does a <span class="sx-grad">Social Media Marketing Agency</span> Do?</h2>
+                <p class="ans">A social media marketing agency plans, creates, publishes and manages content and ads for your brand on platforms like Instagram, Facebook, LinkedIn and YouTube. It replies to your audience, tracks what's working and adjusts the plan, so your channels bring in followers who become leads and paying customers.</p>
+                <p class="sx-lead">In practice, hiring a social media marketing agency means you stop worrying about what to post on Tuesday. You get people who handle the thinking, the design, the writing, the video and the numbers, and a clear report that shows what your money did.</p>
+            </div>
+            <ul class="sx-do">
+                <li><i class="fa-solid fa-lightbulb"></i><span><b>Plan</b> &mdash; strategy and content calendar</span></li>
+                <li><i class="fa-solid fa-pen-nib"></i><span><b>Create</b> &mdash; design, writing and video</span></li>
+                <li><i class="fa-solid fa-paper-plane"></i><span><b>Publish</b> &mdash; organic posts and paid ads</span></li>
+                <li><i class="fa-solid fa-comments"></i><span><b>Manage</b> &mdash; replies to comments and DMs</span></li>
+                <li><i class="fa-solid fa-chart-line"></i><span><b>Track</b> &mdash; what works, then adjust</span></li>
+            </ul>
         </div>
     </div>
 </section>
@@ -1025,16 +816,6 @@ if (!function_exists('sx_mock')) {
 }
 ?>
 <?php
-$sxTabs = [
-    ['fa-solid fa-magnifying-glass', 'Google Search Ads', 'When someone searches for what you sell, your ad can appear at the top of the results. This is where most of our clients see leads come in fastest. Our Google Ads campaign management covers keywords, negatives, ad copy, bids and landing pages in one place.'],
-    ['fa-solid fa-rotate', 'Display and remarketing ads', 'Most people don\'t buy on their first visit. Remarketing lets us reach people who already know your brand and bring them back at the right moment. If you also want steady traffic that doesn\'t cost per click, our <a href="seo.php">SEO team</a> works on the same keywords from the organic side.'],
-    ['fa-brands fa-meta', 'Meta ads management', 'As a Meta ads agency in Mumbai, we run Facebook and Instagram ads for awareness, lead generation and sales. Meta works well for showing your offer to people who haven\'t searched for it yet. It also fits into a wider <a href="social-media-marketing.php">social media marketing</a> plan, so your posts and ads tell the same story.'],
-    ['fa-solid fa-bag-shopping', 'Shopping and ecommerce ads', 'If you sell products, Google Shopping ads put your items in front of buyers with the price and photo already visible. For stores on <a href="shopify-development.php">Shopify</a>, we check the product feed and store setup, so ads never point to pages that are broken or out of stock.'],
-    ['fa-solid fa-window-maximize', 'Landing page optimization', 'A good ad can still lose a customer on a slow or confusing page. We review your landing pages for layout, message and load speed. If a page needs a rebuild, our <a href="web-design-and-development.php">web design and development</a> team can handle it.'],
-    ['fa-solid fa-chart-column', 'Conversion tracking and reporting', 'Without tracking, you\'re guessing. We set up tracking for calls, form fills and purchases, and we send reports that explain what changed and why. If your leads go into a CRM, we can connect that data as well. Our <a href="crm-development.php">CRM development</a> team builds those connections, so tracking doesn\'t stop at the form submit.'],
-    ['fa-brands fa-microsoft', 'Microsoft Ads', 'Microsoft Ads shows your search ads to people using Bing and other Microsoft search results. We set it up alongside Google Ads, reuse your strongest keywords and ad copy, and track it separately, so you can see whether it earns its share of the budget.'],
-    ['fa-brands fa-linkedin-in', 'LinkedIn Ads', 'For B2B companies, LinkedIn Ads let you reach people by job title, industry and company type. We build lead-focused campaigns, test different creatives, and watch your cost per lead every week so the budget goes where it works.'],
-];
 $sxG  = ['icon' => 'fa-brands fa-google', 'bg' => '#eef4ff', 'fg' => '#4285f4'];
 $sxMS = ['icon' => 'fa-brands fa-microsoft', 'bg' => '#e6f6fd', 'fg' => '#00a4ef'];
 $sxLI = ['icon' => 'fa-brands fa-linkedin-in', 'bg' => '#0a66c2', 'fg' => '#fff'];
@@ -1042,39 +823,47 @@ $sxMT = ['icon' => 'fa-brands fa-meta', 'bg' => '#e7f1ff', 'fg' => '#0081fb'];
 $sxIG = ['icon' => 'fa-brands fa-instagram', 'bg' => 'linear-gradient(135deg,#f58529,#dd2a7b,#8134af)', 'fg' => '#fff'];
 $sxBR = ['icon' => 'fa-solid fa-chart-column', 'bg' => 'linear-gradient(135deg,#36c5f3,#6d5df6)', 'fg' => '#fff'];
 $sxMocks = [
-    $sxG + ['type' => 'serp', 'title' => 'Google Ads', 'sub' => 'Search campaign', 'q' => 'interior designer mumbai', 'rows' => [['ad' => 'Sponsored', 'url' => 'yourstudio.com', 'title' => 'Interior Designers in Mumbai | Free Site Visit', 'links' => ['Portfolio', 'Get quote', 'Call now']], ['url' => 'competitor.com'], ['url' => 'designdirectory.in']], 'float' => [['fa-solid fa-phone', 'Calls and form fills']]],
-    $sxBR + ['type' => 'display', 'icon' => 'fa-solid fa-rotate', 'title' => 'Remarketing ad', 'sub' => 'Shown on partner websites', 'ad' => 'Still planning your home makeover?', 'btn' => 'Book free visit', 'steps' => ['Visited your site', 'Saw the ad', 'Came back to enquire']],
-    $sxMT + ['type' => 'post', 'title' => 'Meta Ads', 'sub' => 'Facebook and Instagram', 'name' => 'Your Business', 'meta' => 'Sponsored', 'text' => 'Weekend batch starts Saturday. Limited seats.', 'head' => 'Enrol for the new batch', 'cta' => 'Sign up', 'ctaurl' => 'yourbusiness.com', 'likes' => '642', 'comments' => '57'],
-    $sxG + ['type' => 'shop', 'title' => 'Google Shopping', 'sub' => 'Sponsored products', 'q' => 'running shoes for men', 'items' => [['fa-solid fa-shoe-prints', 'Trail Runner X', '₹2,499', 'yourstore.com'], ['fa-solid fa-shoe-prints', 'Street Sprint', '₹1,899', 'yourstore.com']], 'float' => [['fa-solid fa-cart-shopping', 'In stock · price shown']]],
-    $sxBR + ['type' => 'landing', 'icon' => 'fa-solid fa-window-maximize', 'title' => 'Landing page', 'sub' => 'Built for one ad group', 'head' => 'Same-day AC repair in Mumbai', 'btn' => 'Call now', 'form' => 'Get a callback', 'kpis' => [['Load time', '1.4s'], ['Conversion rate', '8.2%']]],
-    $sxBR + ['type' => 'dash', 'icon' => 'fa-solid fa-chart-column', 'title' => 'Conversion tracking', 'sub' => 'Google Ads + Analytics', 'kpis' => [['Conversions', '214', '+16%'], ['Cost/conv.', '₹386', '-9%']], 'chart' => 'Conversions by day', 'bars' => [40, 52, 46, 61, 58, 70, 74], 'events' => [['fa-solid fa-phone', 'Phone calls'], ['fa-solid fa-file-lines', 'Form submissions'], ['fa-solid fa-cart-shopping', 'Purchases']]],
-    $sxMS + ['type' => 'serp', 'title' => 'Microsoft Bing', 'sub' => 'Microsoft Ads · search', 'q' => 'chartered accountant mumbai', 'rows' => [['ad' => 'Ad', 'url' => 'yourfirm.com', 'title' => 'CA Services in Mumbai | GST and Audit Help', 'links' => ['Services', 'Contact']], ['url' => 'competitor.com'], ['url' => 'cadirectory.in']], 'float' => [['fa-brands fa-microsoft', 'Bing + Microsoft network']]],
-    $sxLI + ['type' => 'li', 'title' => 'LinkedIn Ads', 'sub' => 'Sponsored content', 'name' => 'Your Company', 'meta' => 'Promoted', 'text' => 'Plan maintenance ahead and cut unplanned downtime.', 'head' => 'Free maintenance audit for manufacturers', 'cta' => 'Learn more', 'ctaurl' => 'yourcompany.com', 'likes' => '186', 'comments' => '24', 'chips' => ['Job title: Plant Head', 'Industry: Manufacturing', 'Company size: 200+']],
+    $sxBR + ['type' => 'cal', 'icon' => 'fa-solid fa-calendar-days', 'title' => 'Content calendar', 'sub' => 'Next two weeks', 'posts' => [1 => ['fa-brands fa-instagram', 'ig'], 3 => ['fa-solid fa-film', 'rl'], 4 => ['fa-brands fa-linkedin-in', 'in'], 6 => ['fa-brands fa-facebook-f', 'fb'], 8 => ['fa-brands fa-instagram', 'ig'], 10 => ['fa-solid fa-film', 'rl'], 12 => ['fa-brands fa-instagram', 'ig'], 13 => ['fa-brands fa-facebook-f', 'fb']], 'steps' => ['Festive offer week', 'Approved by you', 'Scheduled']],
+    $sxIG + ['type' => 'post', 'title' => 'Carousel design', 'sub' => 'Brand colours and fonts applied', 'name' => 'yourbrand', 'meta' => 'Carousel · 5 slides', 'head' => '5 ways to style one kurta', 'slides' => 1, 'likes' => '2,031', 'comments' => '140'],
+    $sxIG + ['type' => 'post', 'title' => 'Instagram', 'sub' => 'Feed post', 'name' => 'yourcafe', 'meta' => 'Bandra, Mumbai', 'head' => 'Our monsoon menu is here', 'mi' => 'fa-solid fa-mug-hot', 'likes' => '918', 'comments' => '73', 'float' => [['fa-solid fa-comment-dots', 'DMs answered']]],
+    $sxLI + ['type' => 'li', 'title' => 'LinkedIn', 'sub' => 'Company page post', 'name' => 'Your Company', 'meta' => 'Company page · 1d', 'text' => 'Our new plant in Bhiwandi is now live.', 'head' => 'Inside our new facility', 'likes' => '412', 'comments' => '38'],
+    $sxIG + ['type' => 'reel', 'title' => 'Reels', 'sub' => 'Short video', 'name' => 'yourbrand', 'head' => 'Behind the scenes of our new launch', 'steps' => ['Hook', 'Script', 'Shoot', 'Edit']],
+    $sxMT + ['type' => 'post', 'title' => 'Meta Ads', 'sub' => 'Lead campaign', 'name' => 'Your Business', 'meta' => 'Sponsored', 'head' => 'Book a free trial class', 'cta' => 'Book now', 'ctaurl' => 'yourbusiness.com', 'likes' => '536', 'comments' => '41', 'float' => [['fa-solid fa-user-plus', 'Leads, not just likes']]],
+    $sxBR + ['type' => 'dash', 'title' => 'Social report', 'sub' => 'Monthly', 'kpis' => [['Reach', '48.2K', '+22%'], ['Enquiries', '96', '+17%'], ['Cost/lead', '₹290', '-8%']], 'chart' => 'Leads from social by week', 'bars' => [28, 40, 37, 52, 49, 63, 70, 82]],
 ];
 
-$sxTabTotal = str_pad((string) count($sxTabs), 2, '0', STR_PAD_LEFT);
+$smSvcItems = [
+    ['fa-solid fa-calendar-days', 'Content Calendars and Campaign Planning', 'create', 'We map out a monthly calendar around your launches, your offers and the moments Mumbai actually pays attention to: Ganesh Chaturthi, Navratri, Diwali, monsoon sales and year-end. Each calendar comes out of our social media strategy and planning work, so every post has a job. You approve it once and we take it from there. It also lines up with your <a class="in" href="content-marketing.php">content marketing</a>, so your blog, emails and posts tell the same story.'],
+    ['fa-solid fa-palette', 'Creative Post Design', 'create', 'Carousels, static posts, stories and ad creatives designed around your brand, not a template half your competitors are already using. Our designers work closely with our <a class="in" href="ui-ux.php">UI/UX team</a>, so the look stays consistent from your feed to your website.'],
+    ['fa-brands fa-instagram', 'Instagram and Facebook Marketing', 'engage', 'For consumer brands, Instagram and Facebook are usually where new customers first come across you. We grow your following with posts, reels and stories made for your audience, reply to comments and DMs, and tidy up your profile and highlights so visitors know exactly what to do next. Selling online? We send that traffic to a <a class="in" href="shopify-development.php">Shopify store</a> built to convert.'],
+    ['fa-brands fa-linkedin-in', 'LinkedIn Brand Marketing', 'engage', 'For B2B companies, founders and professional firms, LinkedIn is where buying decisions quietly get made. We write and design posts for your company page and your leadership team, so you build trust with the people who actually sign off on purchases.'],
+    ['fa-solid fa-clapperboard', 'Reels and Short Video Content', 'create', 'Short video is where the reach is right now. We come up with reel ideas, write the hooks and scripts, plan the shoot and edit the final cut. Each one is tied to something you want to sell or say, not just a trending audio.'],
+    ['fa-solid fa-rectangle-ad', 'Paid Social Ads', 'measure', 'Organic reach only goes so far. When you need eyes on a launch or a steady flow of leads, our <a class="in" href="ppc.php">paid marketing (PPC)</a> team runs targeted Meta and LinkedIn campaigns, tests different creatives and watches your cost per lead every week.'],
+    ['fa-solid fa-chart-column', 'Analytics and Reporting', 'measure', 'Every month you get a plain-English report: what we posted, what worked, what didn\'t, how many leads or sales came from social, and what we\'re changing next. No vanity numbers padding out the slides.'],
+];
 ?>
-<section class="sx-sec sx-dark" id="services">
+<section class="sx-sec sx-dark">
     <div class="sx-wrap">
         <div class="sx-head">
-            <span class="sx-eyebrow sx-reveal">PPC Services</span>
-            <h2 class="sx-h2 sx-reveal" style="--d:.06s">Our <span class="sx-grad">PPC services in Mumbai</span></h2>
-            <p class="sx-lead sx-reveal" style="--d:.12s">Search, display, remarketing, social and shopping ads, backed by landing pages and tracking that show what your budget is doing. As a Google Ads agency in Mumbai and a Meta ads agency in Mumbai, we run each platform with the same care.</p>
+            <span class="sx-eyebrow sx-reveal">What We Do</span>
+            <h2 class="sx-h2 sx-reveal" style="--d:.06s">Social Media Marketing <span class="sx-grad">Services We Offer</span></h2>
+            <p class="sx-lead sx-reveal" style="--d:.12s">Our social media marketing services cover everything from the first audit to the monthly report. Take the full package, or pick only the parts you need.</p>
         </div>
-        <div class="sx-svc sx-reveal">
-            <div class="sx-tablist" role="tablist" aria-label="PPC services">
-<?php foreach ($sxTabs as $i => $t): $n = str_pad((string) ($i + 1), 2, '0', STR_PAD_LEFT); ?>
-                <button class="sx-tab" type="button" role="tab" id="sxTab<?php echo $n; ?>" aria-controls="sxPan<?php echo $n; ?>" aria-selected="<?php echo $i === 0 ? 'true' : 'false'; ?>" tabindex="<?php echo $i === 0 ? '0' : '-1'; ?>"><span class="n"><?php echo $n; ?></span><span><?php echo $t[1]; ?></span><i class="fa-solid fa-arrow-right arr" aria-hidden="true"></i></button>
+        <div class="sx-svc sx-reveal" id="sxSvc">
+            <div class="sx-tablist" role="tablist" aria-label="Social media marketing services">
+<?php foreach ($smSvcItems as $i => $s): $n = str_pad((string) ($i + 1), 2, '0', STR_PAD_LEFT); ?>
+                <button class="sx-tab" type="button" role="tab" id="sxTab<?php echo $n; ?>" aria-controls="sxPan<?php echo $n; ?>" aria-selected="<?php echo $i === 0 ? 'true' : 'false'; ?>" tabindex="<?php echo $i === 0 ? '0' : '-1'; ?>"><span class="n"><?php echo $n; ?></span><span><?php echo htmlspecialchars($s[1], ENT_QUOTES, 'UTF-8'); ?></span><i class="fa-solid fa-arrow-right arr" aria-hidden="true"></i></button>
 <?php endforeach; ?>
             </div>
             <div class="sx-panels">
-<?php foreach ($sxTabs as $i => $t): $n = str_pad((string) ($i + 1), 2, '0', STR_PAD_LEFT); ?>
+<?php foreach ($smSvcItems as $i => $s): $n = str_pad((string) ($i + 1), 2, '0', STR_PAD_LEFT); ?>
                 <article class="sx-panel mock" role="tabpanel" id="sxPan<?php echo $n; ?>" aria-labelledby="sxTab<?php echo $n; ?>" tabindex="0"<?php echo $i === 0 ? '' : ' hidden'; ?>>
                     <?php echo sx_mock($sxMocks[$i]); ?>
                     <div class="cp">
-                        <span class="num">SERVICE <?php echo $n; ?> / <?php echo $sxTabTotal; ?></span>
-                        <h3><?php echo $t[1]; ?></h3>
-                        <p><?php echo $t[2]; ?></p>
+                        <span class="num">SERVICE <?php echo $n; ?> / 07</span>
+                        <span class="sx-ico"><i class="<?php echo $s[0]; ?>"></i></span>
+                        <h3><?php echo htmlspecialchars($s[1], ENT_QUOTES, 'UTF-8'); ?></h3>
+                        <p><?php echo $s[3]; ?></p>
                         <div class="sx-actions"><a href="enquirynow.php" class="sx-btn sx-btn-white">Discuss This Service <i class="fa-solid fa-arrow-right"></i></a></div>
                     </div>
                 </article>
@@ -1089,159 +878,101 @@ $sxTabTotal = str_pad((string) count($sxTabs), 2, '0', STR_PAD_LEFT);
     <div class="sx-wrap">
         <div class="sx-head">
             <span class="sx-eyebrow sx-reveal">Our Process</span>
-            <h2 class="sx-h2 sx-reveal" style="--d:.06s">PPC services company in Mumbai: <span class="sx-grad">how we work</span></h2>
-            <p class="sx-lead sx-reveal" style="--d:.12s">We start with a conversation about your business. What does a customer look like? What does one sale or lead bring in? How much can you spend each month without stress? Those answers shape everything else.</p>
+            <h2 class="sx-h2 sx-reveal" style="--d:.06s">Our <span class="sx-grad">Social Media Strategy and Planning</span> Process</h2>
+            <p class="sx-lead sx-reveal" style="--d:.12s">Good social media strategy and planning is the difference between posting and marketing. Here's how we start with every new brand:</p>
         </div>
         <ol class="sx-steps" id="sxSteps">
-            <li class="sx-step sx-reveal"><span class="dot"><i class="fa-solid fa-comments"></i></span><div class="card"><span class="k">Step 01</span><h3>Understand your business</h3><p>We learn who your customer is, what one sale or lead brings in, and how much you can comfortably spend each month.</p></div></li>
-            <li class="sx-step sx-reveal" style="--d:.08s"><span class="dot"><i class="fa-solid fa-keyboard"></i></span><div class="card"><span class="k">Step 02</span><h3>Keyword research and ad writing</h3><p>We build the account step by step. We research keywords and write ads for each search intent.</p></div></li>
-            <li class="sx-step sx-reveal" style="--d:.16s"><span class="dot"><i class="fa-solid fa-rocket"></i></span><div class="card"><span class="k">Step 03</span><h3>Tracking and launch</h3><p>We set up tracking, then launch with a budget we can learn from.</p></div></li>
-            <li class="sx-step sx-reveal" style="--d:.24s"><span class="dot"><i class="fa-solid fa-flask"></i></span><div class="card"><span class="k">Step 04</span><h3>Test and refine</h3><p>In the first few weeks we test headlines, audiences and bids. After that, we keep refining until the numbers settle into something predictable.</p></div></li>
-            <li class="sx-step sx-reveal" style="--d:.32s"><span class="dot"><i class="fa-solid fa-file-lines"></i></span><div class="card"><span class="k">Step 05</span><h3>Regular reports</h3><p>You'll get regular reports, and you can ask us about any line.</p></div></li>
+            <li class="sx-step sx-reveal"><span class="dot"><i class="fa-solid fa-magnifying-glass-chart"></i></span><div class="card"><span class="k">Step 01</span><h3>Audit and discovery</h3><p>We look at your current pages, your competitors and your past results, then sit down with you to understand your goals, customers and budget.</p></div></li>
+            <li class="sx-step sx-reveal" style="--d:.08s"><span class="dot"><i class="fa-solid fa-users-viewfinder"></i></span><div class="card"><span class="k">Step 02</span><h3>Audience and competitor research</h3><p>We find out who's buying, where they spend time online, and what the brands around you are doing well (and not so well).</p></div></li>
+            <li class="sx-step sx-reveal" style="--d:.16s"><span class="dot"><i class="fa-solid fa-clipboard-list"></i></span><div class="card"><span class="k">Step 03</span><h3>Strategy and a 90-day plan</h3><p>You get a written strategy covering platforms, content types, posting frequency, tone of voice and the numbers we'll be judged on.</p></div></li>
+            <li class="sx-step sx-reveal" style="--d:.24s"><span class="dot"><i class="fa-solid fa-paper-plane"></i></span><div class="card"><span class="k">Step 04</span><h3>Create, publish and engage</h3><p>We produce the content, schedule it, and handle comments and messages so no lead goes cold.</p></div></li>
+            <li class="sx-step sx-reveal" style="--d:.32s"><span class="dot"><i class="fa-solid fa-chart-line"></i></span><div class="card"><span class="k">Step 05</span><h3>Measure and improve</h3><p>We review results every month and move budget and effort toward whatever is bringing in business.</p></div></li>
         </ol>
+        <p class="sx-note sx-reveal">Want to see how we think about content? Our <a class="in" href="blog.php">blog</a> has more.</p>
     </div>
 </section>
 
-<!-- ================= MANAGEMENT + GOOGLE ADS ================= -->
-<section class="sx-sec sx-soft">
-    <div class="sx-wrap">
-        <div class="sx-about">
-            <div class="sx-about-visual plain sx-reveal">
-                <img src="./assets/images/about/ppc-dashboard-800.webp" srcset="./assets/images/about/ppc-dashboard-520.webp 520w, ./assets/images/about/ppc-dashboard-800.webp 800w" sizes="(max-width: 991px) 80vw, 500px" width="800" height="852" loading="lazy" decoding="async" alt="3D PPC dashboard showing ad performance, conversions, ROAS, audience targeting, bid strategy, A/B testing and remarketing for a PPC company in Mumbai">
-            </div>
-            <div class="sx-body">
-                <span class="sx-eyebrow sx-reveal">PPC Management</span>
-                <h2 class="sx-h2 sx-reveal" style="--d:.06s">PPC management services and <span class="sx-grad">PPC marketing services</span></h2>
-                <p class="sx-lead sx-reveal" style="--d:.12s">Ads perform best when they fit the rest of your marketing. Your paid search should match your website, your social presence and your content. Our <a href="digital-marketing.php">digital marketing services in Mumbai</a> team can help you plan the full picture, including the <a href="content-marketing.php">content marketing</a> that supports your ads.</p>
-                <p class="sx-lead sx-reveal" style="--d:.18s">You don't have to buy everything at once. Most clients begin with one channel, see the results and expand from there.</p>
-                <h3 class="sx-reveal" style="margin-top:1.3rem;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--pt)">Start small, grow with proof</h3>
-                <ul class="sx-chips sx-reveal" style="margin-top:.8rem">
-                    <li><i class="fa-solid fa-check"></i>Begin with one channel</li><li><i class="fa-solid fa-check"></i>See the results</li><li><i class="fa-solid fa-check"></i>Expand from there</li><li><i class="fa-solid fa-check"></i>Ads that match your website</li><li><i class="fa-solid fa-check"></i>Paid search plus social and content</li><li><i class="fa-solid fa-check"></i>Full-picture marketing plan</li>
-                </ul>
-                <div class="sx-actions sx-reveal"><a href="contact.php" class="sx-btn">Contact Us <i class="fa-solid fa-arrow-right"></i></a></div>
-            </div>
-        </div>
-
-        <div class="sx-card2 sx-reveal">
-            <div>
-                <span class="sx-eyebrow">Google Ads</span>
-                <h2 class="sx-h2 sm">Google Ads management services <span class="sx-grad">for growing businesses</span></h2>
-                <p class="sx-lead">As a Google Ads agency in Mumbai, our Google Ads management services suit businesses that already know they want to advertise but don't have time to run it well. We handle the day-to-day work, and you get a clear summary every month.</p>
-                <p class="sx-lead" style="color:var(--ink);font-weight:700">You get a clear summary every month, and we flag problems before they become expensive.</p>
-            </div>
-            <div class="sx-grid c2 keep2" style="align-content:center">
-                <div class="sx-wy col" data-spot><span class="sx-ico"><i class="fa-solid fa-pause"></i></span><div><h3>Pausing wasteful keywords</h3><p>We cut the searches that spend your budget without bringing customers.</p></div></div>
-                <div class="sx-wy col" data-spot><span class="sx-ico"><i class="fa-solid fa-flask"></i></span><div><h3>Testing new ad copy</h3><p>We keep testing headlines and messages to improve results over time.</p></div></div>
-                <div class="sx-wy col" data-spot><span class="sx-ico"><i class="fa-solid fa-sliders"></i></span><div><h3>Adjusting bids</h3><p>We adjust bids so spend follows what is working.</p></div></div>
-                <div class="sx-wy col" data-spot><span class="sx-ico"><i class="fa-solid fa-circle-check"></i></span><div><h3>Checking conversions</h3><p>We confirm conversions are being recorded correctly.</p></div></div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ================= AGENCY + MEASURE ================= -->
-<section class="sx-sec">
-    <div class="sx-wrap sx-split">
-        <div>
-            <span class="sx-eyebrow sx-reveal">PPC Agency</span>
-            <h2 class="sx-h2 sm sx-reveal" style="--d:.06s">PPC advertising company and PPC agency work <span class="sx-grad">for every size of business</span></h2>
-            <p class="sx-lead sx-reveal" style="--d:.12s">Some clients come to us with a small monthly budget, and others run campaigns across several cities. Our approach stays the same either way. If you're comparing a PPC agency with an in-house hire, we can talk through what makes sense for your budget and team.</p>
-            <div class="sx-list sx-reveal" style="--d:.16s;margin-top:1.2rem">
-                <div class="sx-wy" data-spot><span class="sx-ico"><i class="fa-solid fa-flag-checkered"></i></span><div><h3>Start with a clear goal</h3><p>Every account begins with what you want: leads, sales or enquiries, and what each one is worth to you.</p></div></div>
-                <div class="sx-wy" data-spot><span class="sx-ico"><i class="fa-solid fa-ruler"></i></span><div><h3>Measure what matters</h3><p>We track the numbers that connect to your business, not just the ones that look good in a report.</p></div></div>
-                <div class="sx-wy" data-spot><span class="sx-ico"><i class="fa-solid fa-arrow-trend-up"></i></span><div><h3>Grow only when the numbers support it</h3><p>Budgets and campaigns expand when the results justify it, whether you run in one city or several.</p></div></div>
-            </div>
-            <div class="sx-actions sx-reveal"><a href="enquirynow.php" class="sx-btn">Enquire Now <i class="fa-solid fa-arrow-right"></i></a></div>
-        </div>
-        <aside class="sx-ind sx-reveal" style="--d:.1s">
-            <span class="sx-eyebrow">Reporting</span>
-            <h2 class="sx-h2 sm">How we measure <span class="sx-grad">PPC success</span></h2>
-            <p class="sx-lead">We track click-through rate, conversion rate, cost per acquisition and return on ad spend. Where possible, we also check lead quality, because a cheap lead that never buys isn't a win.</p>
-            <ul style="grid-template-columns:1fr">
-                <li class="t"><i class="fa-solid fa-computer-mouse"></i><span>Click-through rate</span><small>How often people who see your ad choose to click it.</small></li>
-                <li class="t"><i class="fa-solid fa-percent"></i><span>Conversion rate</span><small>How many visitors become calls, form fills or purchases.</small></li>
-                <li class="t"><i class="fa-solid fa-hand-holding-dollar"></i><span>Cost per acquisition</span><small>What it costs you to win one lead or customer.</small></li>
-                <li class="t"><i class="fa-solid fa-coins"></i><span>Return on ad spend</span><small>How much revenue your ad budget brings back.</small></li>
-                <li class="t"><i class="fa-solid fa-user-check"></i><span>Lead quality</span><small>Whether the leads you get are the ones that actually buy.</small></li>
-            </ul>
-        </aside>
-    </div>
-</section>
-
-<!-- ================= INDUSTRIES + WHY MUMBAI ================= -->
+<!-- ================= WHY + INDUSTRIES ================= -->
 <section class="sx-sec sx-soft">
     <div class="sx-wrap sx-split">
         <div>
-            <span class="sx-eyebrow sx-reveal">Industries We Serve</span>
-            <h2 class="sx-h2 sm sx-reveal" style="--d:.06s">PPC for <span class="sx-grad">Every Industry We Serve</span></h2>
-            <p class="sx-lead sx-reveal" style="--d:.12s">Campaigns are planned around your industry and the parts of Mumbai you want to reach. We work with:</p>
+            <span class="sx-eyebrow sx-reveal">Why Technofra</span>
+            <h2 class="sx-h2 sm sx-reveal" style="--d:.06s">Why Choose Technofra as Your <span class="sx-grad">Social Media Marketing Agency in Mumbai</span></h2>
+            <p class="sx-lead sx-reveal" style="--d:.12s">Plenty of agencies can make a nice-looking post. Here's what you get with us:</p>
             <div class="sx-why">
-                <div class="sx-wy sx-reveal" data-spot><span class="sx-ico"><i class="fa-solid fa-bag-shopping"></i></span><div><h3>Retail and D2C brands</h3><p>Reach shoppers online and bring them to your store or website.</p></div></div>
-                <div class="sx-wy sx-reveal" data-spot><span class="sx-ico"><i class="fa-solid fa-building"></i></span><div><h3>Real estate developers and brokers</h3><p>Generate property enquiries from buyers who are actively searching.</p></div></div>
-                <div class="sx-wy sx-reveal" data-spot><span class="sx-ico"><i class="fa-solid fa-spa"></i></span><div><h3>Clinics, salons and wellness brands</h3><p>Help nearby customers find you and book with confidence.</p></div></div>
-                <div class="sx-wy sx-reveal" data-spot><span class="sx-ico"><i class="fa-solid fa-utensils"></i></span><div><h3>Restaurants, cafes and cloud kitchens</h3><p>Keep your brand visible where people decide what to eat.</p></div></div>
-                <div class="sx-wy sx-reveal" data-spot><span class="sx-ico"><i class="fa-solid fa-graduation-cap"></i></span><div><h3>Schools, coaching centres and edtech</h3><p>Reach parents and students when they compare options.</p></div></div>
-                <div class="sx-wy sx-reveal" data-spot><span class="sx-ico"><i class="fa-solid fa-industry"></i></span><div><h3>B2B, manufacturing and IT services firms</h3><p>Build trust with the people who sign off on purchases.</p></div></div>
+                <article class="sx-wy sx-reveal" data-spot><span class="sx-ico"><i class="fa-solid fa-location-dot"></i></span><div><h3>We know the Mumbai market</h3><p>We write in English, Hindi or Hinglish depending on who you're talking to, and we time campaigns around local festivals and buying seasons.</p></div></article>
+                <article class="sx-wy sx-reveal" style="--d:.06s" data-spot><span class="sx-ico"><i class="fa-solid fa-bullseye"></i></span><div><h3>We report on leads, not likes</h3><p>Followers are nice. Enquiries pay the bills. Our reports show both, but we hold ourselves to the second.</p></div></article>
+                <article class="sx-wy sx-reveal" style="--d:.12s" data-spot><span class="sx-ico"><i class="fa-solid fa-layer-group"></i></span><div><h3>Everything under one roof</h3><p>Social works best alongside a fast website, solid SEO and a way to capture leads. We do all of it in-house, so you're not juggling four vendors.</p></div></article>
+                <article class="sx-wy sx-reveal" style="--d:.18s" data-spot><span class="sx-ico"><i class="fa-solid fa-people-group"></i></span><div><h3>You talk to the people doing the work</h3><p>You'll always know who is handling your account and how to reach them. Meet <a class="in" href="our-team.php">our team</a> or read more <a class="in" href="about-us.php">about Technofra</a>.</p></div></article>
+                <article class="sx-wy wide sx-reveal" style="--d:.24s" data-spot><span class="sx-ico"><i class="fa-solid fa-award"></i></span><div><h3>Work you can check</h3><p>49+ brands supported and a 98% client satisfaction rate. Have a look at our <a class="in" href="portfolios.php">portfolio</a> before you decide.</p></div></article>
             </div>
         </div>
         <aside class="sx-ind sx-reveal" style="--d:.1s">
-            <span class="sx-eyebrow">Based in Mumbai</span>
-            <h2 class="sx-h2 sm">Why businesses in <span class="sx-grad">Mumbai work with us</span></h2>
-            <p class="sx-lead">We're based in Mumbai, so you can meet our team in person and get quick answers when something needs attention.</p>
-            <ul style="grid-template-columns:1fr">
-                <li class="t"><i class="fa-solid fa-briefcase"></i><a href="portfolios.php" style="color:#fff;border-bottom:2px solid rgba(143,224,250,.45)">Our portfolio</a><small>Look through our portfolio to see past work.</small></li>
-                <li class="t"><i class="fa-solid fa-building"></i><a href="about-us.php" style="color:#fff;border-bottom:2px solid rgba(143,224,250,.45)">About us</a><small>Read about our background on the about us page.</small></li>
-                <li class="t"><i class="fa-solid fa-people-group"></i><a href="our-team.php" style="color:#fff;border-bottom:2px solid rgba(143,224,250,.45)">Our team</a><small>Meet the people who'll run your campaigns on the our team page.</small></li>
+            <span class="sx-eyebrow">Industries</span>
+            <h2 class="sx-h2 sm">Who Our <span class="sx-grad">Social Media Marketing Services</span> Are For</h2>
+            <p class="sx-lead">As a social media marketing agency in Mumbai, we work with startups, local businesses and established companies. Our social media marketing services are shaped around your industry, because what works for a cafe in Bandra won't work for a steel manufacturer in Bhiwandi. We work with:</p>
+            <ul>
+                <li><i class="fa-solid fa-bag-shopping"></i>Retail and D2C brands selling online or in-store</li>
+                <li><i class="fa-solid fa-building"></i>Real estate developers and brokers</li>
+                <li><i class="fa-solid fa-spa"></i>Clinics, salons and wellness brands</li>
+                <li><i class="fa-solid fa-utensils"></i>Restaurants, cafes and cloud kitchens</li>
+                <li><i class="fa-solid fa-graduation-cap"></i>Schools, coaching centres and edtech</li>
+                <li><i class="fa-solid fa-industry"></i>B2B, manufacturing and IT services firms</li>
             </ul>
         </aside>
     </div>
 </section>
 
-<?php if (!empty($pgProof)): ?>
-<section class="sx-sec">
-    <div class="sx-wrap">
-        <div class="sx-head"><span class="sx-eyebrow sx-reveal">Results</span><h2 class="sx-h2 sx-reveal" style="--d:.06s">Campaign <span class="sx-grad">Results</span></h2><p class="sx-lead sx-reveal" style="--d:.12s">Real PPC results from businesses we have worked with.</p></div>
-        <div class="sx-proof">
-<?php foreach ($pgProof as $pgP): ?>
-            <div class="sx-pr sx-reveal"><b><?php echo htmlspecialchars($pgP['metric'], ENT_QUOTES, 'UTF-8'); ?></b><h3><?php echo htmlspecialchars($pgP['title'], ENT_QUOTES, 'UTF-8'); ?></h3><p><?php echo htmlspecialchars($pgP['text'], ENT_QUOTES, 'UTF-8'); ?></p></div>
-<?php endforeach; ?>
-        </div>
-    </div>
-</section>
-<?php endif; ?>
-
-<!-- ================= LOCAL ================= -->
+<!-- ================= CHOOSING + FULL-SERVICE ================= -->
 <section class="sx-sec sx-dark">
-    <div class="sx-wrap sx-local">
+    <div class="sx-wrap sx-duo">
         <div>
-            <span class="sx-eyebrow sx-reveal">Visit or Call Us</span>
-            <h2 class="sx-h2 sm sx-reveal" style="--d:.06s">PPC Company in Mumbai, <span class="sx-grad">Close to You</span></h2>
-            <p class="sx-lead sx-reveal" style="--d:.12s">Our office is at Office No. 501, 5th Floor, Ghanshyam Enclave, New Link Road, Kandivali (West), Mumbai 400067. Meet us in person or work with us over calls and video meetings.</p>
-            <div class="sx-areas sx-reveal"><?php foreach ($pgAreas as $pgArea): ?><span><?php echo htmlspecialchars($pgArea, ENT_QUOTES, 'UTF-8'); ?></span><?php endforeach; ?></div>
-            <div class="sx-contact sx-reveal">
-                <div class="sx-ct"><span class="sx-ico"><i class="fa-solid fa-location-dot"></i></span><div><h3>Office</h3><p>Office No. 501, 5th Floor, Ghanshyam Enclave, New Link Road, Kandivali (West), Mumbai 400067</p></div></div>
-                <div class="sx-ct"><span class="sx-ico"><i class="fa-solid fa-phone"></i></span><div><h3>Phone</h3><a href="tel:+918080803374">+91 8080 80 3374</a></div></div>
-                <div class="sx-ct"><span class="sx-ico"><i class="fa-solid fa-envelope"></i></span><div><h3>Email</h3><a href="mailto:info@technofra.com">info@technofra.com</a></div></div>
-            </div>
-            <div class="sx-actions sx-reveal"><a class="sx-btn sx-btn-white sx-btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Ghanshyam+Enclave+New+Link+Road+Kandivali+West+Mumbai+400067" target="_blank" rel="noopener">Get Directions <i class="fa-solid fa-diamond-turn-right"></i></a><a class="sx-btn sx-btn-ghost sx-btn-sm" href="contact.php">Contact Us <i class="fa-solid fa-arrow-right"></i></a></div>
+            <span class="sx-eyebrow sx-reveal">Choosing an Agency</span>
+            <h2 class="sx-h2 sm sx-reveal" style="--d:.06s">How to Pick From the <span class="sx-grad">Best Social Media Marketing Companies in Mumbai</span></h2>
+            <p class="sx-lead sx-reveal" style="--d:.12s">If you're comparing the best social media marketing companies in Mumbai, the shortlist gets long fast. These questions usually make the choice easier:</p>
+            <ol class="sx-qs sx-reveal" style="--d:.16s">
+                <li>Can they show results for businesses like yours, with real numbers and not just screenshots of likes?</li>
+                <li>Who exactly will work on your account, and can you speak to them directly?</li>
+                <li>Is the content made in-house, or are design and video outsourced?</li>
+                <li>What will they report every month, and how do they define success?</li>
+                <li>Is there a long lock-in, and do you keep your pages and content if you leave?</li>
+                <li>Can they help beyond social, with your website, SEO and ads, when you need it?</li>
+            </ol>
+            <p class="sx-callout sx-reveal">We're happy to answer every one of these on a call. And if another agency is a better fit for you, we'll say so.</p>
         </div>
-        <div class="sx-map sx-reveal" id="sxMap">
-            <div class="sx-map-in"><span class="sx-pin"><i class="fa-solid fa-location-dot"></i></span><p>Technofra, Ghanshyam Enclave, New Link Road, Kandivali (West), Mumbai</p><button type="button" class="sx-btn sx-btn-ghost sx-btn-sm" id="sxMapBtn" data-src="https://www.google.com/maps?q=Ghanshyam+Enclave,+New+Link+Road,+Kandivali+West,+Mumbai+400067&amp;output=embed">Load Interactive Map <i class="fa-solid fa-map"></i></button></div>
+        <div>
+            <span class="sx-eyebrow sx-reveal">Full-Service</span>
+            <h2 class="sx-h2 sm sx-reveal" style="--d:.06s">Social Media Marketing Works Better With the <span class="sx-grad">Rest of Your Digital Marketing</span></h2>
+            <p class="sx-lead sx-reveal" style="--d:.12s">Social media brings people in. What happens next depends on the rest of your setup. Because Technofra is a full-service <a class="in" href="digital-marketing.php">digital marketing</a> company, we can join the dots in a way a standalone social media marketing agency usually can't:</p>
+            <div class="sx-tiles">
+                <div class="sx-tile sx-reveal" data-spot><span class="sx-ico"><i class="fa-solid fa-laptop-code"></i></span><h3>Your website</h3><p>Traffic from social should land on a site that loads fast and makes it easy to act. Our <a class="in" href="web-design-and-development.php">web design and development</a> team builds them, on <a class="in" href="wordpress.php">WordPress</a> or fully custom.</p></div>
+                <div class="sx-tile sx-reveal" style="--d:.06s" data-spot><span class="sx-ico"><i class="fa-solid fa-magnifying-glass"></i></span><h3>Search</h3><p>People who see you on Instagram often Google you next. <a class="in" href="seo.php">Search engine optimization (SEO)</a> makes sure they find you, not a competitor.</p></div>
+                <div class="sx-tile sx-reveal" style="--d:.12s" data-spot><span class="sx-ico"><i class="fa-solid fa-address-book"></i></span><h3>Leads and follow-ups</h3><p>Every enquiry from social can flow straight into a CRM so your sales team follows up on time. We build <a class="in" href="crm-development.php">custom CRM software</a>, and our My CRM app lets you manage leads from your phone.</p></div>
+                <div class="sx-tile sx-reveal" style="--d:.18s" data-spot><span class="sx-ico"><i class="fa-solid fa-gem"></i></span><h3>Brand identity</h3><p>If your logo, colours or tone need work before you go big on social, our branding studio <a class="in" href="https://markidentitiez.com/" target="_blank" rel="noopener">Mark Identitiez</a> can help.</p></div>
+            </div>
         </div>
     </div>
 </section>
 
-<!-- ================= CTA ================= -->
+<!-- ================= CTA + CONTACT ================= -->
 <section class="sx-cta">
     <div class="sx-wrap">
         <div class="sx-cta-card sx-reveal">
-            <div class="sx-cta-in one">
+            <div class="sx-cta-in">
                 <div>
-                    <span class="sx-eyebrow">Get a Custom Quote</span>
-                    <h2>Ready to Work With a <span>PPC Company in Mumbai?</span></h2>
-                    <p>Pricing depends on the scope of work, your monthly ad spend and the platforms you use. We give a custom quote after a short call about your goals.</p>
-                    <p>Whether you need Google Ads management services, Meta Ads management or a full PPC marketing plan, tell us what you want to achieve and we'll show you how we would approach it.</p>
-                    <div class="sx-actions"><a href="enquirynow.php" class="sx-btn sx-btn-white">Enquiry Now <i class="fa-solid fa-arrow-right"></i></a><a href="contact.php" class="sx-btn sx-btn-ghost">Contact Us <i class="fa-solid fa-arrow-right"></i></a></div>
+                    <span class="sx-eyebrow">Turn Followers Into Leads and Customers</span>
+                    <h2>Talk to a Social Media Marketing Agency in Mumbai</h2>
+                    <p>Whether you're starting from zero or your pages have gone quiet, we'll show you where you stand and what we'd do about it. No jargon, no pressure.</p>
+                    <p>Call us on +91 8080 80 3374, email info@technofra.com or <a href="enquirynow.php">send us an enquiry</a>. You can also <a href="contact.php">visit our office</a> in Kandivali (West), Mumbai.</p>
+                    <div class="sx-actions">
+                        <a href="enquirynow.php" class="sx-btn sx-btn-white">Send an Enquiry <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="tel:+918080803374" class="sx-btn sx-btn-ghost">Call +91 8080 80 3374 <i class="fa-solid fa-phone"></i></a>
+                    </div>
+                </div>
+                <div class="sx-contact">
+                    <div class="sx-ct"><span class="sx-ico"><i class="fa-solid fa-location-dot"></i></span><div><h3>Office</h3><p>Office No. 501, 5th Floor, Ghanshyam Enclave, New Link Road, Kandivali (West), Mumbai 400067</p></div></div>
+                    <div class="sx-ct"><span class="sx-ico"><i class="fa-solid fa-phone"></i></span><div><h3>Phone</h3><a href="tel:+918080803374">+91 8080 80 3374</a></div></div>
+                    <div class="sx-ct"><span class="sx-ico"><i class="fa-solid fa-envelope"></i></span><div><h3>Email</h3><a href="mailto:info@technofra.com">info@technofra.com</a></div></div>
                 </div>
             </div>
         </div>
@@ -1254,24 +985,29 @@ $sxTabTotal = str_pad((string) count($sxTabs), 2, '0', STR_PAD_LEFT);
         <div class="sx-faq-top">
         <div>
             <span class="sx-eyebrow sx-reveal">FAQ</span>
-            <h2 class="sx-h2 sm sx-reveal" style="--d:.06s">Frequently asked questions about our <span class="sx-grad">PPC company</span></h2>
-            <p class="sx-lead sx-reveal" style="--d:.12s">Straight answers on PPC services, platforms, reporting, results and pricing.</p>
-            <p class="sx-lead sx-reveal">Talk to our PPC experts: <a href="tel:+918080803374">+91 8080 80 3374</a> &middot; <a href="mailto:info@technofra.com">info@technofra.com</a></p>
+            <h2 class="sx-h2 sm sx-reveal" style="--d:.06s">Frequently Asked Questions About Our <span class="sx-grad">Social Media Marketing Services</span></h2>
+            <p class="sx-lead sx-reveal" style="--d:.12s">Straight answers on cost, timelines, platforms, ads and how we measure success.</p>
         </div>
-<img class="sx-faq-img sx-reveal" src="./assets/images/about/faq-illustration.webp" width="800" height="565" loading="lazy" decoding="async" alt="Question mark illustration for frequently asked questions about PPC services in Mumbai">
+<img class="sx-faq-img sx-reveal" src="./assets/images/new/social-media-faq-mumbai-640.webp" width="640" height="496" loading="lazy" decoding="async" alt="3D FAQ speech bubble with Instagram, Facebook, LinkedIn, YouTube and TikTok icons for frequently asked questions about social media marketing in Mumbai" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='./assets/images/new/smmfq.png'">
         </div>
         <div class="sx-acc sx-acc2" id="sxAcc">
-<?php $sxHalf = (int) ceil(count($pgFaqs) / 2); ?>
-<?php foreach ($pgFaqs as $pgI => $pgF):
-    $pgNum = str_pad((string) ($pgI + 1), 2, '0', STR_PAD_LEFT);
-    $pgOpen = $pgI === 0;
-    $pgAns = (isset($pgF[2]) && $pgF[2] !== '') ? $pgF[2] : htmlspecialchars($pgF[1], ENT_QUOTES, 'UTF-8'); ?>
-<?php if ($pgI === 0): ?>            <div class="sx-acc-col">
-<?php elseif ($pgI === $sxHalf): ?>            </div><div class="sx-acc-col">
+<?php $sxHalf = (int) ceil(count($smFaqs) / 2); ?>
+<?php foreach ($smFaqs as $smIndex => $smFaq):
+    $smNum = str_pad((string) ($smIndex + 1), 2, '0', STR_PAD_LEFT); $smOpen = $smIndex === 0; ?>
+<?php if ($smIndex === 0): ?>            <div class="sx-acc-col">
+<?php elseif ($smIndex === $sxHalf): ?>            </div><div class="sx-acc-col">
 <?php endif; ?>
-            <div class="sx-acc-item sx-reveal<?php echo $pgOpen ? ' is-open' : ''; ?>" style="--d:<?php echo min($pgI, 5) * 0.05; ?>s">
-                <h3 class="sx-acc-h"><button class="sx-acc-btn" type="button" aria-expanded="<?php echo $pgOpen ? 'true' : 'false'; ?>" aria-controls="sxPanel<?php echo $pgNum; ?>" id="sxBtn<?php echo $pgNum; ?>"><span class="sx-acc-n"><?php echo $pgNum; ?></span><span class="sx-acc-q"><?php echo htmlspecialchars($pgF[0], ENT_QUOTES, 'UTF-8'); ?></span><span class="sx-acc-t"><i class="fa-solid fa-plus"></i></span></button></h3>
-                <div class="sx-acc-panel" id="sxPanel<?php echo $pgNum; ?>" role="region" aria-labelledby="sxBtn<?php echo $pgNum; ?>"><div class="sx-acc-in"><p><?php echo $pgAns; ?></p></div></div>
+            <div class="sx-acc-item sx-reveal<?php echo $smOpen ? ' is-open' : ''; ?>" style="--d:<?php echo min($smIndex, 5) * 0.05; ?>s">
+                <h3 class="sx-acc-h">
+                    <button class="sx-acc-btn" type="button" aria-expanded="<?php echo $smOpen ? 'true' : 'false'; ?>" aria-controls="sxPanel<?php echo $smNum; ?>" id="sxBtn<?php echo $smNum; ?>">
+                        <span class="sx-acc-n"><?php echo $smNum; ?></span>
+                        <span class="sx-acc-q"><?php echo htmlspecialchars($smFaq[0], ENT_QUOTES, 'UTF-8'); ?></span>
+                        <span class="sx-acc-t"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                </h3>
+                <div class="sx-acc-panel" id="sxPanel<?php echo $smNum; ?>" role="region" aria-labelledby="sxBtn<?php echo $smNum; ?>">
+                    <div class="sx-acc-in"><p><?php echo htmlspecialchars($smFaq[1], ENT_QUOTES, 'UTF-8'); ?></p></div>
+                </div>
             </div>
 <?php endforeach; ?>
             </div>
@@ -1333,8 +1069,9 @@ $sxTabTotal = str_pad((string) count($sxTabs), 2, '0', STR_PAD_LEFT);
         hero.addEventListener('pointerleave', function () { hero.style.setProperty('--px', 0); hero.style.setProperty('--py', 0); });
     }
 
-    /* tab groups (click / keyboard, no auto-slide) */
-    [].forEach.call(d.querySelectorAll('.sx-svc'), function (svc) {
+    /* services tabs (click / keyboard, no auto-slide) */
+    var svc = d.getElementById('sxSvc');
+    if (svc) {
         var tabs = [].slice.call(svc.querySelectorAll('[role="tab"]'));
         var select = function (tab, focus) {
             tabs.forEach(function (t) {
@@ -1365,7 +1102,7 @@ $sxTabTotal = str_pad((string) count($sxTabs), 2, '0', STR_PAD_LEFT);
                 if (n) { e.preventDefault(); select(n, true); }
             });
         });
-    });
+    }
 
     /* FAQ accordion */
     var acc = d.getElementById('sxAcc');
@@ -1390,18 +1127,7 @@ $sxTabTotal = str_pad((string) count($sxTabs), 2, '0', STR_PAD_LEFT);
         };
         upd(); window.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd);
     }
-    /* load Google map only when asked (keeps page fast) */
-    var mb = d.getElementById('sxMapBtn');
-    if (mb) {
-        mb.addEventListener('click', function () {
-            var box = d.getElementById('sxMap'), f = d.createElement('iframe');
-            f.src = mb.getAttribute('data-src'); f.title = 'Map showing the Technofra office in Kandivali West, Mumbai';
-            f.loading = 'lazy'; f.referrerPolicy = 'no-referrer-when-downgrade'; f.setAttribute('allowfullscreen', '');
-            box.innerHTML = ''; box.appendChild(f);
-        });
-    }
 })();
 </script>
-
 
 <?php include __DIR__ . '/footer.php'; ?>
