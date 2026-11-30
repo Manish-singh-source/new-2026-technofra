@@ -1,7 +1,8 @@
 <?php
 $pageTitle = 'SEO Agency in Mumbai | SEO Services Company | Technofra';
 $metaDescription = 'Looking for the best SEO agency in Mumbai? Technofra provides result-driven SEO services to improve rankings, organic traffic, leads and online visibility.';
-$metaKeywords = 'SEO company in Mumbai, SEO services Mumbai, Local SEO services, SEO company in Mumbai for small business, Affordable SEO services in Mumbai, SEO company in Kandivali, Local SEO services in Kandivali, Best SEO company in Mumbai, SEO services, SEO agency in mumbai, Local SEO services, best seo agency, SEO strategy, SEO professionals, Ecommerce SEO';
+// Target keywords: kept here for reference only, never output to the page (stays private on the server)
+$targetKeywords = 'SEO company in Mumbai, SEO services Mumbai, Local SEO services, SEO company in Mumbai for small business, Affordable SEO services in Mumbai, SEO company in Kandivali, Local SEO services in Kandivali, Best SEO company in Mumbai, SEO services, SEO agency in mumbai, Local SEO services, best seo agency, SEO strategy, SEO professionals, Ecommerce SEO';
 include __DIR__ . '/header.php';
 
 

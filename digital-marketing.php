@@ -1,7 +1,8 @@
 <?php
 $pageTitle = 'Digital Marketing Agency in Mumbai | Technofra';
 $metaDescription = 'Looking for a digital marketing agency in Mumbai? Technofra is a results-driven digital marketing company offering SEO, PPC, social media, content marketing and lead generation.';
-$metaKeywords = 'Digital marketing Company in Mumbai, Digital marketing services Mumbai, Performance marketing Company, Digital marketing company in Mumbai for small business, Lead generation digital marketing company Mumbai, Digital marketing company in Kandivali, Digital marketing, Digital marketing company, Digital marketing agency, Digital marketing services, Online marketing agency, Internet marketing company';
+// Target keywords: kept here for reference only, never output to the page (stays private on the server)
+$targetKeywords = 'Digital marketing Company in Mumbai, Digital marketing services Mumbai, Performance marketing Company, Digital marketing company in Mumbai for small business, Lead generation digital marketing company Mumbai, Digital marketing company in Kandivali, Digital marketing, Digital marketing company, Digital marketing agency, Digital marketing services, Online marketing agency, Internet marketing company';
 $bodyClass = 'hero-video-page';
 include __DIR__ . '/header.php';
 ?>
