@@ -1,0 +1,2 @@
+RewriteEngine On
+RewriteRule ^crm-development-company-mumbai/?$ crm-development.php [L,NC]
