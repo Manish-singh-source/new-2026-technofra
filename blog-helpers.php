@@ -34,7 +34,7 @@ function blog_url($path = '')
 {
     if ($path === 'admin') return blog_base_path() . '/blog-admin/';
     $url = blog_base_path() . '/blog/';
-    return $path === '' ? $url : $url . '?post=' . rawurlencode(trim((string) $path, '/'));
+    return $path === '' ? $url : $url . rawurlencode(trim((string) $path, '/'));
 }
 
 function blog_storage_directory()

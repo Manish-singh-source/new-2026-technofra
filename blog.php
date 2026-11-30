@@ -8,7 +8,12 @@ $bodyClass = 'tf-blog-page';
 $forceBlackHeader = true;
 $posts = blog_live_posts(blog_load_posts());
 
-$requestedSlug = trim((string) ($_GET['post'] ?? ''), '/');
+$requestedSlug = (string) ($_GET['post'] ?? '');
+if ($requestedSlug === '') {
+    $queryKey = explode('&', (string) ($_SERVER['QUERY_STRING'] ?? ''), 2)[0];
+    $requestedSlug = strpos($queryKey, '=') === false ? rawurldecode($queryKey) : '';
+}
+$requestedSlug = trim($requestedSlug, '/');
 $currentPost = $requestedSlug === '' ? null : blog_find_post($posts, $requestedSlug);
 $notFound = $requestedSlug !== '' && $currentPost === null;
 if ($notFound) {
