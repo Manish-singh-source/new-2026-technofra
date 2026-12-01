@@ -503,18 +503,18 @@ $offcanvasLogoUrl = 'assets/images/new/logo.png?v=' . $logoAssetVersion;
         <li class="sub-menu">
             <a href="#">Service</a>
             <ul>
-                <li><a href="web-design-and-development.php">Web Design & Development</a></li>
+                <li><a href="web-development-company-mumbai/">Web Design & Development</a></li>
                 <li><a href='shopify-development.php'>Shopify</a></li>
                 <li><a href='wordpress.php'>WordPress</a></li>
-                <li><a href="crm-development.php">CRM Development</a></li>
+                <li><a href="crm-development-company-mumbai/">CRM Development</a></li>
                 <li><a href='app-development.php'>App Development</a></li>
-                <li><a href='digital-marketing.php'>Digital Marketing</a></li>
-                <li><a href="seo.php">Search Engine Optimization (SEO)</a></li>
-                <li><a href='ppc.php'>Paid Marketing (PPC)</a></li>
-                <li><a href="social-media-marketing.php">Social Media Marketing</a></li>
-                <li><a href='content-marketing.php'>Content Marketing</a></li>
+                <li><a href='digital-marketing-agency-mumbai/'>Digital Marketing</a></li>
+                <li><a href="seo-agency-mumbai/">Search Engine Optimization (SEO)</a></li>
+                <li><a href='ppc-company-mumbai/'>Paid Marketing (PPC)</a></li>
+                <li><a href="social-media-marketing-agency-mumbai/">Social Media Marketing</a></li>
+                <li><a href='content-marketing-company-mumbai/'>Content Marketing</a></li>
                 <li><a href='https://markidentitiez.com/' target="_blank">Branding</a></li>
-                <li><a href='ui-ux.php'>UI/UX</a></li>
+                <li><a href='ui-ux-design-services-mumbai/'>UI/UX</a></li>
                 <li><a href='domain-hosting.php'>Domain & Hosting</a></li>
                 <li><a href="it-infrastructure.php">IT Infrastructure</a></li>
             </ul>
@@ -583,10 +583,10 @@ $offcanvasLogoUrl = 'assets/images/new/logo.png?v=' . $logoAssetVersion;
                                     <div class="mega-menu-group">
                                         <h4 class="mega-menu-heading">Web & App Solutions</h4>
                                         <ul class="mega-menu-list">
-                                            <li><a href="web-design-and-development.php"><span class="mega-menu-icon"><i class="fa-solid fa-display"></i></span><span>Web Design & Development</span></a></li>
+                                            <li><a href="web-development-company-mumbai/"><span class="mega-menu-icon"><i class="fa-solid fa-display"></i></span><span>Web Design & Development</span></a></li>
                                             <li><a href='shopify-development.php'><span class="mega-menu-icon"><i class="fa-solid fa-code"></i></span><span>Shopify</span></a></li>
                                             <li><a href='wordpress.php'><span class="mega-menu-icon"><i class="fa-brands fa-wordpress-simple"></i></span><span>WordPress</span></a></li>
-                                            <li><a href="crm-development.php"><span class="mega-menu-icon"><i class="fa-solid fa-puzzle-piece"></i></span><span>CRM Development</span></a></li>
+                                            <li><a href="crm-development-company-mumbai/"><span class="mega-menu-icon"><i class="fa-solid fa-puzzle-piece"></i></span><span>CRM Development</span></a></li>
                                             <li><a href='app-development.php'><span class="mega-menu-icon"><i class="fa-solid fa-mobile-screen-button"></i></span><span>App Development</span></a></li>
                                         </ul>
                                     </div>
@@ -595,11 +595,11 @@ $offcanvasLogoUrl = 'assets/images/new/logo.png?v=' . $logoAssetVersion;
                                     <div class="mega-menu-group">
                                         <h4 class="mega-menu-heading">Online Marketing Services</h4>
                                         <ul class="mega-menu-list">
-                                            <li><a href='digital-marketing.php'><span class="mega-menu-icon"><i class="fa-solid fa-chart-line"></i></span><span>Digital Marketing</span></a></li>
-                                            <li><a href='seo.php'><span class="mega-menu-icon"><i class="fa-solid fa-magnifying-glass"></i></span><span>Search Engine Optimization (SEO)</span></a></li>
-                                            <li><a href='ppc.php'><span class="mega-menu-icon"><i class="fa-solid fa-bullhorn"></i></span><span>Paid Marketing (PPC)</span></a></li>
-                                            <li><a href="social-media-marketing.php"><span class="mega-menu-icon"><i class="fa-solid fa-share-nodes"></i></span><span>Social Media Marketing</span></a></li>
-                                            <li><a href='content-marketing.php'><span class="mega-menu-icon"><i class="fa-solid fa-pen-nib"></i></span><span>Content Marketing</span></a></li>
+                                            <li><a href='digital-marketing-agency-mumbai/'><span class="mega-menu-icon"><i class="fa-solid fa-chart-line"></i></span><span>Digital Marketing</span></a></li>
+                                            <li><a href='seo-agency-mumbai/'><span class="mega-menu-icon"><i class="fa-solid fa-magnifying-glass"></i></span><span>Search Engine Optimization (SEO)</span></a></li>
+                                            <li><a href='ppc-company-mumbai/'><span class="mega-menu-icon"><i class="fa-solid fa-bullhorn"></i></span><span>Paid Marketing (PPC)</span></a></li>
+                                            <li><a href="social-media-marketing-agency-mumbai/"><span class="mega-menu-icon"><i class="fa-solid fa-share-nodes"></i></span><span>Social Media Marketing</span></a></li>
+                                            <li><a href='content-marketing-company-mumbai/'><span class="mega-menu-icon"><i class="fa-solid fa-pen-nib"></i></span><span>Content Marketing</span></a></li>
                                         </ul>
                                     </div>
                                 </li>
@@ -608,7 +608,7 @@ $offcanvasLogoUrl = 'assets/images/new/logo.png?v=' . $logoAssetVersion;
                                         <h4 class="mega-menu-heading">Branding</h4>
                                         <ul class="mega-menu-list">
                                             <li><a href='https://markidentitiez.com/' target="_blank"><span class="mega-menu-icon"><i class="fa-solid fa-palette"></i></span><span>Branding</span></a></li>
-                                            <li><a href='ui-ux.php'><span class="mega-menu-icon"><i class="fa-solid fa-object-group"></i></span><span>UI/UX</span></a></li>
+                                            <li><a href='ui-ux-design-services-mumbai/'><span class="mega-menu-icon"><i class="fa-solid fa-object-group"></i></span><span>UI/UX</span></a></li>
                                         </ul>
                                     </div>
                                     <div class="mega-sub-divider"></div>
@@ -722,10 +722,10 @@ $offcanvasLogoUrl = 'assets/images/new/logo.png?v=' . $logoAssetVersion;
                                             <div class="mega-menu-group">
                                                 <h4 class="mega-menu-heading">Web & App Solutions</h4>
                                                 <ul class="mega-menu-list">
-                                                    <li><a href="web-design-and-development.php"><span class="mega-menu-icon"><i class="fa-solid fa-display"></i></span><span>Web Design & Development</span></a></li>
+                                                    <li><a href="web-development-company-mumbai/"><span class="mega-menu-icon"><i class="fa-solid fa-display"></i></span><span>Web Design & Development</span></a></li>
                                                     <li><a href='shopify-development.php'><span class="mega-menu-icon"><i class="fa-solid fa-code"></i></span><span>Shopify</span></a></li>
                                                     <li><a href='wordpress.php'><span class="mega-menu-icon"><i class="fa-brands fa-wordpress-simple"></i></span><span>WordPress</span></a></li>
-                                                    <li><a href="crm-development.php"><span class="mega-menu-icon"><i class="fa-solid fa-puzzle-piece"></i></span><span>CRM Development</span></a></li>
+                                                    <li><a href="crm-development-company-mumbai/"><span class="mega-menu-icon"><i class="fa-solid fa-puzzle-piece"></i></span><span>CRM Development</span></a></li>
                                                     <li><a href='app-development.php'><span class="mega-menu-icon"><i class="fa-solid fa-mobile-screen-button"></i></span><span>App Development</span></a></li>
                                                 </ul>
                                             </div>
@@ -734,11 +734,11 @@ $offcanvasLogoUrl = 'assets/images/new/logo.png?v=' . $logoAssetVersion;
                                             <div class="mega-menu-group">
                                                 <h4 class="mega-menu-heading">Online Marketing Services</h4>
                                                 <ul class="mega-menu-list">
-                                                    <li><a href='digital-marketing.php'><span class="mega-menu-icon"><i class="fa-solid fa-chart-line"></i></span><span>Digital Marketing</span></a></li>
-                                                    <li><a href="seo.php"><span class="mega-menu-icon"><i class="fa-solid fa-magnifying-glass"></i></span><span>Search Engine Optimization (SEO)</span></a></li>
-                                                    <li><a href='ppc.php'><span class="mega-menu-icon"><i class="fa-solid fa-bullhorn"></i></span><span>Paid Marketing (PPC)</span></a></li>
-                                                    <li><a href="social-media-marketing.php"><span class="mega-menu-icon"><i class="fa-solid fa-share-nodes"></i></span><span>Social Media Marketing</span></a></li>
-                                                    <li><a href='content-marketing.php'><span class="mega-menu-icon"><i class="fa-solid fa-pen-nib"></i></span><span>Content Marketing</span></a></li>
+                                                    <li><a href='digital-marketing-agency-mumbai/'><span class="mega-menu-icon"><i class="fa-solid fa-chart-line"></i></span><span>Digital Marketing</span></a></li>
+                                                    <li><a href="seo-agency-mumbai/"><span class="mega-menu-icon"><i class="fa-solid fa-magnifying-glass"></i></span><span>Search Engine Optimization (SEO)</span></a></li>
+                                                    <li><a href='ppc-company-mumbai/'><span class="mega-menu-icon"><i class="fa-solid fa-bullhorn"></i></span><span>Paid Marketing (PPC)</span></a></li>
+                                                    <li><a href="social-media-marketing-agency-mumbai/"><span class="mega-menu-icon"><i class="fa-solid fa-share-nodes"></i></span><span>Social Media Marketing</span></a></li>
+                                                    <li><a href='content-marketing-company-mumbai/'><span class="mega-menu-icon"><i class="fa-solid fa-pen-nib"></i></span><span>Content Marketing</span></a></li>
                                                 </ul>
                                             </div>
                                         </li>
@@ -747,7 +747,7 @@ $offcanvasLogoUrl = 'assets/images/new/logo.png?v=' . $logoAssetVersion;
                                                 <h4 class="mega-menu-heading">Branding</h4>
                                                 <ul class="mega-menu-list">
                                                     <li><a href='https://markidentitiez.com/' target="_blank"><span class="mega-menu-icon"><i class="fa-solid fa-palette"></i></span><span>Branding</span></a></li>
-                                                    <li><a href='ui-ux.php'><span class="mega-menu-icon"><i class="fa-solid fa-object-group"></i></span><span>UI/UX</span></a></li>
+                                                    <li><a href='ui-ux-design-services-mumbai/'><span class="mega-menu-icon"><i class="fa-solid fa-object-group"></i></span><span>UI/UX</span></a></li>
                                                 </ul>
                                             </div>
                                             <div class="mega-sub-divider"></div>

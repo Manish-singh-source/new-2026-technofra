@@ -1,0 +1,80 @@
+# ============================================================================
+# NEW SERVICE PAGE URLS  -  paste into the LIVE .htaccess
+#
+# Where: near the TOP of the existing rewrite rules, right after
+#        "RewriteEngine On" and BEFORE the generic clean-URL rules
+#        (the ones that turn /page/ into page.php). Do NOT replace the
+#        whole .htaccess - it holds the site's other rules.
+#
+# What it does, for each service page:
+#   1. Old addresses (page.php, /page, /page/ and older aliases) -> 301 to the new URL
+#   2. New URL without trailing slash -> 301 to the version with the slash
+#   3. New URL (with slash) -> serves the existing PHP file
+# The rules work from any folder (live root or a local XAMPP sub-folder).
+# ============================================================================
+
+RewriteEngine On
+
+# ---------- Digital Marketing -> /digital-marketing-agency-mumbai/ ----------
+RewriteCond %{THE_REQUEST} \s[^\s?]*/digital-marketing(?:\.php)?/?[\s?] [NC]
+RewriteCond %{REQUEST_URI} ^(.*/)digital-marketing(?:\.php)?/?$ [NC]    
+RewriteRule ^ %1digital-marketing-agency-mumbai/ [R=301,L]  
+RewriteCond %{REQUEST_URI} ^(.*/)digital-marketing-agency-mumbai$ [NC]
+RewriteRule ^ %1digital-marketing-agency-mumbai/ [R=301,L]
+RewriteRule ^digital-marketing-agency-mumbai/$ digital-marketing.php [L,NC]
+
+# ---------- SEO -> /seo-agency-mumbai/ ----------
+RewriteCond %{THE_REQUEST} \s[^\s?]*/seo(?:\.php)?/?[\s?] [NC]
+RewriteCond %{REQUEST_URI} ^(.*/)seo(?:\.php)?/?$ [NC]
+RewriteRule ^ %1seo-agency-mumbai/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^(.*/)seo-agency-mumbai$ [NC]
+RewriteRule ^ %1seo-agency-mumbai/ [R=301,L]
+RewriteRule ^seo-agency-mumbai/$ seo.php [L,NC]
+
+# ---------- PPC -> /ppc-company-mumbai/ ----------
+RewriteCond %{THE_REQUEST} \s[^\s?]*/ppc(?:\.php)?/?[\s?] [NC]
+RewriteCond %{REQUEST_URI} ^(.*/)ppc(?:\.php)?/?$ [NC]
+RewriteRule ^ %1ppc-company-mumbai/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^(.*/)ppc-company-mumbai$ [NC]
+RewriteRule ^ %1ppc-company-mumbai/ [R=301,L]
+RewriteRule ^ppc-company-mumbai/$ ppc.php [L,NC]
+
+# ---------- Social Media Marketing -> /social-media-marketing-agency-mumbai/ ----------
+RewriteCond %{THE_REQUEST} \s[^\s?]*/(?:social-media-marketing|smm)(?:\.php)?/?[\s?] [NC]
+RewriteCond %{REQUEST_URI} ^(.*/)(?:social-media-marketing|smm)(?:\.php)?/?$ [NC]
+RewriteRule ^ %1social-media-marketing-agency-mumbai/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^(.*/)social-media-marketing-agency-mumbai$ [NC]
+RewriteRule ^ %1social-media-marketing-agency-mumbai/ [R=301,L]
+RewriteRule ^social-media-marketing-agency-mumbai/$ social-media-marketing.php [L,NC]
+
+# ---------- Content Marketing -> /content-marketing-company-mumbai/ ----------
+RewriteCond %{THE_REQUEST} \s[^\s?]*/content-marketing(?:\.php)?/?[\s?] [NC]
+RewriteCond %{REQUEST_URI} ^(.*/)content-marketing(?:\.php)?/?$ [NC]
+RewriteRule ^ %1content-marketing-company-mumbai/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^(.*/)content-marketing-company-mumbai$ [NC]
+RewriteRule ^ %1content-marketing-company-mumbai/ [R=301,L]
+RewriteRule ^content-marketing-company-mumbai/$ content-marketing.php [L,NC]
+
+# ---------- Web Design & Development -> /web-development-company-mumbai/ ----------
+RewriteCond %{THE_REQUEST} \s[^\s?]*/(?:web-design-and-development|web-design)(?:\.php)?/?[\s?] [NC]
+RewriteCond %{REQUEST_URI} ^(.*/)(?:web-design-and-development|web-design)(?:\.php)?/?$ [NC]
+RewriteRule ^ %1web-development-company-mumbai/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^(.*/)web-development-company-mumbai$ [NC]
+RewriteRule ^ %1web-development-company-mumbai/ [R=301,L]
+RewriteRule ^web-development-company-mumbai/$ web-design-and-development.php [L,NC]
+
+# ---------- UI/UX -> /ui-ux-design-services-mumbai/ ----------
+RewriteCond %{THE_REQUEST} \s[^\s?]*/ui-ux(?:\.php)?/?[\s?] [NC]
+RewriteCond %{REQUEST_URI} ^(.*/)ui-ux(?:\.php)?/?$ [NC]
+RewriteRule ^ %1ui-ux-design-services-mumbai/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^(.*/)ui-ux-design-services-mumbai$ [NC]
+RewriteRule ^ %1ui-ux-design-services-mumbai/ [R=301,L]
+RewriteRule ^ui-ux-design-services-mumbai/$ ui-ux.php [L,NC]
+
+# ---------- CRM Development -> /crm-development-company-mumbai/ ----------
+RewriteCond %{THE_REQUEST} \s[^\s?]*/crm-development(?:\.php)?/?[\s?] [NC]
+RewriteCond %{REQUEST_URI} ^(.*/)crm-development(?:\.php)?/?$ [NC]
+RewriteRule ^ %1crm-development-company-mumbai/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^(.*/)crm-development-company-mumbai$ [NC]
+RewriteRule ^ %1crm-development-company-mumbai/ [R=301,L]
+RewriteRule ^crm-development-company-mumbai/$ crm-development.php [L,NC]

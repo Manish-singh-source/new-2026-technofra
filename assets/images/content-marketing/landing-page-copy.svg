@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b3fc4"/>
+      <stop offset="0.55" stop-color="#2f5cf6"/>
+      <stop offset="1" stop-color="#7b97f9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" opacity="0.35"/>
+    </pattern>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0a1640" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="600" height="520" fill="url(#bg)"/>
+  <rect width="600" height="520" fill="url(#dots)"/>
+  <circle cx="450" cy="250" r="220" fill="url(#glow)"/>
+
+  <!-- ad card -->
+  <g filter="url(#sh)">
+    <rect x="228" y="60" width="168" height="124" rx="14" fill="#ffffff"/>
+  </g>
+  <rect x="242" y="74" width="140" height="62" rx="8" fill="#c9d6fd"/>
+  <path d="M242 136 L290 98 L318 122 L344 100 L382 136 Z" fill="#2f5cf6"/>
+  <rect x="242" y="146" width="80" height="9" rx="4.5" fill="#0d1b3e"/>
+  <rect x="242" y="162" width="60" height="7" rx="3.5" fill="#a8bbfb"/>
+  <rect x="336" y="148" width="46" height="20" rx="10" fill="#ff5b6b"/>
+  <path d="M396 140 C 440 150, 420 210, 452 226" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-dasharray="3 14"/>
+
+  <!-- landing page -->
+  <g filter="url(#sh)">
+    <rect x="420" y="40" width="168" height="440" rx="18" fill="#ffffff"/>
+  </g>
+  <rect x="420" y="40" width="168" height="30" rx="18" fill="#eaf0fe"/>
+  <rect x="420" y="56" width="168" height="14" fill="#eaf0fe"/>
+  <circle cx="438" cy="55" r="6" fill="#2f5cf6"/>
+  <rect x="438" y="88" width="132" height="12" rx="6" fill="#0d1b3e"/>
+  <rect x="438" y="106" width="104" height="12" rx="6" fill="#2f5cf6"/>
+  <rect x="438" y="128" width="130" height="6" rx="3" fill="#dbe5ff"/>
+  <rect x="438" y="140" width="112" height="6" rx="3" fill="#dbe5ff"/>
+  <rect x="438" y="160" width="132" height="80" rx="8" fill="#c9d6fd"/>
+  <circle cx="504" cy="200" r="18" fill="#ffffff"/>
+  <path d="M498 192 l14 8 l-14 8 z" fill="#2f5cf6"/>
+  <rect x="438" y="254" width="132" height="26" rx="6" fill="#f6f8ff" stroke="#c9d6fd" stroke-width="2"/>
+  <rect x="438" y="288" width="132" height="26" rx="6" fill="#f6f8ff" stroke="#c9d6fd" stroke-width="2"/>
+  <rect x="448" y="264" width="50" height="6" rx="3" fill="#c9d6fd"/>
+  <rect x="448" y="298" width="70" height="6" rx="3" fill="#c9d6fd"/>
+  <rect x="438" y="326" width="132" height="38" rx="19" fill="#2f5cf6"/>
+  <rect x="468" y="341" width="62" height="8" rx="4" fill="#ffffff"/>
+  <path d="M538 339 l6 6 l-6 6" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="438" y="380" width="62" height="58" rx="8" fill="#eaf0fe"/>
+  <rect x="508" y="380" width="62" height="58" rx="8" fill="#eaf0fe"/>
+  <!-- click -->
+  <circle cx="540" cy="350" r="24" fill="none" stroke="#ffe08a" stroke-width="4" opacity="0.8"/>
+  <circle cx="540" cy="350" r="38" fill="none" stroke="#ffe08a" stroke-width="3" opacity="0.45"/>
+  <path d="M538 344 L538 380 L547 371 L554 386 L562 383 L555 368 L568 368 Z" fill="#0d1b3e" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- megaphone -->
+  <g transform="translate(236 260)" filter="url(#sh)">
+    <path d="M26 30 L120 0 L120 108 L26 78 Z" fill="#ffffff"/>
+    <rect x="0" y="28" width="32" height="52" rx="8" fill="#0d1b3e"/>
+    <path d="M44 78 L58 124 L82 124 L74 84 Z" fill="#ffe08a"/>
+    <rect x="114" y="0" width="14" height="108" rx="7" fill="#2f5cf6"/>
+  </g>
+  <path d="M384 290 q18 24 0 48" fill="none" stroke="#ffe08a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M398 274 q32 40 0 80" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- conversion badge -->
+  <g filter="url(#sh)">
+    <rect x="236" y="420" width="150" height="60" rx="14" fill="#ffffff"/>
+  </g>
+  <path d="M256 462 l18 -18 l12 10 l22 -24" fill="none" stroke="#3ecf8e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="322" y="438" width="50" height="9" rx="4.5" fill="#0d1b3e"/>
+  <rect x="322" y="453" width="36" height="7" rx="3.5" fill="#a8bbfb"/>
+</svg>

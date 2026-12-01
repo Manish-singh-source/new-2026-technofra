@@ -5,6 +5,32 @@
 <meta http-equiv="content-type" content="text/html;charset=UTF-8" />
 
 <head>
+    <?php
+    // Folder-style addresses (e.g. /ppc-company-mumbai/) make the browser resolve relative
+    // paths like "assets/css/..." against that folder, so CSS, images and links 404.
+    // When the address's folder differs from the site folder, pin relative URLs to the site folder.
+    $tfSiteBase = rtrim(str_replace(chr(92), '/', dirname($_SERVER['SCRIPT_NAME'] ?? '/')), '/') . '/';
+    $tfReqPath  = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
+    $tfReqDir   = substr($tfReqPath, 0, strrpos($tfReqPath, '/') + 1);
+    if ($tfReqDir !== $tfSiteBase): ?>
+    <base href="<?php echo htmlspecialchars($tfSiteBase, ENT_QUOTES, 'UTF-8'); ?>">
+    <script>
+        // With <base> set, "#section" links would jump to the home page; keep them on this page.
+        document.addEventListener('click', function(e) {
+            var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+            if (!a || e.defaultPrevented) return;
+            var h = a.getAttribute('href');
+            e.preventDefault();
+            if (h.length > 1) {
+                var t = document.getElementById(decodeURIComponent(h.slice(1)));
+                if (t) {
+                    t.scrollIntoView({ behavior: 'smooth' });
+                    history.replaceState(null, '', location.pathname + location.search + h);
+                }
+            }
+        });
+    </script>
+    <?php endif; ?>
     <!-- Google tag (gtag.js) - loaded after first interaction or idle, keeps it off the critical path -->
     <script>
         window.dataLayer = window.dataLayer || [];
@@ -55,8 +81,14 @@
                 'app-development.php'            => '/app-development',
                 'domain-hosting.php'             => '/domain-hosting-services',
                 'shopify-development.php'        => '/shopify-website-development',
-                'social-media-marketing.php'     => '/smm',
-                'web-design-and-development.php' => '/web-design',
+                'digital-marketing.php'          => '/digital-marketing-agency-mumbai/',
+                'seo.php'                        => '/seo-agency-mumbai/',
+                'ppc.php'                        => '/ppc-company-mumbai/',
+                'social-media-marketing.php'     => '/social-media-marketing-agency-mumbai/',
+                'content-marketing.php'          => '/content-marketing-company-mumbai/',
+                'web-design-and-development.php' => '/web-development-company-mumbai/',
+                'ui-ux.php'                      => '/ui-ux-design-services-mumbai/',
+                'crm-development.php'            => '/crm-development-company-mumbai/',
                 'web&appmaintenance.php'         => '/website-maintenance',
                 'wordpress.php'                  => '/wordpress-development',
                 'portfolios.php'                 => '/portfolio',
