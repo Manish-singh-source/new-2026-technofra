@@ -48,6 +48,7 @@ $darkEnquiryButtonPages = [
     'ppc.php',
     'digital-marketing.php',
     'social-media-marketing.php',
+    'web-design-and-development.php',
 ];
 $useWhiteEnquiryButton = $useWhiteLogo && !in_array($currentPage, $darkEnquiryButtonPages, true);
 $normalHeaderLogo = $useWhiteLogo ? 'assets/images/new/logo.png' : 'assets/images/new/logo-black.png';
