@@ -713,7 +713,16 @@ window.applyQtyFilter = function () {
 // ============================
 var ActiveMenu = {
   init: function () {
-    var currentPage = window.location.pathname.split("/").pop();
+    // Normalise a path so "/foo/", "/foo", "/foo.php" and "/foo/index.php" compare equal.
+    // (Using only the last "/" segment broke on folder-style URLs: it was "" for every link ending in "/".)
+    function pageKey(path) {
+      return path
+        .replace(/\/+$/, "")
+        .replace(/\/index(\.php)?$/i, "")
+        .replace(/\.php$/i, "")
+        .toLowerCase();
+    }
+    var currentPage = pageKey(window.location.pathname);
 
     function setActive(menuLi) {
       var links = menuLi.querySelectorAll("a");
@@ -723,8 +732,9 @@ var ActiveMenu = {
       for (var i = 0; i < links.length; i++) {
         var link = links[i];
         var href = link.getAttribute("href");
-        if (href) {
-          var linkPage = href.split("/").pop();
+        // Same-site links only; link.pathname is already resolved against <base>.
+        if (href && href.charAt(0) !== "#" && link.host === window.location.host) {
+          var linkPage = pageKey(link.pathname);
           if (linkPage === currentPage) {
             link.classList.add("active");
             found = true;

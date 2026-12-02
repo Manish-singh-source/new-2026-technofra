@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-RewriteEngine On
-RewriteRule ^crm-development-company-mumbai/?$ crm-development.php [L,NC]
-=======
 # ######################################################################
 # LOCAL XAMPP ONLY - DO NOT UPLOAD THIS FILE OVER THE LIVE .htaccess
 # (the live .htaccess holds other rules). On the live server, paste the
@@ -88,4 +84,3 @@ RewriteRule ^ %1crm-development-company-mumbai/ [R=301,L]
 RewriteCond %{REQUEST_URI} ^(.*/)crm-development-company-mumbai$ [NC]
 RewriteRule ^ %1crm-development-company-mumbai/ [R=301,L]
 RewriteRule ^crm-development-company-mumbai/$ crm-development.php [L,NC]
->>>>>>> fed704a53156828984fd4821f593a0cda794921c
