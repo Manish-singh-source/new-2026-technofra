@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 580" width="400" height="580">
+  <defs>
+    <!-- Background gradient -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ddeeff"/>
+      <stop offset="100%" stop-color="#e8f0ff"/>
+    </linearGradient>
+    <!-- Q mark face gradient (top-lit blue) -->
+    <linearGradient id="qface" x1="18%" y1="8%" x2="82%" y2="92%">
+      <stop offset="0%" stop-color="#78b4ff"/>
+      <stop offset="38%" stop-color="#3b7ef8"/>
+      <stop offset="100%" stop-color="#1230c4"/>
+    </linearGradient>
+    <!-- Q mark glossy highlight -->
+    <linearGradient id="qshine" x1="10%" y1="0%" x2="80%" y2="60%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.72)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+    <!-- Dot gradient -->
+    <radialGradient id="dotg" cx="36%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#8dc8ff"/>
+      <stop offset="45%" stop-color="#2f5cf6"/>
+      <stop offset="100%" stop-color="#0e1fa0"/>
+    </radialGradient>
+    <!-- Chat bubble gradient (white card) -->
+    <linearGradient id="bubble" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f0f5ff"/>
+    </linearGradient>
+    <!-- Blue accent bubble -->
+    <linearGradient id="bluebub" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4a7fff"/>
+      <stop offset="100%" stop-color="#1e3fcc"/>
+    </linearGradient>
+    <!-- Orbit ring gradient -->
+    <linearGradient id="orbit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(47,92,246,0.55)"/>
+      <stop offset="50%" stop-color="rgba(47,92,246,0.15)"/>
+      <stop offset="100%" stop-color="rgba(47,92,246,0.55)"/>
+    </linearGradient>
+    <!-- Drop shadow filter -->
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="rgba(18,48,196,0.22)"/>
+    </filter>
+    <filter id="shadow-sm" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(18,48,196,0.18)"/>
+    </filter>
+    <filter id="shadow-xs" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(18,48,196,0.14)"/>
+    </filter>
+    <!-- Glow filter for orbit nodes -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="580" fill="url(#bg)" rx="0"/>
+
+  <!-- Subtle background circles for depth -->
+  <circle cx="60" cy="80" r="90" fill="rgba(47,92,246,0.04)"/>
+  <circle cx="360" cy="490" r="110" fill="rgba(47,92,246,0.05)"/>
+  <circle cx="380" cy="120" r="60" fill="rgba(100,180,255,0.07)"/>
+
+  <!-- ===== ORBIT RING (ellipse behind everything) ===== -->
+  <ellipse cx="200" cy="320" rx="168" ry="52"
+    fill="none" stroke="url(#orbit)" stroke-width="2" stroke-dasharray="6 5"
+    opacity="0.75"/>
+
+  <!-- Orbit node dots -->
+  <circle cx="34" cy="318" r="6" fill="#2f5cf6" filter="url(#glow)" opacity="0.9"/>
+  <circle cx="366" cy="318" r="6" fill="#2f5cf6" filter="url(#glow)" opacity="0.9"/>
+  <circle cx="118" cy="272" r="4.5" fill="#6b9fff" opacity="0.8"/>
+  <circle cx="282" cy="272" r="4.5" fill="#6b9fff" opacity="0.8"/>
+  <circle cx="140" cy="368" r="4" fill="#6b9fff" opacity="0.7"/>
+  <circle cx="260" cy="368" r="4" fill="#6b9fff" opacity="0.7"/>
+
+  <!-- ===== CHAT BUBBLES ===== -->
+
+  <!-- Top-left bubble: Person / greeting -->
+  <g filter="url(#shadow-sm)">
+    <rect x="12" y="58" width="118" height="72" rx="14" fill="url(#bubble)" stroke="rgba(47,92,246,0.12)" stroke-width="1.2"/>
+    <!-- Tail -->
+    <path d="M 36,130 L 28,148 L 54,130 Z" fill="url(#bubble)"/>
+    <!-- Person icon circle -->
+    <circle cx="40" cy="84" r="13" fill="#e8f0ff" stroke="rgba(47,92,246,0.18)" stroke-width="1"/>
+    <circle cx="40" cy="80" r="5" fill="#2f5cf6" opacity="0.85"/>
+    <path d="M 30,97 Q 40,90 50,97" fill="#2f5cf6" opacity="0.7"/>
+    <!-- Text lines -->
+    <rect x="60" y="78" width="58" height="6" rx="3" fill="#c3d4f8"/>
+    <rect x="60" y="90" width="42" height="5" rx="2.5" fill="#dce7fb"/>
+    <rect x="60" y="101" width="52" height="5" rx="2.5" fill="#dce7fb"/>
+  </g>
+
+  <!-- Top-right bubble: "?" -->
+  <g filter="url(#shadow-sm)">
+    <rect x="268" y="42" width="88" height="68" rx="14" fill="url(#bluebub)"/>
+    <!-- Tail -->
+    <path d="M 342,110 L 356,128 L 320,110 Z" fill="#1e3fcc"/>
+    <!-- Big question mark text -->
+    <text x="307" y="96" font-family="'Arial Black','Helvetica Neue',sans-serif" font-size="42" font-weight="900" fill="white" text-anchor="middle" opacity="0.95">?</text>
+  </g>
+
+  <!-- Left bubble: "..." (thinking) -->
+  <g filter="url(#shadow-xs)">
+    <rect x="8" y="410" width="96" height="52" rx="13" fill="url(#bubble)" stroke="rgba(47,92,246,0.10)" stroke-width="1"/>
+    <!-- Tail pointing right -->
+    <path d="M 104,436 L 120,448 L 104,452 Z" fill="url(#bubble)"/>
+    <!-- Three dots -->
+    <circle cx="34" cy="436" r="6" fill="#2f5cf6" opacity="0.75"/>
+    <circle cx="56" cy="436" r="6" fill="#2f5cf6" opacity="0.55"/>
+    <circle cx="78" cy="436" r="6" fill="#2f5cf6" opacity="0.35"/>
+  </g>
+
+  <!-- Right bubble: text lines -->
+  <g filter="url(#shadow-xs)">
+    <rect x="296" y="400" width="100" height="66" rx="13" fill="url(#bubble)" stroke="rgba(47,92,246,0.10)" stroke-width="1"/>
+    <!-- Tail pointing left -->
+    <path d="M 296,428 L 280,418 L 296,434 Z" fill="url(#bubble)"/>
+    <!-- Text lines -->
+    <rect x="310" y="416" width="68" height="6" rx="3" fill="#c3d4f8"/>
+    <rect x="310" y="428" width="52" height="5" rx="2.5" fill="#dce7fb"/>
+    <rect x="310" y="440" width="62" height="5" rx="2.5" fill="#dce7fb"/>
+    <rect x="310" y="452" width="40" height="5" rx="2.5" fill="#dce7fb"/>
+  </g>
+
+  <!-- ===== MAIN 3D QUESTION MARK ===== -->
+
+  <!-- 3D depth layers (bottom/side, darkest first) -->
+  <!-- Layer 4 (deepest dark) -->
+  <text x="200" y="380" font-family="'Arial Black','Impact','Helvetica Neue',sans-serif"
+    font-size="280" font-weight="900" text-anchor="middle"
+    fill="#06143a" transform="translate(10,14)" opacity="0.65">?</text>
+  <!-- Layer 3 -->
+  <text x="200" y="380" font-family="'Arial Black','Impact','Helvetica Neue',sans-serif"
+    font-size="280" font-weight="900" text-anchor="middle"
+    fill="#0d2470" transform="translate(6,9)" opacity="0.75">?</text>
+  <!-- Layer 2 -->
+  <text x="200" y="380" font-family="'Arial Black','Impact','Helvetica Neue',sans-serif"
+    font-size="280" font-weight="900" text-anchor="middle"
+    fill="#1838b8" transform="translate(3,5)" opacity="0.9">?</text>
+  <!-- Layer 1 (front face) -->
+  <text x="200" y="380" font-family="'Arial Black','Impact','Helvetica Neue',sans-serif"
+    font-size="280" font-weight="900" text-anchor="middle"
+    fill="url(#qface)" filter="url(#shadow)">?</text>
+  <!-- Glossy shine overlay -->
+  <text x="200" y="380" font-family="'Arial Black','Impact','Helvetica Neue',sans-serif"
+    font-size="280" font-weight="900" text-anchor="middle"
+    fill="url(#qshine)" opacity="0.45">?</text>
+
+  <!-- ===== DOT OF QUESTION MARK — extra 3D sphere ===== -->
+  <!-- Dot shadow -->
+  <ellipse cx="203" cy="496" rx="38" ry="12" fill="rgba(18,48,196,0.18)" transform="translate(4,8)"/>
+  <!-- Dot depth layers -->
+  <circle cx="200" cy="490" r="34" fill="#06143a" transform="translate(8,10)" opacity="0.5"/>
+  <circle cx="200" cy="490" r="34" fill="#0d2470" transform="translate(4,6)" opacity="0.7"/>
+  <circle cx="200" cy="490" r="34" fill="#1838b8" transform="translate(2,3)" opacity="0.85"/>
+  <!-- Dot face -->
+  <circle cx="200" cy="490" r="34" fill="url(#dotg)" filter="url(#shadow-sm)"/>
+  <!-- Dot glossy highlight -->
+  <ellipse cx="188" cy="478" rx="14" ry="10" fill="rgba(255,255,255,0.42)" transform="rotate(-20 188 478)"/>
+  <ellipse cx="183" cy="474" rx="6" ry="4" fill="rgba(255,255,255,0.65)"/>
+
+  <!-- ===== "FAQ" TEXT in question mark arc ===== -->
+  <!-- Subtle text shadow -->
+  <text x="200" y="224" font-family="'Arial','Helvetica Neue',sans-serif"
+    font-size="38" font-weight="800" text-anchor="middle" letter-spacing="8"
+    fill="rgba(10,30,120,0.35)" transform="translate(2,4)">FAQ</text>
+  <!-- Main FAQ text -->
+  <text x="200" y="224" font-family="'Arial','Helvetica Neue',sans-serif"
+    font-size="38" font-weight="800" text-anchor="middle" letter-spacing="8"
+    fill="white" opacity="0.92">FAQ</text>
+
+</svg>

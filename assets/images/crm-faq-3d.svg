@@ -1,0 +1,379 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+
+    <!-- Dot background pattern -->
+    <pattern id="dotPat" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1.1" fill="rgba(47,92,246,0.065)"/>
+    </pattern>
+
+    <!-- Ambient center glow -->
+    <radialGradient id="bgGlow" cx="50%" cy="44%" r="52%">
+      <stop offset="0%"   stop-color="rgba(47,92,246,0.07)"/>
+      <stop offset="100%" stop-color="rgba(47,92,246,0)"/>
+    </radialGradient>
+
+    <!-- Main face gradient: top-left bright → bottom-right deep -->
+    <linearGradient id="faceGrad" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%"   stop-color="#6e9fff"/>
+      <stop offset="28%"  stop-color="#2F5CF6"/>
+      <stop offset="100%" stop-color="#143364"/>
+    </linearGradient>
+
+    <!-- Right / bottom depth face -->
+    <linearGradient id="depthGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#112a56"/>
+      <stop offset="100%" stop-color="#070f20"/>
+    </linearGradient>
+
+    <!-- Mid depth layer -->
+    <linearGradient id="midGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#1a3d78"/>
+      <stop offset="100%" stop-color="#0d2244"/>
+    </linearGradient>
+
+    <!-- Specular highlight overlay -->
+    <linearGradient id="hlGrad" x1="0.05" y1="0" x2="0.7" y2="0.7">
+      <stop offset="0%"   stop-color="rgba(255,255,255,0.42)"/>
+      <stop offset="45%"  stop-color="rgba(255,255,255,0.09)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+
+    <!-- Top-left rim bevel -->
+    <linearGradient id="rimGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="rgba(195,220,255,0.75)"/>
+      <stop offset="100%" stop-color="rgba(195,220,255,0)"/>
+    </linearGradient>
+
+    <!-- FAQ text gradient -->
+    <linearGradient id="faqGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#1c3e88"/>
+      <stop offset="100%" stop-color="#0d2048"/>
+    </linearGradient>
+
+    <!-- Drop shadow filter -->
+    <filter id="dropShadow" x="-28%" y="-22%" width="165%" height="158%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="16" result="b"/>
+      <feOffset in="b" dx="8" dy="22" result="off"/>
+      <feColorMatrix in="off" type="matrix"
+        values="0 0 0 0 0.04  0 0 0 0 0.09  0 0 0 0 0.26  0 0 0 0.38 0"/>
+    </filter>
+
+    <!-- Soft ambient cast shadow -->
+    <filter id="ambShadow" x="-22%" y="-15%" width="155%" height="145%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="24" result="b"/>
+      <feOffset in="b" dx="2" dy="28"/>
+      <feColorMatrix type="matrix"
+        values="0 0 0 0 0.07  0 0 0 0 0.12  0 0 0 0 0.32  0 0 0 0.20 0"/>
+    </filter>
+
+    <!-- Clip so gloss ellipse stays within shape -->
+    <clipPath id="mainClip">
+      <path fill-rule="evenodd" d="
+        M 163,424 L 237,424 L 237,355
+        C 240,337 252,316 266,293
+        C 280,268 292,235 292,192
+        C 292,144 269,107 236,87
+        C 217,76 200,72 183,76
+        C 149,83 121,108 107,141
+        C 94,170 95,210 113,240
+        C 128,264 153,282 165,296
+        C 170,303 165,320 163,355 Z
+        M 222,268 L 178,268
+        C 177,252 169,239 158,224
+        C 146,206 140,183 146,160
+        C 152,135 167,117 188,107
+        C 196,103 200,101 212,103
+        C 233,108 252,129 258,158
+        C 264,184 256,212 243,234
+        C 232,252 222,258 222,268 Z
+      "/>
+    </clipPath>
+    <clipPath id="dotClip">
+      <circle cx="200" cy="474" r="42"/>
+    </clipPath>
+
+  </defs>
+
+  <!-- ══════════════════════════════════════
+       BACKGROUND
+       ══════════════════════════════════════ -->
+  <rect width="400" height="600" fill="#F3F6FC"/>
+  <rect width="400" height="600" fill="url(#dotPat)"/>
+  <ellipse cx="200" cy="265" rx="186" ry="210" fill="url(#bgGlow)"/>
+
+  <!-- ══════════════════════════════════════
+       AMBIENT SHADOW (cast on background)
+       ══════════════════════════════════════ -->
+  <g filter="url(#ambShadow)">
+    <path fill="#000" d="
+      M 163,424 L 237,424 L 237,355
+      C 240,337 252,316 266,293
+      C 280,268 292,235 292,192
+      C 292,144 269,107 236,87
+      C 217,76 200,72 183,76
+      C 149,83 121,108 107,141
+      C 94,170 95,210 113,240
+      C 128,264 153,282 165,296
+      C 170,303 165,320 163,355 Z
+    "/>
+    <circle cx="200" cy="474" r="42" fill="#000"/>
+  </g>
+
+  <!-- ══════════════════════════════════════
+       QUESTION MARK — 3D DEPTH LAYERS
+       ══════════════════════════════════════ -->
+
+  <!-- Depth layer 3 — deepest, offset most (darkest navy) -->
+  <g transform="translate(11,13)">
+    <path fill="url(#depthGrad)" d="
+      M 163,424 L 237,424 L 237,355
+      C 240,337 252,316 266,293
+      C 280,268 292,235 292,192
+      C 292,144 269,107 236,87
+      C 217,76 200,72 183,76
+      C 149,83 121,108 107,141
+      C 94,170 95,210 113,240
+      C 128,264 153,282 165,296
+      C 170,303 165,320 163,355 Z
+    "/>
+    <circle cx="200" cy="474" r="42" fill="url(#depthGrad)"/>
+  </g>
+
+  <!-- Depth layer 2 — mid navy -->
+  <g transform="translate(6,7)">
+    <path fill="url(#midGrad)" d="
+      M 163,424 L 237,424 L 237,355
+      C 240,337 252,316 266,293
+      C 280,268 292,235 292,192
+      C 292,144 269,107 236,87
+      C 217,76 200,72 183,76
+      C 149,83 121,108 107,141
+      C 94,170 95,210 113,240
+      C 128,264 153,282 165,296
+      C 170,303 165,320 163,355 Z
+    "/>
+    <circle cx="200" cy="474" r="42" fill="url(#midGrad)"/>
+  </g>
+
+  <!-- Depth layer 1 — nearest depth (medium navy) -->
+  <g transform="translate(2,3)">
+    <path fill="#254480" d="
+      M 163,424 L 237,424 L 237,355
+      C 240,337 252,316 266,293
+      C 280,268 292,235 292,192
+      C 292,144 269,107 236,87
+      C 217,76 200,72 183,76
+      C 149,83 121,108 107,141
+      C 94,170 95,210 113,240
+      C 128,264 153,282 165,296
+      C 170,303 165,320 163,355 Z
+    "/>
+    <circle cx="200" cy="474" r="42" fill="#254480"/>
+  </g>
+
+  <!-- ══════════════════════════════════════
+       MAIN FRONT FACE (with arc hole)
+       ══════════════════════════════════════ -->
+  <path fill="url(#faceGrad)" fill-rule="evenodd" filter="url(#dropShadow)" d="
+    M 163,424 L 237,424 L 237,355
+    C 240,337 252,316 266,293
+    C 280,268 292,235 292,192
+    C 292,144 269,107 236,87
+    C 217,76 200,72 183,76
+    C 149,83 121,108 107,141
+    C 94,170 95,210 113,240
+    C 128,264 153,282 165,296
+    C 170,303 165,320 163,355 Z
+    M 222,268 L 178,268
+    C 177,252 169,239 158,224
+    C 146,206 140,183 146,160
+    C 152,135 167,117 188,107
+    C 196,103 200,101 212,103
+    C 233,108 252,129 258,158
+    C 264,184 256,212 243,234
+    C 232,252 222,258 222,268 Z
+  "/>
+
+  <!-- Dot front face -->
+  <circle cx="200" cy="474" r="42" fill="url(#faceGrad)" filter="url(#dropShadow)"/>
+
+  <!-- ══════════════════════════════════════
+       HIGHLIGHT & BEVEL OVERLAYS
+       ══════════════════════════════════════ -->
+
+  <!-- Specular highlight overlay on face -->
+  <path fill="url(#hlGrad)" fill-rule="evenodd" d="
+    M 163,424 L 237,424 L 237,355
+    C 240,337 252,316 266,293
+    C 280,268 292,235 292,192
+    C 292,144 269,107 236,87
+    C 217,76 200,72 183,76
+    C 149,83 121,108 107,141
+    C 94,170 95,210 113,240
+    C 128,264 153,282 165,296
+    C 170,303 165,320 163,355 Z
+    M 222,268 L 178,268
+    C 177,252 169,239 158,224
+    C 146,206 140,183 146,160
+    C 152,135 167,117 188,107
+    C 196,103 200,101 212,103
+    C 233,108 252,129 258,158
+    C 264,184 256,212 243,234
+    C 232,252 222,258 222,268 Z
+  "/>
+  <circle cx="200" cy="474" r="42" fill="url(#hlGrad)"/>
+
+  <!-- Top-left bevel rim (outer left arc) -->
+  <path fill="none" stroke="url(#rimGrad)" stroke-width="2.8" stroke-linecap="round" d="
+    M 183,76
+    C 149,83 121,108 107,141
+    C 94,170 95,210 113,240
+  "/>
+  <!-- Left side stem bevel -->
+  <path fill="none" stroke="rgba(185,215,255,0.45)" stroke-width="2" stroke-linecap="round" d="
+    M 165,296 C 170,303 165,320 163,355 L 163,424
+  "/>
+  <!-- Inner hole bevel (top-left of hole) -->
+  <path fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.5" d="
+    M 178,268
+    C 177,252 169,239 158,224
+    C 146,206 140,183 146,160
+    C 152,135 167,117 188,107
+  "/>
+
+  <!-- Primary gloss ellipse on arc body (top-left) -->
+  <clipPath id="arcClip2">
+    <path d="
+      M 163,424 L 237,424 L 237,355
+      C 240,337 252,316 266,293
+      C 280,268 292,235 292,192
+      C 292,144 269,107 236,87
+      C 217,76 200,72 183,76
+      C 149,83 121,108 107,141
+      C 94,170 95,210 113,240
+      C 128,264 153,282 165,296
+      C 170,303 165,320 163,355 Z
+    "/>
+  </clipPath>
+  <ellipse cx="143" cy="148" rx="34" ry="50" fill="rgba(255,255,255,0.14)"
+           transform="rotate(-28,143,148)" clip-path="url(#arcClip2)"/>
+
+  <!-- Dot gloss -->
+  <ellipse cx="188" cy="462" rx="10" ry="7" fill="rgba(255,255,255,0.26)"
+           transform="rotate(-20,188,462)" clip-path="url(#dotClip)"/>
+
+  <!-- Inner hole edge glow (subtle inner shadow on hole rim) -->
+  <path fill="none" stroke="rgba(0,0,80,0.14)" stroke-width="4" d="
+    M 222,268 C 232,252 243,234 256,212
+    C 264,184 258,158 212,103
+    C 200,101 188,107 178,268
+  "/>
+
+  <!-- ══════════════════════════════════════
+       FAQ LETTERING in arc hole
+       ══════════════════════════════════════ -->
+  <!-- Shadow pass -->
+  <text x="203" y="212"
+        text-anchor="middle"
+        font-family="'Segoe UI', 'Arial Black', Arial, sans-serif"
+        font-size="52" font-weight="900" letter-spacing="3"
+        fill="rgba(5,15,50,0.35)">FAQ</text>
+  <!-- Main text -->
+  <text x="200" y="208"
+        text-anchor="middle"
+        font-family="'Segoe UI', 'Arial Black', Arial, sans-serif"
+        font-size="52" font-weight="900" letter-spacing="3"
+        fill="url(#faqGrad)">FAQ</text>
+
+  <!-- ══════════════════════════════════════
+       FLOATING DECORATIVE ELEMENTS
+       ══════════════════════════════════════ -->
+
+  <!-- Chat bubble — top-left -->
+  <g opacity="0.85">
+    <rect x="26" y="88" width="62" height="40" rx="13" fill="rgba(47,92,246,0.11)" stroke="rgba(47,92,246,0.24)" stroke-width="1.3"/>
+    <polygon points="36,128 44,144 54,128" fill="rgba(47,92,246,0.11)" stroke="rgba(47,92,246,0.24)" stroke-width="1.3" stroke-linejoin="round"/>
+    <circle cx="51" cy="108" r="4.5" fill="rgba(47,92,246,0.42)"/>
+    <circle cx="65" cy="108" r="4.5" fill="rgba(47,92,246,0.42)"/>
+    <circle cx="79" cy="108" r="4.5" fill="rgba(47,92,246,0.42)"/>
+  </g>
+
+  <!-- Chat bubble — right side -->
+  <g opacity="0.80">
+    <rect x="310" y="258" width="62" height="40" rx="13" fill="rgba(47,92,246,0.11)" stroke="rgba(47,92,246,0.22)" stroke-width="1.3"/>
+    <polygon points="318,298 326,314 336,298" fill="rgba(47,92,246,0.11)" stroke="rgba(47,92,246,0.22)" stroke-width="1.3" stroke-linejoin="round"/>
+    <circle cx="330" cy="278" r="4.5" fill="rgba(47,92,246,0.40)"/>
+    <circle cx="344" cy="278" r="4.5" fill="rgba(47,92,246,0.40)"/>
+    <circle cx="358" cy="278" r="4.5" fill="rgba(47,92,246,0.40)"/>
+  </g>
+
+  <!-- Mini "?" — left -->
+  <text x="58" y="225" text-anchor="middle"
+        font-family="'Arial Black', Arial, sans-serif"
+        font-size="34" font-weight="900"
+        fill="rgba(47,92,246,0.20)">?</text>
+
+  <!-- Mini "?" — upper right -->
+  <text x="344" y="148" text-anchor="middle"
+        font-family="'Arial Black', Arial, sans-serif"
+        font-size="26" font-weight="900"
+        fill="rgba(47,92,246,0.17)">?</text>
+
+  <!-- Mini "?" — lower right -->
+  <text x="358" y="430" text-anchor="middle"
+        font-family="'Arial Black', Arial, sans-serif"
+        font-size="20" font-weight="900"
+        fill="rgba(47,92,246,0.14)">?</text>
+
+  <!-- Mini "?" — lower left -->
+  <text x="42" y="435" text-anchor="middle"
+        font-family="'Arial Black', Arial, sans-serif"
+        font-size="22" font-weight="900"
+        fill="rgba(47,92,246,0.16)">?</text>
+
+  <!-- Decorative ring — upper right -->
+  <circle cx="342" cy="106" r="17" fill="rgba(47,92,246,0.09)" stroke="rgba(47,92,246,0.24)" stroke-width="1.6"/>
+  <circle cx="342" cy="106" r="9"  fill="rgba(47,92,246,0.22)"/>
+  <circle cx="342" cy="106" r="4"  fill="rgba(255,255,255,0.40)"/>
+
+  <!-- Decorative ring — lower left -->
+  <circle cx="56" cy="398" r="13" fill="rgba(47,92,246,0.09)" stroke="rgba(47,92,246,0.22)" stroke-width="1.4"/>
+  <circle cx="56" cy="398" r="6"  fill="rgba(47,92,246,0.20)"/>
+
+  <!-- Small ring — lower right -->
+  <circle cx="354" cy="454" r="10" fill="rgba(47,92,246,0.08)" stroke="rgba(47,92,246,0.18)" stroke-width="1.2"/>
+  <circle cx="354" cy="454" r="4.5" fill="rgba(47,92,246,0.18)"/>
+
+  <!-- Small decorative dot cluster — upper area -->
+  <g fill="rgba(47,92,246,0.28)" opacity="0.75">
+    <circle cx="308" cy="58"  r="4"/>
+    <circle cx="320" cy="68"  r="2.5"/>
+    <circle cx="296" cy="66"  r="2"/>
+  </g>
+
+  <!-- Small decorative dot cluster — lower-left -->
+  <g fill="rgba(47,92,246,0.22)" opacity="0.70">
+    <circle cx="92"  cy="488" r="3.5"/>
+    <circle cx="104" cy="496" r="2"/>
+    <circle cx="80"  cy="498" r="2.5"/>
+  </g>
+
+  <!-- Ambient particles (scattered) -->
+  <g fill="rgba(47,92,246,0.22)">
+    <circle cx="24"  cy="308" r="3.5"/>
+    <circle cx="378" cy="186" r="3"/>
+    <circle cx="384" cy="494" r="4"/>
+    <circle cx="16"  cy="516" r="2.5"/>
+    <circle cx="200" cy="556" r="4"/>
+    <circle cx="172" cy="30"  r="2.5"/>
+    <circle cx="318" cy="560" r="3"/>
+    <circle cx="88"  cy="560" r="2"/>
+    <circle cx="380" cy="80"  r="2"/>
+    <circle cx="22"  cy="180" r="2.5"/>
+  </g>
+
+  <!-- Thin horizontal rule under dot (ground line suggestion) -->
+  <rect x="140" y="526" width="120" height="2.5" rx="1.5" fill="rgba(47,92,246,0.12)"/>
+  <rect x="168" y="532" width="64"  height="1.5" rx="1"   fill="rgba(47,92,246,0.07)"/>
+
+</svg>

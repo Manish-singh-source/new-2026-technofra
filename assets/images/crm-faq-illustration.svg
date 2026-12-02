@@ -1,0 +1,367 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 533" width="400" height="533">
+  <defs>
+
+    <!-- Background -->
+    <radialGradient id="bg" cx="50%" cy="47%" r="68%">
+      <stop offset="0%"   stop-color="#edf3ff"/>
+      <stop offset="55%"  stop-color="#e2ecff"/>
+      <stop offset="100%" stop-color="#cddaff"/>
+    </radialGradient>
+
+    <!-- Dashboard glass -->
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="rgba(255,255,255,0.74)"/>
+      <stop offset="100%" stop-color="rgba(215,232,255,0.56)"/>
+    </linearGradient>
+
+    <!-- Center ambient glow -->
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   stop-color="rgba(75,124,247,0.11)"/>
+      <stop offset="100%" stop-color="rgba(75,124,247,0)"/>
+    </radialGradient>
+
+    <!-- Node fill -->
+    <radialGradient id="nodeGrad" cx="38%" cy="30%" r="68%">
+      <stop offset="0%"   stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d9e8ff"/>
+    </radialGradient>
+
+    <!-- Bar chart: primary -->
+    <linearGradient id="barA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#5a8bff"/>
+      <stop offset="100%" stop-color="#194ed6"/>
+    </linearGradient>
+
+    <!-- Bar chart: secondary -->
+    <linearGradient id="barB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#93c5fd"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+
+    <!-- Line area fill -->
+    <linearGradient id="lineArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="rgba(75,124,247,0.3)"/>
+      <stop offset="100%" stop-color="rgba(75,124,247,0)"/>
+    </linearGradient>
+
+    <!-- Floating card glass -->
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="rgba(255,255,255,0.90)"/>
+      <stop offset="100%" stop-color="rgba(220,236,255,0.80)"/>
+    </linearGradient>
+
+    <!-- Dashboard drop shadow -->
+    <filter id="dashShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="20" flood-color="rgba(25,78,214,0.17)"/>
+    </filter>
+
+    <!-- Node drop shadow -->
+    <filter id="nodeShadow" x="-45%" y="-45%" width="190%" height="190%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="rgba(25,78,214,0.14)"/>
+    </filter>
+
+    <!-- Card drop shadow -->
+    <filter id="cardShadow" x="-35%" y="-35%" width="170%" height="170%">
+      <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="rgba(25,78,214,0.13)"/>
+    </filter>
+
+  </defs>
+
+  <!-- ═══════════════════════════════════════════════════
+       BACKGROUND
+       ═══════════════════════════════════════════════════ -->
+  <rect width="400" height="533" fill="url(#bg)"/>
+  <ellipse cx="200" cy="258" rx="192" ry="192" fill="url(#centerGlow)"/>
+  <ellipse cx="72"  cy="425" rx="78"  ry="78"  fill="rgba(96,165,250,0.05)"/>
+  <ellipse cx="336" cy="108" rx="66"  ry="66"  fill="rgba(96,165,250,0.05)"/>
+
+  <!-- ═══════════════════════════════════════════════════
+       OUTER RING (very faint, connects node positions)
+       ═══════════════════════════════════════════════════ -->
+  <path d="M 100,133
+           C 143,95  170,80  200,100
+           C 230,80  257,95  300,133
+           C 335,170 346,220 337,262
+           C 346,305 335,357 300,397
+           C 257,434 230,448 200,440
+           C 170,448 143,434 100,397
+           C 65,357  54,305  63,262
+           C 54,220  65,170  100,133 Z"
+        stroke="rgba(147,180,245,0.17)" stroke-width="1" fill="none"/>
+
+  <!-- ═══════════════════════════════════════════════════
+       CONNECTION LINES  (node edge → dashboard edge)
+       ═══════════════════════════════════════════════════ -->
+  <g stroke="rgba(100,152,255,0.33)" stroke-width="1.5" fill="none" stroke-dasharray="5 4">
+    <!-- TL (80,112) → dashboard top-left   -->  <path d="M 100,133 Q 100,158 108,176"/>
+    <!-- TC (200,72)  → dashboard top-center -->  <line x1="200" y1="100" x2="200" y2="176"/>
+    <!-- TR (320,112) → dashboard top-right  -->  <path d="M 300,133 Q 300,158 292,176"/>
+    <!-- R  (358,262) → dashboard right      -->  <line x1="336" y1="262" x2="312" y2="262"/>
+    <!-- BR (320,420) → dashboard btm-right  -->  <path d="M 300,397 Q 300,363 292,332"/>
+    <!-- BC (200,460) → dashboard bottom     -->  <line x1="200" y1="438" x2="200" y2="332"/>
+    <!-- BL (80,420)  → dashboard btm-left   -->  <path d="M 100,397 Q 100,363 108,332"/>
+    <!-- L  (42,262)  → dashboard left       -->  <line x1="64"  y1="262" x2="88"  y2="262"/>
+  </g>
+
+  <!-- ═══════════════════════════════════════════════════
+       CUSTOMER PROFILE NODES
+       ═══════════════════════════════════════════════════ -->
+  <g filter="url(#nodeShadow)">
+
+    <!-- TL : 80,112 r=28 -->
+    <circle cx="80"  cy="112" r="28" fill="url(#nodeGrad)" stroke="rgba(147,184,246,0.65)" stroke-width="1.5"/>
+    <circle cx="80"  cy="104" r="9"  fill="#4b7cf7" opacity="0.85"/>
+    <path d="M 58,126 Q 80,116 102,126" fill="#4b7cf7" opacity="0.60"/>
+
+    <!-- TC : 200,72 r=28 -->
+    <circle cx="200" cy="72"  r="28" fill="url(#nodeGrad)" stroke="rgba(147,184,246,0.65)" stroke-width="1.5"/>
+    <circle cx="200" cy="64"  r="9"  fill="#194ed6" opacity="0.85"/>
+    <path d="M 178,86 Q 200,76 222,86" fill="#194ed6" opacity="0.60"/>
+
+    <!-- TR : 320,112 r=28 -->
+    <circle cx="320" cy="112" r="28" fill="url(#nodeGrad)" stroke="rgba(147,184,246,0.65)" stroke-width="1.5"/>
+    <circle cx="320" cy="104" r="9"  fill="#4b7cf7" opacity="0.85"/>
+    <path d="M 298,126 Q 320,116 342,126" fill="#4b7cf7" opacity="0.60"/>
+
+    <!-- R : 358,262 r=22 -->
+    <circle cx="358" cy="262" r="22" fill="url(#nodeGrad)" stroke="rgba(147,184,246,0.60)" stroke-width="1.5"/>
+    <circle cx="358" cy="255" r="7.5" fill="#60a5fa" opacity="0.85"/>
+    <path d="M 340,272 Q 358,264 376,272" fill="#60a5fa" opacity="0.60"/>
+
+    <!-- BR : 320,420 r=28 -->
+    <circle cx="320" cy="420" r="28" fill="url(#nodeGrad)" stroke="rgba(147,184,246,0.65)" stroke-width="1.5"/>
+    <circle cx="320" cy="412" r="9"  fill="#194ed6" opacity="0.85"/>
+    <path d="M 298,434 Q 320,424 342,434" fill="#194ed6" opacity="0.60"/>
+
+    <!-- BC : 200,460 r=22 -->
+    <circle cx="200" cy="460" r="22" fill="url(#nodeGrad)" stroke="rgba(147,184,246,0.60)" stroke-width="1.5"/>
+    <circle cx="200" cy="453" r="7.5" fill="#4b7cf7" opacity="0.85"/>
+    <path d="M 182,470 Q 200,462 218,470" fill="#4b7cf7" opacity="0.60"/>
+
+    <!-- BL : 80,420 r=28 -->
+    <circle cx="80"  cy="420" r="28" fill="url(#nodeGrad)" stroke="rgba(147,184,246,0.65)" stroke-width="1.5"/>
+    <circle cx="80"  cy="412" r="9"  fill="#4b7cf7" opacity="0.85"/>
+    <path d="M 58,434 Q 80,424 102,434" fill="#4b7cf7" opacity="0.60"/>
+
+    <!-- L : 42,262 r=22 -->
+    <circle cx="42"  cy="262" r="22" fill="url(#nodeGrad)" stroke="rgba(147,184,246,0.60)" stroke-width="1.5"/>
+    <circle cx="42"  cy="255" r="7.5" fill="#60a5fa" opacity="0.85"/>
+    <path d="M 24,272 Q 42,264 60,272" fill="#60a5fa" opacity="0.60"/>
+
+  </g>
+
+  <!-- ═══════════════════════════════════════════════════
+       CENTRAL CRM DASHBOARD   x=88 y=176 w=224 h=156
+       ═══════════════════════════════════════════════════ -->
+  <g filter="url(#dashShadow)">
+
+    <!-- Glass panel -->
+    <rect x="88"  y="176" width="224" height="156" rx="14"
+          fill="url(#glass)" stroke="rgba(255,255,255,0.78)" stroke-width="1.5"/>
+
+    <!-- Top title bar -->
+    <rect x="88"  y="176" width="224" height="27" rx="14"
+          fill="rgba(25,78,214,0.07)"/>
+    <rect x="88"  y="191" width="224" height="12"
+          fill="rgba(25,78,214,0.04)"/>
+
+    <!-- Window dots -->
+    <circle cx="103" cy="189" r="4"   fill="rgba(100,148,255,0.45)"/>
+    <circle cx="116" cy="189" r="4"   fill="rgba(100,148,255,0.30)"/>
+    <circle cx="129" cy="189" r="4"   fill="rgba(100,148,255,0.20)"/>
+
+    <!-- Right-side mini sparkline in title bar -->
+    <polyline points="230,185 238,180 246,183 254,177 262,179 270,174 278,176 286,172 298,170"
+              stroke="rgba(75,124,247,0.5)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+
+  </g>
+
+  <!-- ── METRIC TILES  y=208 h=32 ── -->
+
+  <!-- Tile 1  x=97 -->
+  <rect x="97"  y="208" width="58" height="32" rx="7"
+        fill="rgba(255,255,255,0.68)" stroke="rgba(200,222,255,0.55)" stroke-width="1"/>
+  <rect x="103" y="214" width="20" height="3.5" rx="1.5" fill="rgba(100,148,255,0.38)"/>
+  <rect x="103" y="221" width="34" height="6"   rx="2"   fill="rgba(25,78,214,0.52)"/>
+  <rect x="103" y="231" width="16" height="3"   rx="1.5" fill="rgba(100,148,255,0.28)"/>
+
+  <!-- Tile 2  x=161 -->
+  <rect x="161" y="208" width="58" height="32" rx="7"
+        fill="rgba(255,255,255,0.68)" stroke="rgba(200,222,255,0.55)" stroke-width="1"/>
+  <rect x="167" y="214" width="20" height="3.5" rx="1.5" fill="rgba(100,148,255,0.38)"/>
+  <rect x="167" y="221" width="38" height="6"   rx="2"   fill="rgba(75,124,247,0.52)"/>
+  <rect x="167" y="231" width="22" height="3"   rx="1.5" fill="rgba(100,148,255,0.28)"/>
+
+  <!-- Tile 3  x=225 -->
+  <rect x="225" y="208" width="78" height="32" rx="7"
+        fill="rgba(255,255,255,0.68)" stroke="rgba(200,222,255,0.55)" stroke-width="1"/>
+  <rect x="231" y="214" width="20" height="3.5" rx="1.5" fill="rgba(100,148,255,0.38)"/>
+  <rect x="231" y="221" width="27" height="6"   rx="2"   fill="rgba(96,165,250,0.52)"/>
+  <rect x="231" y="231" width="40" height="3"   rx="1.5" fill="rgba(100,148,255,0.28)"/>
+
+  <!-- ── BAR CHART   x=97 y=247 w=98 h=72  (bottom y=319) ── -->
+  <rect x="97"  y="247" width="98" height="72" rx="7"
+        fill="rgba(255,255,255,0.52)" stroke="rgba(200,222,255,0.42)" stroke-width="1"/>
+  <!-- bars, common bottom = y 316 -->
+  <rect x="107" y="293" width="8" height="23" rx="2" fill="url(#barA)"/>
+  <rect x="118" y="281" width="8" height="35" rx="2" fill="url(#barB)"/>
+  <rect x="129" y="300" width="8" height="16" rx="2" fill="url(#barA)"/>
+  <rect x="140" y="275" width="8" height="41" rx="2" fill="url(#barB)"/>
+  <rect x="151" y="286" width="8" height="30" rx="2" fill="url(#barA)"/>
+  <rect x="162" y="266" width="8" height="50" rx="2" fill="url(#barB)"/>
+  <rect x="173" y="277" width="8" height="39" rx="2" fill="url(#barA)"/>
+
+  <!-- ── LINE CHART  x=200 y=247 w=102 h=72  (bottom y=319) ── -->
+  <rect x="200" y="247" width="102" height="72" rx="7"
+        fill="rgba(255,255,255,0.52)" stroke="rgba(200,222,255,0.42)" stroke-width="1"/>
+  <!-- area fill -->
+  <path d="M 207,316 L 218,306 L 230,311 L 242,296 L 253,302 L 264,284 L 275,274 L 286,281 L 296,268 L 296,319 L 207,319 Z"
+        fill="url(#lineArea)" opacity="0.52"/>
+  <!-- line -->
+  <path d="M 207,316 L 218,306 L 230,311 L 242,296 L 253,302 L 264,284 L 275,274 L 286,281 L 296,268"
+        stroke="#4b7cf7" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- data dots -->
+  <circle cx="218" cy="306" r="2.5" fill="#194ed6"/>
+  <circle cx="242" cy="296" r="2.5" fill="#194ed6"/>
+  <circle cx="264" cy="284" r="2.5" fill="#194ed6"/>
+  <circle cx="286" cy="281" r="2.5" fill="#194ed6"/>
+
+  <!-- ═══════════════════════════════════════════════════
+       FLOATING CARDS
+       ═══════════════════════════════════════════════════ -->
+
+  <!-- ── Contact card  top-right  x=322 y=145 ── -->
+  <g filter="url(#cardShadow)">
+    <rect x="322" y="145" width="66" height="52" rx="10"
+          fill="url(#cardGrad)" stroke="rgba(255,255,255,0.75)" stroke-width="1"/>
+    <!-- avatar -->
+    <circle cx="339" cy="163" r="10"  fill="rgba(75,124,247,0.17)" stroke="rgba(75,124,247,0.35)" stroke-width="1"/>
+    <circle cx="339" cy="160" r="4.5" fill="#4b7cf7" opacity="0.70"/>
+    <path d="M 330,170 Q 339,166 348,170" fill="#4b7cf7" opacity="0.50"/>
+    <!-- status dot -->
+    <circle cx="378" cy="153" r="4.5" fill="#22c55e" opacity="0.80"/>
+    <!-- name lines -->
+    <rect x="352" y="158" width="28" height="3"   rx="1.5" fill="rgba(25,78,214,0.38)"/>
+    <rect x="352" y="164" width="20" height="3"   rx="1.5" fill="rgba(100,148,255,0.28)"/>
+    <rect x="352" y="170" width="24" height="3"   rx="1.5" fill="rgba(100,148,255,0.22)"/>
+    <!-- tag chip -->
+    <rect x="329" y="183" width="52" height="8"   rx="4"   fill="rgba(75,124,247,0.12)"/>
+    <rect x="334" y="186" width="20" height="2.5" rx="1.5" fill="rgba(75,124,247,0.4)"/>
+  </g>
+
+  <!-- ── Donut/analytics card  bottom-left  x=14 y=308 ── -->
+  <g filter="url(#cardShadow)">
+    <rect x="14" y="308" width="66" height="62" rx="10"
+          fill="url(#cardGrad)" stroke="rgba(255,255,255,0.75)" stroke-width="1"/>
+    <!-- donut  cx=36 cy=336 r=14 -->
+    <circle cx="36" cy="336" r="14" fill="none" stroke="rgba(220,236,255,0.65)" stroke-width="4.5"/>
+    <!-- ~60% arc -->
+    <path d="M 36,322 A 14,14 0 1 1 22.9,343" fill="none" stroke="#4b7cf7"  stroke-width="4.5" stroke-linecap="round"/>
+    <!-- ~25% arc -->
+    <path d="M 22.9,343 A 14,14 0 0 1 36,322"  fill="none" stroke="#93c5fd" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="12 100"/>
+    <!-- legend lines -->
+    <rect x="55" y="326" width="17" height="3"   rx="1.5" fill="rgba(75,124,247,0.42)"/>
+    <rect x="55" y="332" width="13" height="3"   rx="1.5" fill="rgba(147,197,253,0.42)"/>
+    <rect x="55" y="338" width="15" height="3"   rx="1.5" fill="rgba(75,124,247,0.30)"/>
+    <rect x="22" y="354" width="52" height="10"  rx="4"   fill="rgba(25,78,214,0.08)" stroke="rgba(100,148,255,0.2)" stroke-width="0.5"/>
+    <rect x="27" y="357" width="22" height="4"   rx="2"   fill="rgba(25,78,214,0.22)"/>
+  </g>
+
+  <!-- ── Settings/automation card  top-left  x=14 y=145 ── -->
+  <g filter="url(#cardShadow)">
+    <rect x="14" y="145" width="58" height="50" rx="10"
+          fill="url(#cardGrad)" stroke="rgba(255,255,255,0.75)" stroke-width="1"/>
+    <!-- cog icon (outer ring + inner mark) -->
+    <circle cx="34" cy="165" r="11" fill="rgba(75,124,247,0.12)" stroke="rgba(75,124,247,0.40)" stroke-width="1.2"/>
+    <!-- gear teeth suggestion: 4 small rects at cardinal points -->
+    <rect x="31" y="152" width="6" height="4" rx="1.5" fill="rgba(75,124,247,0.35)"/>
+    <rect x="31" y="175" width="6" height="4" rx="1.5" fill="rgba(75,124,247,0.35)"/>
+    <rect x="22" y="162" width="4" height="6" rx="1.5" fill="rgba(75,124,247,0.35)"/>
+    <rect x="43" y="162" width="4" height="6" rx="1.5" fill="rgba(75,124,247,0.35)"/>
+    <circle cx="34" cy="165" r="4.5" fill="rgba(75,124,247,0.55)"/>
+    <!-- status indicator -->
+    <circle cx="58" cy="153" r="4.5" fill="#60a5fa" opacity="0.75"/>
+    <!-- label stubs -->
+    <rect x="48" y="162" width="17" height="3"  rx="1.5" fill="rgba(25,78,214,0.35)"/>
+    <rect x="48" y="168" width="13" height="3"  rx="1.5" fill="rgba(100,148,255,0.28)"/>
+    <!-- bottom bar -->
+    <rect x="20" y="183" width="44" height="6"  rx="3"   fill="rgba(75,124,247,0.10)"/>
+    <rect x="20" y="183" width="28" height="6"  rx="3"   fill="rgba(75,124,247,0.28)"/>
+  </g>
+
+  <!-- ── Sales funnel card  bottom-right  x=322 y=338 ── -->
+  <g filter="url(#cardShadow)">
+    <rect x="322" y="338" width="66" height="62" rx="10"
+          fill="url(#cardGrad)" stroke="rgba(255,255,255,0.75)" stroke-width="1"/>
+    <!-- funnel stages -->
+    <rect x="329" y="347" width="52" height="9" rx="2.5" fill="rgba(75,124,247,0.52)"/>
+    <rect x="334" y="360" width="42" height="9" rx="2.5" fill="rgba(75,124,247,0.36)"/>
+    <rect x="340" y="373" width="30" height="9" rx="2.5" fill="rgba(75,124,247,0.23)"/>
+    <rect x="348" y="386" width="14" height="8" rx="2"   fill="rgba(75,124,247,0.14)"/>
+  </g>
+
+  <!-- ── Communication card (mini)  left-side mid  x=14 y=220 ── -->
+  <g filter="url(#cardShadow)">
+    <rect x="14" y="220" width="44" height="34" rx="8"
+          fill="url(#cardGrad)" stroke="rgba(255,255,255,0.75)" stroke-width="1"/>
+    <!-- chat bubble icon -->
+    <rect x="21" y="228" width="22" height="14" rx="4" fill="rgba(75,124,247,0.22)" stroke="rgba(75,124,247,0.35)" stroke-width="1"/>
+    <polygon points="23,242 20,247 27,242" fill="rgba(75,124,247,0.35)"/>
+    <!-- dots in bubble -->
+    <circle cx="27" cy="235" r="1.5" fill="rgba(75,124,247,0.65)"/>
+    <circle cx="32" cy="235" r="1.5" fill="rgba(75,124,247,0.65)"/>
+    <circle cx="37" cy="235" r="1.5" fill="rgba(75,124,247,0.65)"/>
+    <!-- notification badge -->
+    <circle cx="48" cy="224" r="5" fill="#ef4444" opacity="0.80"/>
+    <circle cx="48" cy="224" r="2" fill="white"/>
+  </g>
+
+  <!-- ── Notification card  right-side mid  x=342 y=200 ── -->
+  <g filter="url(#cardShadow)">
+    <rect x="343" y="195" width="46" height="34" rx="8"
+          fill="url(#cardGrad)" stroke="rgba(255,255,255,0.75)" stroke-width="1"/>
+    <!-- bell icon -->
+    <path d="M 366,202 C 366,202 361,204 361,210 L 361,215 L 371,215 L 371,210 C 371,204 366,202 366,202 Z"
+          fill="rgba(75,124,247,0.22)" stroke="rgba(75,124,247,0.4)" stroke-width="0.8"/>
+    <rect x="363" y="216" width="6" height="2.5" rx="1" fill="rgba(75,124,247,0.4)"/>
+    <!-- pulse rings -->
+    <circle cx="376" cy="203" r="4"   fill="none" stroke="rgba(239,68,68,0.5)" stroke-width="1.5"/>
+    <circle cx="376" cy="203" r="2.5" fill="#ef4444" opacity="0.75"/>
+    <!-- lines -->
+    <rect x="348" y="208" width="10" height="3"  rx="1.5" fill="rgba(25,78,214,0.30)"/>
+    <rect x="348" y="214" width="8"  height="3"  rx="1.5" fill="rgba(100,148,255,0.25)"/>
+    <rect x="348" y="220" width="12" height="3"  rx="1.5" fill="rgba(100,148,255,0.20)"/>
+  </g>
+
+  <!-- ═══════════════════════════════════════════════════
+       ENDPOINT DOTS (where connections meet dashboard)
+       ═══════════════════════════════════════════════════ -->
+  <g fill="#4b7cf7" opacity="0.65">
+    <circle cx="108" cy="176" r="3"/>
+    <circle cx="200" cy="176" r="3"/>
+    <circle cx="292" cy="176" r="3"/>
+    <circle cx="312" cy="262" r="3"/>
+    <circle cx="292" cy="332" r="3"/>
+    <circle cx="200" cy="332" r="3"/>
+    <circle cx="108" cy="332" r="3"/>
+    <circle cx="88"  cy="262" r="3"/>
+  </g>
+
+  <!-- ═══════════════════════════════════════════════════
+       AMBIENT PARTICLES
+       ═══════════════════════════════════════════════════ -->
+  <g fill="rgba(75,124,247,0.32)" opacity="0.72">
+    <circle cx="156" cy="46"  r="3"/>
+    <circle cx="250" cy="32"  r="2"/>
+    <circle cx="362" cy="168" r="2.5"/>
+    <circle cx="380" cy="390" r="3"/>
+    <circle cx="140" cy="498" r="2.5"/>
+    <circle cx="262" cy="510" r="2"/>
+    <circle cx="47"  cy="476" r="3"/>
+    <circle cx="376" cy="445" r="2"/>
+    <circle cx="20"  cy="378" r="2.5"/>
+    <circle cx="192" cy="20"  r="2"/>
+    <circle cx="338" cy="490" r="2.5"/>
+  </g>
+
+</svg>
