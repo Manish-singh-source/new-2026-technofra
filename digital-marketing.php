@@ -9,15 +9,15 @@ include __DIR__ . '/header.php';
 
 <style>
     :root {
-        --dm-primary: #1763ff;
-        --dm-primary-dark: #0f1d59;
+        --dm-primary: #1b3664;
+        --dm-primary-dark: #1b3664;
         --dm-primary-soft: #eaf2ff;
-        --dm-accent: #5da5ff;
+        --dm-accent: #39c7f4;
         --dm-text: #24324a;
         --dm-muted: #5f6f89;
         --dm-white: #ffffff;
-        --dm-border: rgba(23, 99, 255, 0.12);
-        --dm-shadow: 0 24px 60px rgba(18, 56, 132, 0.14);
+        --dm-border: rgba(57, 199, 244, 0.12);
+        --dm-shadow: 0 24px 60px rgba(27, 54, 100, 0.14);
     }
 
     body {
@@ -26,8 +26,8 @@ include __DIR__ . '/header.php';
 
     .dm-page {
         background:
-            radial-gradient(circle at top left, rgba(93, 165, 255, 0.18), transparent 32%),
-            radial-gradient(circle at 90% 18%, rgba(23, 99, 255, 0.12), transparent 26%),
+            radial-gradient(circle at top left, rgba(57, 199, 244, 0.18), transparent 32%),
+            radial-gradient(circle at 90% 18%, rgba(57, 199, 244, 0.12), transparent 26%),
             linear-gradient(180deg, #f7fbff 0%, #ffffff 48%, #f4f8ff 100%);
         overflow: hidden;
     }
@@ -46,7 +46,7 @@ include __DIR__ . '/header.php';
         width: 280px;
         height: 280px;
         border-radius: 50%;
-        background: radial-gradient(circle, rgba(93, 165, 255, 0.18) 0%, rgba(93, 165, 255, 0) 72%);
+        background: radial-gradient(circle, rgba(57, 199, 244, 0.18) 0%, rgba(57, 199, 244, 0) 72%);
     }
 
     .dm-grid {
@@ -54,7 +54,7 @@ include __DIR__ . '/header.php';
         right: 34px;
         width: 84px;
         height: 84px;
-        background-image: radial-gradient(rgba(93, 165, 255, 0.7) 1.8px, transparent 1.8px);
+        background-image: radial-gradient(rgba(57, 199, 244, 0.7) 1.8px, transparent 1.8px);
         background-size: 14px 14px;
         opacity: 0.8;
     }
@@ -73,13 +73,13 @@ include __DIR__ . '/header.php';
         margin-bottom: 22px;
         border-radius: 999px;
         background: rgba(255, 255, 255, 0.84);
-        border: 1px solid rgba(23, 99, 255, 0.12);
-        color: var(--dm-primary);
+        border: 1px solid rgba(57, 199, 244, 0.12);
+        color: #39c7f4;
         font-size: 13px;
         font-weight: 600;
         letter-spacing: 0.04em;
         text-transform: uppercase;
-        box-shadow: 0 12px 32px rgba(18, 56, 132, 0.08);
+        box-shadow: 0 12px 32px rgba(27, 54, 100, 0.08);
     }
 
     .dm-kicker::before {
@@ -101,7 +101,7 @@ include __DIR__ . '/header.php';
     }
 
     .dm-title span {
-        color: var(--dm-primary);
+        color: #39c7f4;
     }
 
     .dm-lead {
@@ -136,8 +136,8 @@ include __DIR__ . '/header.php';
 
     .dm-btn-primary {
         color: var(--dm-white);
-        background: linear-gradient(135deg, #1763ff 0%, #0050f0 100%);
-        box-shadow: 0 18px 34px rgba(23, 99, 255, 0.26);
+        background: linear-gradient(135deg, #1b3664 0%, #1b3664 100%);
+        box-shadow: 0 18px 34px rgba(57, 199, 244, 0.26);
     }
 
     .dm-btn-primary:hover {
@@ -160,7 +160,7 @@ include __DIR__ . '/header.php';
         align-items: center;
         justify-content: center;
         font-size: 14px;
-        box-shadow: 0 12px 20px rgba(15, 29, 89, 0.18);
+        box-shadow: 0 12px 20px rgba(27, 54, 100, 0.18);
     }
 
     .dm-visual {
@@ -184,7 +184,7 @@ include __DIR__ . '/header.php';
         border-radius: 0;
         object-fit: contain;
         object-position: center;
-        filter: drop-shadow(0 26px 46px rgba(9, 35, 102, 0.16));
+        filter: drop-shadow(0 26px 46px rgba(27, 54, 100, 0.16));
     }
 
     .dm-section {
@@ -220,7 +220,7 @@ include __DIR__ . '/header.php';
         background: rgba(255, 255, 255, 0.82);
         border: 1px solid var(--dm-border);
         border-radius: 28px;
-        box-shadow: 0 18px 44px rgba(18, 56, 132, 0.08);
+        box-shadow: 0 18px 44px rgba(27, 54, 100, 0.08);
     }
 
     .dm-service-card {
@@ -235,7 +235,7 @@ include __DIR__ . '/header.php';
         margin-bottom: 20px;
         border-radius: 14px;
         background: var(--dm-primary-soft);
-        color: var(--dm-primary);
+        color: #39c7f4;
         align-items: center;
         justify-content: center;
         font-weight: 700;
@@ -280,7 +280,7 @@ include __DIR__ . '/header.php';
         content: "";
         position: absolute;
         border-radius: 50%;
-        background: rgba(23, 99, 255, 0.12);
+        background: rgba(57, 199, 244, 0.12);
     }
 
     .dm-placeholder-panel::before {
@@ -304,7 +304,7 @@ include __DIR__ . '/header.php';
         height: 100%;
         min-height: 372px;
         border-radius: 28px;
-        border: 2px dashed rgba(23, 99, 255, 0.32);
+        border: 2px dashed rgba(57, 199, 244, 0.32);
         background: rgba(255, 255, 255, 0.5);
         display: flex;
         align-items: center;
@@ -334,7 +334,7 @@ include __DIR__ . '/header.php';
         height: 42px;
         margin-bottom: 16px;
         border-radius: 50%;
-        background: linear-gradient(135deg, #1763ff 0%, #58a8ff 100%);
+        background: linear-gradient(135deg, #1b3664 0%, #39c7f4 100%);
         color: var(--dm-white);
         font-weight: 700;
     }
@@ -353,7 +353,7 @@ include __DIR__ . '/header.php';
 
     .dm-metric-card h3 {
         margin: 0 0 8px;
-        color: var(--dm-primary);
+        color: #39c7f4;
         font-size: clamp(2rem, 4vw, 2.6rem);
         font-weight: 700;
     }
@@ -485,8 +485,8 @@ include __DIR__ . '/header.php';
         align-items: center;
         overflow: hidden;
         padding: 18px 0;
-        background: linear-gradient(90deg, #1763ff 0%, #0d58f2 100%);
-        box-shadow: 0 26px 48px rgba(23, 99, 255, 0.24);
+        background: linear-gradient(90deg, #1b3664 0%, #1b3664 100%);
+        box-shadow: 0 26px 48px rgba(57, 199, 244, 0.24);
     }
 
     .dm-focus-track {
@@ -623,8 +623,8 @@ include __DIR__ . '/header.php';
         border-radius: 42px;
         padding: 18px;
         background: rgba(255, 255, 255, 0.82);
-        border: 2px dashed rgba(23, 99, 255, 0.72);
-        box-shadow: 0 22px 50px rgba(17, 59, 148, 0.12);
+        border: 2px dashed rgba(57, 199, 244, 0.72);
+        box-shadow: 0 22px 50px rgba(27, 54, 100, 0.12);
     }
 
     .dm-benefits-placeholder {
@@ -637,7 +637,7 @@ include __DIR__ . '/header.php';
         justify-content: center;
         text-align: center;
         padding: 36px;
-        background: linear-gradient(145deg, rgba(23, 99, 255, 0.14), rgba(93, 165, 255, 0.08)), #f6f9ff;
+        background: linear-gradient(145deg, rgba(57, 199, 244, 0.14), rgba(57, 199, 244, 0.08)), #f6f9ff;
         color: var(--dm-muted);
         overflow: hidden;
     }
@@ -662,10 +662,10 @@ include __DIR__ . '/header.php';
         border-radius: 24px;
         align-items: center;
         justify-content: center;
-        background: linear-gradient(135deg, #1763ff 0%, #0d58f2 100%);
+        background: linear-gradient(135deg, #1b3664 0%, #1b3664 100%);
         color: #fff;
         font-size: 1.8rem;
-        box-shadow: 0 18px 32px rgba(23, 99, 255, 0.2);
+        box-shadow: 0 18px 32px rgba(57, 199, 244, 0.2);
     }
 
     .dm-benefits-placeholder-copy strong {
@@ -686,8 +686,8 @@ include __DIR__ . '/header.php';
         margin-bottom: 18px;
         padding: 8px 16px;
         border-radius: 999px;
-        background: rgba(23, 99, 255, 0.08);
-        color: var(--dm-primary);
+        background: rgba(57, 199, 244, 0.08);
+        color: #39c7f4;
         font-size: 13px;
         font-weight: 600;
         text-transform: uppercase;
@@ -712,7 +712,7 @@ include __DIR__ . '/header.php';
     }
 
     .dm-benefits-title span {
-        color: var(--dm-primary);
+        color: #39c7f4;
     }
 
     .dm-benefits-intro {
@@ -731,7 +731,7 @@ include __DIR__ . '/header.php';
         position: absolute;
         inset: 8% -4% -6% 8%;
         border-radius: 40px;
-        background: radial-gradient(circle at 70% 70%, rgba(23, 99, 255, 0.16), rgba(93, 165, 255, 0) 70%);
+        background: radial-gradient(circle at 70% 70%, rgba(57, 199, 244, 0.16), rgba(57, 199, 244, 0) 70%);
         z-index: 0;
     }
 
@@ -765,8 +765,8 @@ include __DIR__ . '/header.php';
         padding: 26px 22px 28px;
         border-radius: 24px;
         background: rgba(255, 255, 255, 0.92);
-        border: 1px solid rgba(23, 99, 255, 0.1);
-        box-shadow: 0 16px 38px rgba(18, 56, 132, 0.08);
+        border: 1px solid rgba(57, 199, 244, 0.1);
+        box-shadow: 0 16px 38px rgba(27, 54, 100, 0.08);
         overflow: hidden;
         transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
     }
@@ -778,7 +778,7 @@ include __DIR__ . '/header.php';
         top: 0;
         width: 100%;
         height: 4px;
-        background: linear-gradient(90deg, #1763ff 0%, #5da5ff 100%);
+        background: linear-gradient(90deg, #1b3664 0%, #39c7f4 100%);
         transform: scaleX(0);
         transform-origin: left;
         transition: transform 0.35s ease;
@@ -786,8 +786,8 @@ include __DIR__ . '/header.php';
 
     .dm-benefit-item:hover {
         transform: translateY(-8px);
-        border-color: rgba(23, 99, 255, 0.22);
-        box-shadow: 0 24px 50px rgba(18, 56, 132, 0.15);
+        border-color: rgba(57, 199, 244, 0.22);
+        box-shadow: 0 24px 50px rgba(27, 54, 100, 0.15);
     }
 
     .dm-benefit-item:hover::after {
@@ -802,10 +802,10 @@ include __DIR__ . '/header.php';
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        background: linear-gradient(135deg, #1763ff 0%, #0d58f2 100%);
+        background: linear-gradient(135deg, #1b3664 0%, #1b3664 100%);
         color: #fff;
         font-size: 1.3rem;
-        box-shadow: 0 14px 28px rgba(23, 99, 255, 0.2);
+        box-shadow: 0 14px 28px rgba(57, 199, 244, 0.2);
     }
 
     .dm-benefit-item h3 {
@@ -890,7 +890,7 @@ include __DIR__ . '/header.php';
     }
 
     .dm-best-services-title span {
-        color: var(--dm-primary);
+        color: #39c7f4;
     }
 
     .dm-best-services-text {
@@ -913,8 +913,8 @@ include __DIR__ . '/header.php';
         padding: 18px 18px 72px;
         border-radius: 24px;
         background: rgba(255, 255, 255, 0.9);
-        border: 1px solid rgba(23, 99, 255, 0.1);
-        box-shadow: 0 16px 38px rgba(18, 56, 132, 0.08);
+        border: 1px solid rgba(57, 199, 244, 0.1);
+        box-shadow: 0 16px 38px rgba(27, 54, 100, 0.08);
         overflow: hidden;
         transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease, background 0.35s ease;
     }
@@ -923,7 +923,7 @@ include __DIR__ . '/header.php';
         content: "";
         position: absolute;
         inset: 0;
-        background: linear-gradient(145deg, rgba(23, 99, 255, 0.06), rgba(93, 165, 255, 0.14));
+        background: linear-gradient(145deg, rgba(57, 199, 244, 0.06), rgba(57, 199, 244, 0.14));
         opacity: 0;
         transition: opacity 0.35s ease;
         pointer-events: none;
@@ -952,7 +952,7 @@ include __DIR__ . '/header.php';
         right: 18px;
         bottom: 18px;
         color: #fff;
-        box-shadow: 0 14px 28px rgba(18, 56, 132, 0.18);
+        box-shadow: 0 14px 28px rgba(27, 54, 100, 0.18);
         z-index: 1;
     }
 
@@ -980,8 +980,8 @@ include __DIR__ . '/header.php';
 
     .dm-best-service-card:hover {
         transform: translateY(-10px);
-        border-color: rgba(23, 99, 255, 0.22);
-        box-shadow: 0 26px 56px rgba(18, 56, 132, 0.16);
+        border-color: rgba(57, 199, 244, 0.22);
+        box-shadow: 0 26px 56px rgba(27, 54, 100, 0.16);
         background: linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(240, 246, 255, 0.98));
     }
 
@@ -991,18 +991,18 @@ include __DIR__ . '/header.php';
 
     .dm-best-service-card:hover .dm-best-service-top {
         transform: translateY(-4px) scale(1.05);
-        background: linear-gradient(135deg, #1763ff 0%, #4e98ff 100%);
+        background: linear-gradient(135deg, #1b3664 0%, #39c7f4 100%);
         color: #ffffff;
-        box-shadow: 0 16px 28px rgba(23, 99, 255, 0.22);
+        box-shadow: 0 16px 28px rgba(57, 199, 244, 0.22);
     }
 
     .dm-best-service-card:hover .dm-best-service-float {
         transform: translateY(-6px) rotate(-8deg) scale(1.06);
-        box-shadow: 0 18px 34px rgba(18, 56, 132, 0.24);
+        box-shadow: 0 18px 34px rgba(27, 54, 100, 0.24);
     }
 
     .dm-best-service-card:hover h3 {
-        color: #1763ff;
+        color: #39c7f4;
     }
 
     .dm-best-service-card:hover p {
@@ -1010,8 +1010,8 @@ include __DIR__ . '/header.php';
     }
 
     .dm-best-blue-soft {
-        background: rgba(23, 99, 255, 0.1);
-        color: #1763ff;
+        background: rgba(57, 199, 244, 0.1);
+        color: #39c7f4;
     }
 
     .dm-best-green-soft {
@@ -1040,11 +1040,11 @@ include __DIR__ . '/header.php';
     }
 
     .dm-best-navy {
-        background: linear-gradient(135deg, #102149 0%, #081a3e 100%);
+        background: linear-gradient(135deg, #1b3664 0%, #1b3664 100%);
     }
 
     .dm-best-blue {
-        background: linear-gradient(135deg, #2486ff 0%, #1763ff 100%);
+        background: linear-gradient(135deg, #39c7f4 0%, #1b3664 100%);
     }
 
     .dm-best-orange {
@@ -1060,7 +1060,7 @@ include __DIR__ . '/header.php';
     }
 
     .dm-best-sky {
-        background: linear-gradient(135deg, #3196ff 0%, #1775db 100%);
+        background: linear-gradient(135deg, #39c7f4 0%, #1b3664 100%);
     }
 
     .dm-best-mint {
@@ -1105,8 +1105,8 @@ include __DIR__ . '/header.php';
         padding: 14px;
         border-radius: 28px;
         background: rgba(255, 255, 255, 0.82);
-        border: 1px solid rgba(23, 99, 255, 0.1);
-        box-shadow: 0 16px 38px rgba(18, 56, 132, 0.08);
+        border: 1px solid rgba(57, 199, 244, 0.1);
+        box-shadow: 0 16px 38px rgba(27, 54, 100, 0.08);
     }
 
     .dm-svc-tab {
@@ -1128,13 +1128,13 @@ include __DIR__ . '/header.php';
     }
 
     .dm-svc-tab:hover {
-        background: rgba(23, 99, 255, 0.05);
+        background: rgba(57, 199, 244, 0.05);
     }
 
     .dm-svc-tab.is-active {
-        background: linear-gradient(135deg, #1763ff 0%, #0d58f2 100%);
+        background: linear-gradient(135deg, #1b3664 0%, #1b3664 100%);
         color: #ffffff;
-        box-shadow: 0 14px 28px rgba(23, 99, 255, 0.24);
+        box-shadow: 0 14px 28px rgba(57, 199, 244, 0.24);
     }
 
     .dm-svc-tab:focus-visible {
@@ -1180,8 +1180,8 @@ include __DIR__ . '/header.php';
         position: relative;
         border-radius: 28px;
         background: linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(233, 242, 255, 0.92));
-        border: 1px solid rgba(23, 99, 255, 0.08);
-        box-shadow: 0 18px 42px rgba(18, 56, 132, 0.08);
+        border: 1px solid rgba(57, 199, 244, 0.08);
+        box-shadow: 0 18px 42px rgba(27, 54, 100, 0.08);
         overflow: hidden;
     }
 
@@ -1193,7 +1193,7 @@ include __DIR__ . '/header.php';
         width: 320px;
         height: 320px;
         border-radius: 50%;
-        background: radial-gradient(circle, rgba(23, 99, 255, 0.14) 0%, rgba(23, 99, 255, 0) 72%);
+        background: radial-gradient(circle, rgba(57, 199, 244, 0.14) 0%, rgba(57, 199, 244, 0) 72%);
         pointer-events: none;
     }
 
@@ -1261,7 +1261,7 @@ include __DIR__ . '/header.php';
         justify-content: center;
         color: #ffffff;
         font-size: 1.4rem;
-        box-shadow: 0 14px 28px rgba(18, 56, 132, 0.18);
+        box-shadow: 0 14px 28px rgba(27, 54, 100, 0.18);
         transform: rotate(-8deg);
     }
 
@@ -1330,8 +1330,8 @@ include __DIR__ . '/header.php';
         border-radius: 28px;
         overflow: hidden;
         background: linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(233, 242, 255, 0.92));
-        border: 1px solid rgba(23, 99, 255, 0.08);
-        box-shadow: 0 18px 42px rgba(18, 56, 132, 0.08);
+        border: 1px solid rgba(57, 199, 244, 0.08);
+        box-shadow: 0 18px 42px rgba(27, 54, 100, 0.08);
     }
 
     .dm-campaign-card::before {
@@ -1341,7 +1341,7 @@ include __DIR__ . '/header.php';
         width: 260px;
         height: 260px;
         border-radius: 50%;
-        background: radial-gradient(circle, rgba(23, 99, 255, 0.12) 0%, rgba(23, 99, 255, 0) 72%);
+        background: radial-gradient(circle, rgba(57, 199, 244, 0.12) 0%, rgba(57, 199, 244, 0) 72%);
         pointer-events: none;
     }
 
@@ -1379,15 +1379,15 @@ include __DIR__ . '/header.php';
         padding: 10px 14px;
         border-radius: 999px;
         background: rgba(255, 255, 255, 0.92);
-        border: 1px solid rgba(23, 99, 255, 0.08);
+        border: 1px solid rgba(57, 199, 244, 0.08);
         color: var(--dm-primary-dark);
         font-size: 0.9rem;
         font-weight: 600;
-        box-shadow: 0 10px 22px rgba(18, 56, 132, 0.05);
+        box-shadow: 0 10px 22px rgba(27, 54, 100, 0.05);
     }
 
     .dm-campaign-tags i {
-        color: var(--dm-primary);
+        color: #39c7f4;
     }
 
     .dm-campaign-line {
@@ -1395,7 +1395,7 @@ include __DIR__ . '/header.php';
         height: 3px;
         margin-bottom: 16px;
         border-radius: 999px;
-        background: linear-gradient(90deg, #1763ff 0%, #5da5ff 100%);
+        background: linear-gradient(90deg, #1b3664 0%, #39c7f4 100%);
     }
 
     .dm-campaign-content p {
@@ -1447,8 +1447,8 @@ include __DIR__ . '/header.php';
         position: relative;
         border-radius: 22px;
         background: rgba(255, 255, 255, 0.94);
-        border: 1px solid rgba(16, 33, 73, 0.08);
-        box-shadow: 0 18px 36px rgba(18, 56, 132, 0.1);
+        border: 1px solid rgba(27, 54, 100, 0.08);
+        box-shadow: 0 18px 36px rgba(27, 54, 100, 0.1);
     }
 
     .dm-campaign-device {
@@ -1466,7 +1466,7 @@ include __DIR__ . '/header.php';
         height: 10px;
         margin: 0 auto 14px;
         border-radius: 999px;
-        background: #0f1d59;
+        background: #1b3664;
     }
 
     .dm-campaign-screen {
@@ -1482,7 +1482,7 @@ include __DIR__ . '/header.php';
         content: "";
         position: absolute;
         border-radius: 50%;
-        background: rgba(23, 99, 255, 0.16);
+        background: rgba(57, 199, 244, 0.16);
     }
 
     .dm-campaign-screen::before {
@@ -1518,7 +1518,7 @@ include __DIR__ . '/header.php';
         margin: 0 12px;
         height: 78px;
         border-radius: 16px;
-        background: linear-gradient(135deg, #1763ff 0%, #5da5ff 100%);
+        background: linear-gradient(135deg, #1b3664 0%, #39c7f4 100%);
         position: relative;
     }
 
@@ -1542,7 +1542,7 @@ include __DIR__ . '/header.php';
         align-items: center;
         justify-content: center;
         color: #fff;
-        box-shadow: 0 14px 26px rgba(18, 56, 132, 0.18);
+        box-shadow: 0 14px 26px rgba(27, 54, 100, 0.18);
     }
 
     .dm-campaign-social-float {
@@ -1560,7 +1560,7 @@ include __DIR__ . '/header.php';
     .dm-campaign-user {
         right: -2px;
         bottom: 22px;
-        background: linear-gradient(135deg, #4b8dff 0%, #1763ff 100%);
+        background: linear-gradient(135deg, #39c7f4 0%, #1b3664 100%);
     }
 
     .dm-campaign-laptop {
@@ -1580,7 +1580,7 @@ include __DIR__ . '/header.php';
         height: 18px;
         border-radius: 999px;
         background: linear-gradient(180deg, #d5e4ff 0%, #a7c2f6 100%);
-        box-shadow: 0 12px 24px rgba(18, 56, 132, 0.12);
+        box-shadow: 0 12px 24px rgba(27, 54, 100, 0.12);
     }
 
     .dm-campaign-laptop-screen {
@@ -1617,7 +1617,7 @@ include __DIR__ . '/header.php';
         min-height: 56px;
         border-radius: 12px;
         background: #fff;
-        border: 1px solid rgba(23, 99, 255, 0.08);
+        border: 1px solid rgba(57, 199, 244, 0.08);
         display: block;
     }
 
@@ -1625,7 +1625,7 @@ include __DIR__ . '/header.php';
         width: 178px;
         height: 178px;
         border-radius: 50%;
-        background: radial-gradient(circle at center, #fff 0 18%, #cfe0ff 18% 33%, #7fa8ff 33% 48%, #dce9ff 48% 63%, #f7fbff 63% 100%);
+        background: radial-gradient(circle at center, #fff 0 18%, #cfe0ff 18% 33%, #39c7f4 33% 48%, #dce9ff 48% 63%, #f7fbff 63% 100%);
         box-shadow: none;
         border: 0;
     }
@@ -1637,9 +1637,9 @@ include __DIR__ . '/header.php';
         width: 92px;
         height: 10px;
         border-radius: 999px;
-        background: linear-gradient(90deg, #1763ff 0%, #5da5ff 100%);
+        background: linear-gradient(90deg, #1b3664 0%, #39c7f4 100%);
         transform: translate(-10%, -50%) rotate(-28deg);
-        box-shadow: 10px 14px 0 0 #17337c;
+        box-shadow: 10px 14px 0 0 #1b3664;
     }
 
     .dm-campaign-mini-card {
@@ -1651,8 +1651,8 @@ include __DIR__ . '/header.php';
         padding: 12px;
         border-radius: 18px;
         background: rgba(255, 255, 255, 0.96);
-        border: 1px solid rgba(23, 99, 255, 0.08);
-        box-shadow: 0 18px 32px rgba(18, 56, 132, 0.12);
+        border: 1px solid rgba(57, 199, 244, 0.08);
+        box-shadow: 0 18px 32px rgba(27, 54, 100, 0.12);
     }
 
     .dm-campaign-mini-card strong,
@@ -1675,7 +1675,7 @@ include __DIR__ . '/header.php';
         display: inline-flex;
         padding: 7px 10px;
         border-radius: 10px;
-        background: linear-gradient(135deg, #1763ff 0%, #5da5ff 100%);
+        background: linear-gradient(135deg, #1b3664 0%, #39c7f4 100%);
         color: #fff;
         font-style: normal;
         font-size: 0.78rem;
@@ -1723,8 +1723,8 @@ include __DIR__ . '/header.php';
         padding: 12px;
         border-radius: 18px;
         background: rgba(255, 255, 255, 0.96);
-        border: 1px solid rgba(23, 99, 255, 0.08);
-        box-shadow: 0 18px 32px rgba(18, 56, 132, 0.12);
+        border: 1px solid rgba(57, 199, 244, 0.08);
+        box-shadow: 0 18px 32px rgba(27, 54, 100, 0.12);
     }
 
     .dm-campaign-pie {
@@ -1732,7 +1732,7 @@ include __DIR__ . '/header.php';
         height: 62px;
         margin: 0 auto 10px;
         border-radius: 50%;
-        background: conic-gradient(#1763ff 0 44%, #5da5ff 44% 72%, #dce9ff 72% 100%);
+        background: conic-gradient(#1b3664 0 44%, #39c7f4 44% 72%, #dce9ff 72% 100%);
     }
 
     .dm-campaign-pie-card small {
@@ -1825,8 +1825,8 @@ include __DIR__ . '/header.php';
             border-radius: 22px;
             overflow: hidden;
             background: linear-gradient(180deg, #eef5ff 0%, #ffffff 100%);
-            border: 1px solid rgba(16, 33, 73, 0.08);
-            box-shadow: 0 18px 36px rgba(18, 56, 132, 0.1);
+            border: 1px solid rgba(27, 54, 100, 0.08);
+            box-shadow: 0 18px 36px rgba(27, 54, 100, 0.1);
         }
 
         .dm-campaign-art img {
@@ -1936,8 +1936,8 @@ include __DIR__ . '/header.php';
         aspect-ratio: 16 / 10;
         border-radius: 20px;
         background: linear-gradient(180deg, #eef5ff 0%, #ffffff 100%);
-        border: 1px solid rgba(16, 33, 73, 0.08);
-        box-shadow: 0 14px 30px rgba(18, 56, 132, 0.08);
+        border: 1px solid rgba(27, 54, 100, 0.08);
+        box-shadow: 0 14px 30px rgba(27, 54, 100, 0.08);
     }
 
     .dm-campaign-showcase .dm-campaign-art img,
@@ -1964,7 +1964,7 @@ include __DIR__ . '/header.php';
         inset: -30% auto auto -8%;
         width: 420px;
         height: 420px;
-        background: radial-gradient(circle, rgba(29, 149, 255, 0.22) 0%, rgba(29, 149, 255, 0) 70%);
+        background: radial-gradient(circle, rgba(57, 199, 244, 0.22) 0%, rgba(57, 199, 244, 0) 70%);
     }
 
     .dm-campaign-showcase .dm-campaign-card--banner .dm-campaign-inner {
@@ -1982,7 +1982,7 @@ include __DIR__ . '/header.php';
     }
 
     .dm-campaign-showcase .dm-campaign-card--banner .dm-campaign-line {
-        background: linear-gradient(90deg, #1d95ff 0%, #5da5ff 100%);
+        background: linear-gradient(90deg, #39c7f4 0%, #39c7f4 100%);
     }
 
     .dm-campaign-showcase .dm-campaign-card--banner .dm-campaign-content p {
@@ -2091,7 +2091,7 @@ include __DIR__ . '/header.php';
         position: relative;
         padding: 0 0 96px;
         background:
-            radial-gradient(circle at top left, rgba(23, 99, 255, 0.12), transparent 28%),
+            radial-gradient(circle at top left, rgba(57, 199, 244, 0.12), transparent 28%),
             radial-gradient(circle at bottom right, rgba(0, 184, 148, 0.08), transparent 24%);
     }
 
@@ -2165,7 +2165,7 @@ include __DIR__ . '/header.php';
     .dm-why-partner-kicker {
         display: inline-block;
         margin-bottom: 14px;
-        color: #1d95ff;
+        color: #39c7f4;
         font-size: 0.98rem;
         font-weight: 700;
         letter-spacing: 0.02em;
@@ -2181,12 +2181,12 @@ include __DIR__ . '/header.php';
     }
 
     .dm-why-partner-title span {
-        color: #1d95ff;
+        color: #39c7f4;
     }
 
     .dm-why-partner-subtitle {
         margin: 0 0 14px;
-        color: #1d95ff;
+        color: #39c7f4;
         font-size: 1.45rem;
         line-height: 1.35;
         font-weight: 700;
@@ -2226,16 +2226,16 @@ include __DIR__ . '/header.php';
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        border: 2px solid rgba(29, 149, 255, 0.9);
+        border: 2px solid rgba(57, 199, 244, 0.9);
         color: #ffffff;
         font-size: 1.8rem;
-        background: radial-gradient(circle at 30% 30%, rgba(29, 149, 255, 0.24), rgba(29, 149, 255, 0.08));
+        background: radial-gradient(circle at 30% 30%, rgba(57, 199, 244, 0.24), rgba(57, 199, 244, 0.08));
         box-shadow: inset 0 0 0 8px rgba(255, 255, 255, 0.02);
     }
 
     .dm-why-partner-point h3 {
         margin: 0 0 6px;
-        color: #1d95ff;
+        color: #39c7f4;
         font-size: 1.65rem;
         line-height: 1.2;
         font-weight: 700;
@@ -2483,7 +2483,7 @@ include __DIR__ . '/header.php';
     .dm-growth-process {
         padding: 0 0 90px;
         background:
-            radial-gradient(circle at top center, rgba(65, 105, 225, 0.08), transparent 34%),
+            radial-gradient(circle at top center, rgba(57, 199, 244, 0.08), transparent 34%),
             linear-gradient(180deg, #ffffff 0%, #f7f9ff 100%);
     }
 
@@ -2502,7 +2502,7 @@ include __DIR__ . '/header.php';
     }
 
     .dm-growth-process-head h2 span {
-        color: #4a73ff;
+        color: #39c7f4;
     }
 
     @media (min-width: 992px) {
@@ -2593,10 +2593,10 @@ include __DIR__ . '/header.php';
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        background: linear-gradient(135deg, #4f7dff 0%, #356cfb 100%);
+        background: linear-gradient(135deg, #39c7f4 0%, #1b3664 100%);
         color: #ffffff;
         font-size: 2.7rem;
-        box-shadow: 0 18px 34px rgba(53, 108, 251, 0.22);
+        box-shadow: 0 18px 34px rgba(57, 199, 244, 0.22);
     }
 
     .dm-growth-badge {
@@ -2721,7 +2721,7 @@ include __DIR__ . '/header.php';
     .dm-client-voices::after {
         position: absolute;
         top: 38px;
-        color: rgba(72, 96, 190, 0.12);
+        color: rgba(27, 54, 100, 0.12);
         font-size: 7rem;
         line-height: 1;
         font-weight: 700;
@@ -2754,7 +2754,7 @@ include __DIR__ . '/header.php';
     }
 
     .dm-client-voices-head h2 span {
-        color: #244ee3;
+        color: #39c7f4;
     }
 
     .dm-client-voices-head p {
@@ -2766,7 +2766,7 @@ include __DIR__ . '/header.php';
     }
 
     .dm-client-voices-head p span {
-        color: #244ee3;
+        color: #39c7f4;
         font-weight: 600;
     }
 
@@ -2786,7 +2786,7 @@ include __DIR__ . '/header.php';
         left: 5%;
         right: 5%;
         top: 46px;
-        border-top: 2px dashed rgba(73, 92, 166, 0.28);
+        border-top: 2px dashed rgba(27, 54, 100, 0.28);
         z-index: 0;
     }
 
@@ -2799,8 +2799,8 @@ include __DIR__ . '/header.php';
     .dm-client-outcome--featured .dm-client-outcome-icon {
         width: 104px;
         height: 104px;
-        border: 4px solid rgba(66, 102, 245, 0.72);
-        box-shadow: 0 16px 30px rgba(57, 96, 240, 0.18);
+        border: 4px solid rgba(57, 199, 244, 0.72);
+        box-shadow: 0 16px 30px rgba(57, 199, 244, 0.18);
     }
 
     .dm-client-outcome-icon {
@@ -2812,9 +2812,9 @@ include __DIR__ . '/header.php';
         align-items: center;
         justify-content: center;
         background: rgba(255, 255, 255, 0.98);
-        border: 1px solid rgba(65, 105, 225, 0.1);
-        box-shadow: 0 12px 28px rgba(49, 71, 143, 0.1);
-        color: #244ee3;
+        border: 1px solid rgba(57, 199, 244, 0.1);
+        box-shadow: 0 12px 28px rgba(27, 54, 100, 0.1);
+        color: #39c7f4;
         font-size: 2.35rem;
     }
 
@@ -2842,8 +2842,8 @@ include __DIR__ . '/header.php';
         height: 92px;
         border-radius: 50%;
         overflow: hidden;
-        border: 4px solid #3c63f1;
-        box-shadow: 0 16px 30px rgba(57, 96, 240, 0.2);
+        border: 4px solid #1b3664;
+        box-shadow: 0 16px 30px rgba(57, 199, 244, 0.2);
         background: #ffffff;
         z-index: 2;
     }
@@ -2864,7 +2864,7 @@ include __DIR__ . '/header.php';
     }
 
     .dm-client-testimonial-quote {
-        color: #244ee3;
+        color: #39c7f4;
         font-size: 3.4rem;
         line-height: 1;
         font-weight: 700;
@@ -2880,7 +2880,7 @@ include __DIR__ . '/header.php';
     }
 
     .dm-client-testimonial p strong {
-        color: #244ee3;
+        color: #39c7f4;
         font-weight: 700;
     }
 
@@ -2889,12 +2889,12 @@ include __DIR__ . '/header.php';
         height: 3px;
         margin: 8px auto 14px;
         border-radius: 999px;
-        background: linear-gradient(90deg, #3c63f1 0%, #8ca2ff 100%);
+        background: linear-gradient(90deg, #1b3664 0%, #39c7f4 100%);
     }
 
     .dm-client-name {
         margin: 0 0 4px;
-        color: #244ee3;
+        color: #39c7f4;
         font-size: 1.45rem;
         line-height: 1.2;
         font-weight: 700;
@@ -2915,7 +2915,7 @@ include __DIR__ . '/header.php';
         margin-top: 8px;
         padding: 10px 18px;
         border-radius: 16px;
-        background: rgba(36, 78, 227, 0.06);
+        background: rgba(57, 199, 244, 0.06);
     }
 
     .dm-client-brand img {
@@ -2939,10 +2939,10 @@ include __DIR__ . '/header.php';
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        background: #244ee3;
+        background: #1b3664;
         color: #ffffff;
         font-size: 1.1rem;
-        box-shadow: 0 14px 28px rgba(36, 78, 227, 0.24);
+        box-shadow: 0 14px 28px rgba(57, 199, 244, 0.24);
     }
 
     .dm-client-arrow--prev {
@@ -3097,8 +3097,8 @@ include __DIR__ . '/header.php';
         --p-small: clamp(0.875rem, 0.85rem + 0.15vw, 0.9375rem);
         --caption: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
         --lh-body: 1.6;
-        --ppc-navy: #0d1b3e;
-        --ppc-blue: #2f5cf6;
+        --ppc-navy: #1b3664;
+        --ppc-blue: #1b3664;
         --ppc-text-muted: #5b6270;
         --ppc-card-bg: #ffffff;
     }
@@ -3137,12 +3137,12 @@ include __DIR__ . '/header.php';
         gap: 0.5rem;
         align-self: flex-start;
         background-color: var(--ppc-card-bg);
-        color: var(--ppc-blue);
+        color: #39c7f4;
         font-size: var(--p-small);
         font-weight: 600;
         padding: 0.5rem 1rem;
         border-radius: 2rem;
-        box-shadow: 0 2px 8px rgba(13, 27, 62, 0.06);
+        box-shadow: 0 2px 8px rgba(27, 54, 100, 0.06);
         margin-bottom: 1.25rem;
     }
 
@@ -3160,7 +3160,7 @@ include __DIR__ . '/header.php';
     }
 
     .faq-heading .text-accent {
-        color: var(--ppc-blue);
+        color: #39c7f4;
     }
 
     .faq-desc {
@@ -3225,7 +3225,7 @@ include __DIR__ . '/header.php';
 
     .faq-accordion .accordion-item.active-item {
         background-color: var(--ppc-card-bg);
-        box-shadow: 0 6px 20px rgba(13, 27, 62, 0.08);
+        box-shadow: 0 6px 20px rgba(27, 54, 100, 0.08);
     }
 
     .faq-accordion .accordion-button {
@@ -3277,7 +3277,7 @@ include __DIR__ . '/header.php';
         height: 28px;
         border-radius: 50%;
         border: 1.5px solid var(--ppc-blue);
-        color: var(--ppc-blue);
+        color: #39c7f4;
         display: flex;
         align-items: center;
         justify-content: center;

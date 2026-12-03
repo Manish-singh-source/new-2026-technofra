@@ -42,7 +42,7 @@ include __DIR__ . '/header.php';
 
     .tech-stack-v2 .tech-stack-kicker {
         display: inline-block;
-        color: #3b5bfe;
+        color: #39c7f4;
         font-size: 0.75rem;
         font-weight: 700;
         letter-spacing: 0.18em;
@@ -56,7 +56,7 @@ include __DIR__ . '/header.php';
     }
 
     .tech-stack-v2 .tech-stack-title .highlight {
-        color: #3b5bfe;
+        color: #39c7f4;
     }
 
     .tech-stack-v2 .tech-stack-desc {
@@ -144,7 +144,7 @@ include __DIR__ . '/header.php';
         justify-content: center;
         border-radius: 10px;
         background: rgba(59, 91, 254, 0.08);
-        color: #3b5bfe;
+        color: #39c7f4;
     }
 
     .tech-stack-v2 .tech-stack-icon i {
@@ -368,7 +368,7 @@ include __DIR__ . '/header.php';
 
     .hero-contact10.hero-experience-card .hero-experience-icon i {
         font-size: 2.4rem;
-        color: #3b5bfe;
+        color: #39c7f4;
     }
 
     .hero-contact10.hero-experience-card .hero-experience-content {
@@ -413,7 +413,7 @@ include __DIR__ . '/header.php';
         content: "•";
         position: absolute;
         left: -13px;
-        color: #3b5bfe;
+        color: #39c7f4;
     }
 
     @media (max-width: 1201px) {
@@ -666,12 +666,12 @@ include __DIR__ . '/header.php';
     }
 
     .feature-content12 .nav-tabs .nav-item .active {
-        color: #3b5bfe;
+        color: #39c7f4;
         border-color: #3b5bfe;
     }
 
     .feature-content12 .nav-tabs .nav-item .nav-link:hover {
-        color: #3b5bfe;
+        color: #39c7f4;
     }
 
     .feature-content12 .tab-content .ibt-btn {
@@ -713,7 +713,7 @@ include __DIR__ . '/header.php';
 
     .hero-contact10.hero-experience-card .hero-experience-icon i {
         font-size: 2.4rem;
-        color: #3b5bfe;
+        color: #39c7f4;
     }
 
     .hero-contact10.hero-experience-card .hero-experience-content {
@@ -758,7 +758,7 @@ include __DIR__ . '/header.php';
         content: "•";
         position: absolute;
         left: -13px;
-        color: #3b5bfe;
+        color: #39c7f4;
     }
 
     @media (max-width: 1201px) {
@@ -834,7 +834,7 @@ include __DIR__ . '/header.php';
 
     /* ============ LEFT COLUMN ============ */
     .services-eyebrow {
-        color: var(--brand-blue);
+        color: #39c7f4;
         font-weight: 700;
         font-size: 0.8rem;
         letter-spacing: 0.12em;
@@ -904,7 +904,7 @@ include __DIR__ . '/header.php';
         justify-content: center;
         margin: 0 auto 10px;
         font-size: 1.25rem;
-        color: var(--brand-blue);
+        color: #39c7f4;
     }
 
     .feature-label {
@@ -950,7 +950,7 @@ include __DIR__ . '/header.php';
         justify-content: center;
         font-weight: 800;
         font-size: 1.1rem;
-        color: var(--brand-blue);
+        color: #39c7f4;
     }
 
     .service-title {
@@ -1092,7 +1092,7 @@ include __DIR__ . '/header.php';
         display: flex;
         align-items: center;
         gap: 8px;
-        color: var(--brand-blue);
+        color: #39c7f4;
         font-weight: 700;
         font-size: .8rem;
         letter-spacing: .08em;
@@ -1235,7 +1235,7 @@ include __DIR__ . '/header.php';
         display: flex;
         align-items: center;
         justify-content: center;
-        color: var(--brand-blue);
+        color: #39c7f4;
         font-size: .95rem;
     }
 
@@ -1507,13 +1507,13 @@ include __DIR__ . '/header.php';
 
     /* ===== Content from web-design-and-development.md ===== */
     .wdd-link {
-        color: #2f5bff;
+        color: #39c7f4;
         text-decoration: underline;
         text-underline-offset: 2px;
     }
 
     .wdd-link:hover {
-        color: #0037c1;
+        color: #39c7f4;
     }
 
     .services-section .wdd-text-card {
@@ -1578,11 +1578,25 @@ include __DIR__ . '/header.php';
     }
 
     /* page palette: cyan -> brand blue -> navy (same family as the hero "in Mumbai" gradient) */
-    .wdd-check-col:nth-child(1) { --num-color: #00c2f0; }
-    .wdd-check-col:nth-child(2) { --num-color: #1e9be0; }
-    .wdd-check-col:nth-child(3) { --num-color: #2f5bff; }
-    .wdd-check-col:nth-child(4) { --num-color: #0037c1; }
-    .wdd-check-col:nth-child(5) { --num-color: #12224f; }
+    .wdd-check-col:nth-child(1) {
+        --num-color: #00c2f0;
+    }
+
+    .wdd-check-col:nth-child(2) {
+        --num-color: #1e9be0;
+    }
+
+    .wdd-check-col:nth-child(3) {
+        --num-color: #2f5bff;
+    }
+
+    .wdd-check-col:nth-child(4) {
+        --num-color: #0037c1;
+    }
+
+    .wdd-check-col:nth-child(5) {
+        --num-color: #12224f;
+    }
 
     /* number sits in a slot: bottom part is cut off, with a soft shadow under the edge */
     .wdd-check-num-box {
@@ -1753,7 +1767,7 @@ include __DIR__ . '/header.php';
         background: #ffffff;
         border-color: rgba(47, 91, 255, 0.25);
         box-shadow: 0 8px 22px rgba(13, 27, 61, 0.08);
-        color: #2f5bff;
+        color: #1b3664;
     }
 
     .wdd-tab-icon {
@@ -1766,15 +1780,15 @@ include __DIR__ . '/header.php';
         justify-content: center;
         font-size: 18px;
         background: #ffffff;
-        color: #2f5bff;
+        color: #39c7f4;
         border: 1px solid rgba(47, 91, 255, 0.15);
         transition: background-color 0.2s ease, color 0.2s ease;
     }
 
     .wdd-tab-btn.active .wdd-tab-icon {
-        background: #2f5bff;
+        background: #1b3664;
         color: #ffffff;
-        border-color: #2f5bff;
+        border-color: #1b3664;
     }
 
     .wdd-tabs-content {
@@ -1825,7 +1839,7 @@ include __DIR__ . '/header.php';
     }
 
     .wdd-local-chip i {
-        color: #2f5bff;
+        color: #39c7f4;
         transition: color 0.2s ease;
     }
 
@@ -2118,7 +2132,6 @@ include __DIR__ . '/header.php';
         padding-top: var(--wdd-gap);
         padding-bottom: var(--wdd-gap);
     }
-
 </style>
 
 <link
@@ -2143,9 +2156,27 @@ include __DIR__ . '/header.php';
                         </a> -->
                     </div>
                 </div>
-                <div class="col-lg-6">
+                <!-- <div class="col-lg-6">
                     <div class="wdd-hero-img">
                         <img src="assets/images/new/web&amp;development.png" alt="Web Development Company in Mumbai">
+                    </div>
+                </div> -->
+
+                <div class="col-lg-6">
+                    <div class="wdd-hero-img">
+                        <picture>
+                            <source
+                                media="(max-width: 767px)"
+                                srcset="assets/images/new/web-development-640.webp"
+                                type="image/webp">
+
+                            <img
+                                src="assets/images/new/web&amp;development.png"
+                                alt="Web Development Company in Mumbai"
+                                loading="eager"
+                                fetchpriority="high"
+                                decoding="async">
+                        </picture>
                     </div>
                 </div>
             </div>

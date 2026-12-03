@@ -1,6 +1,6 @@
 <?php
 $pageTitle = 'Shopify Website Development Company in Mumbai | eCommerce Experts - Technofra';
-$metaKeywords = 'Shopify development company, Shopify development company in Mumbai, Shopify website development, Shopify experts India, Shopify development company in Mumbai for ecommerce brands, Shopify store setup services India, Shopify development company in Kandivali, shopify development services in mumbai, Shopify development companies, Shopify development services, Shopify website development, shopify web development company, Shopify agency, shopify web development agency, shopify website developer, Shopify ecommerce development';
+// $metaKeywords = 'Shopify development company, Shopify development company in Mumbai, Shopify website development, Shopify experts India, Shopify development company in Mumbai for ecommerce brands, Shopify store setup services India, Shopify development company in Kandivali, shopify development services in mumbai, Shopify development companies, Shopify development services, Shopify website development, shopify web development company, Shopify agency, shopify web development agency, shopify website developer, Shopify ecommerce development';
 $bodyClass = 'hero-video-page';
 include __DIR__ . '/header.php';
 ?>

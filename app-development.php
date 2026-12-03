@@ -1,7 +1,7 @@
 <?php
 $pageTitle = 'Mobile App Development Company in Mumbai | Android & iOS Services - Technofra';
 $metaDescription = 'Technofra is a mobile app development company in Mumbai building Android and iOS apps: UI/UX design, API integration, testing, and Google Play and App Store launch, with support after go-live.';
-$metaKeywords = 'Mobile app development company in Mumbai, Android app development, iOS app development, Mobile app development company in Mumbai for startups, Custom app development services India, Mobile app development company in Kandivali, Mobile app development company, Mobile app development services, Android app development, Ios app development, app development services, Mobile app development agency';
+// $metaKeywords = 'Mobile app development company in Mumbai, Android app development, iOS app development, Mobile app development company in Mumbai for startups, Custom app development services India, Mobile app development company in Kandivali, Mobile app development company, Mobile app development services, Android app development, Ios app development, app development services, Mobile app development agency';
 $bodyClass = 'hero-video-page';
 $canonicalUrl = 'https://technofra.com/app-development';
 $ogImage = 'https://technofra.com/assets/images/new/app/ios-app-screens.webp';

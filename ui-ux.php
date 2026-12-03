@@ -183,11 +183,11 @@ include __DIR__ . '/header.php';
         font-size: clamp(3rem, 2.2rem + 5.5vw, 6.5rem);
         line-height: 1;
         color: transparent;
-        -webkit-text-stroke: 2px var(--hero-cyan);
+        -webkit-text-stroke: 2px #39c7f4;
         background: linear-gradient(90deg,
                 #ffffff 0%,
-                var(--hero-cyan) 45%,
-                var(--hero-blue) 100%);
+                #39c7f4 45%,
+                #39c7f4 100%);
         -webkit-background-clip: text;
         background-clip: text;
         filter: drop-shadow(0 0 18px rgba(53, 216, 240, 0.55)) drop-shadow(0 0 36px rgba(59, 107, 255, 0.35));
@@ -268,7 +268,7 @@ include __DIR__ . '/header.php';
         }
 
         .di-heading .glow-word {
-            -webkit-text-stroke: 1.5px var(--hero-cyan);
+            -webkit-text-stroke: 1.5px #39c7f4;
         }
     }
 
@@ -290,7 +290,7 @@ include __DIR__ . '/header.php';
         }
 
         .di-heading .glow-word {
-            -webkit-text-stroke: 1.25px var(--hero-cyan);
+            -webkit-text-stroke: 1.25px #39c7f4;
         }
 
         .di-cta {
@@ -309,7 +309,7 @@ include __DIR__ . '/header.php';
         }
 
         .di-heading .glow-word {
-            -webkit-text-stroke: 1px var(--hero-cyan);
+            -webkit-text-stroke: 1px #39c7f4;
         }
     }
 
@@ -332,7 +332,7 @@ include __DIR__ . '/header.php';
         }
 
         .di-heading .glow-word {
-            -webkit-text-stroke: 0.75px var(--hero-cyan);
+            -webkit-text-stroke: 0.75px #39c7f4;
         }
     }
 
@@ -662,7 +662,7 @@ include __DIR__ . '/header.php';
         /* was too small — bump this up */
         line-height: 1;
         /* font-size: 1.4rem; */
-        color: var(--bt-cyan);
+        color: #39c7f4;
     }
 
     .bento-icon-tile span {
@@ -1107,8 +1107,8 @@ include __DIR__ . '/header.php';
 
     .dt-heading .accent {
         background: linear-gradient(135deg,
-                var(--dt-accent) 0%,
-                var(--dt-accent-2) 100%);
+                #39c7f4 0%,
+                #39c7f4 100%);
         -webkit-background-clip: text;
         background-clip: text;
         color: transparent;
@@ -1656,7 +1656,7 @@ include __DIR__ . '/header.php';
         background: var(--ed-accent-light);
         border-radius: 999px;
         padding: 0.4rem 1.1rem;
-        color: var(--ed-accent);
+        color: #39c7f4;
         font-weight: 700;
         letter-spacing: 0.04em;
     }
@@ -1706,7 +1706,7 @@ include __DIR__ . '/header.php';
         align-items: center;
         justify-content: center;
         margin-bottom: 1rem;
-        color: var(--ed-accent);
+        color: #39c7f4;
         font-size: 1.4rem;
     }
 
@@ -2072,7 +2072,7 @@ include __DIR__ . '/header.php';
         background: #ffffff;
         border-radius: 999px;
         padding: 0.4rem 1.1rem;
-        color: var(--wc-accent);
+        color: #39c7f4;
         font-weight: 700;
         letter-spacing: 0.06em;
         box-shadow: 0 6px 16px rgba(59, 91, 253, 0.1);
@@ -2085,7 +2085,7 @@ include __DIR__ . '/header.php';
     }
 
     .wc-heading .accent {
-        color: var(--wc-accent);
+        color: #39c7f4;
     }
 
     .wc-subtext {
@@ -2174,7 +2174,7 @@ include __DIR__ . '/header.php';
     /* Card 1 - blue */
     .wc-card-1 .wc-icon-wrap {
         background: #e7edff;
-        color: #3b5bfd;
+        color: #39c7f4;
     }
 
     .wc-card-1 .wc-title-rule {
@@ -2977,7 +2977,7 @@ include __DIR__ . '/header.php';
         align-items: center;
         gap: 0.4rem;
         background: #ffffff;
-        color: var(--ow-blue);
+        color: #39c7f4;
         font-size: var(--caption);
         font-weight: 700;
         letter-spacing: 0.06em;
@@ -2994,7 +2994,7 @@ include __DIR__ . '/header.php';
     }
 
     .ow-title .accent {
-        background: linear-gradient(90deg, var(--ow-blue), var(--ow-purple));
+        background: linear-gradient(90deg, #39c7f4, #39c7f4);
         -webkit-background-clip: text;
         background-clip: text;
         color: transparent;
@@ -3126,7 +3126,7 @@ include __DIR__ . '/header.php';
 
     .ow-card[data-accent="blue"] .ow-card-eyebrow,
     .ow-card[data-accent="blue"] .ow-card-link {
-        color: #3d7bfa;
+        color: #39c7f4;
     }
 
     .ow-card[data-accent="purple"] .ow-card-icon {
@@ -3357,7 +3357,7 @@ include __DIR__ . '/header.php';
     }
 
     .tf-text-link:hover {
-        color: var(--wc-accent);
+        color: #39c7f4;
     }
 
     .design-section .tf-text-link:hover {
@@ -3419,7 +3419,7 @@ include __DIR__ . '/header.php';
         height: 36px;
         border-radius: 50%;
         background: #e7edff;
-        color: var(--wc-accent);
+        color: #39c7f4;
         display: flex;
         align-items: center;
         justify-content: center;

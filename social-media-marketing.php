@@ -9,21 +9,21 @@ include __DIR__ . '/header.php';
 
 <style>
     :root {
-        --smm-primary: #2F5CF6;
-        --smm-primary-dark: #0f1b3d;
+        --smm-primary: #1b3664;
+        --smm-primary-dark: #1b3664;
         --smm-text: #25324b;
         --smm-muted: #5f6983;
         --smm-soft: #eef3ff;
         --smm-white: #ffffff;
-        --smm-border: rgba(47, 92, 246, 0.14);
-        --smm-shadow: 0 30px 60px rgba(23, 56, 150, 0.16);
+        --smm-border: rgba(57, 199, 244, 0.14);
+        --smm-shadow: 0 30px 60px rgba(27, 54, 100, 0.16);
     }
 
     .smm-page {
         position: relative;
         overflow: hidden;
         background:
-            radial-gradient(circle at 14% 12%, rgba(47, 92, 246, 0.2), transparent 24%),
+            radial-gradient(circle at 14% 12%, rgba(57, 199, 244, 0.2), transparent 24%),
             radial-gradient(circle at 84% 24%, rgba(196, 213, 255, 0.35), transparent 26%),
             linear-gradient(135deg, #fbfcff 0%, #ffffff 46%, #f6f9ff 100%);
     }
@@ -50,7 +50,7 @@ include __DIR__ . '/header.php';
         left: -80px;
         width: 320px;
         height: 320px;
-        background: radial-gradient(circle, rgba(47, 92, 246, 0.16) 0%, rgba(47, 92, 246, 0) 74%);
+        background: radial-gradient(circle, rgba(57, 199, 244, 0.16) 0%, rgba(57, 199, 244, 0) 74%);
     }
 
     .smm-hero {
@@ -81,11 +81,11 @@ include __DIR__ . '/header.php';
         padding: 10px 18px;
         margin-bottom: 26px;
         border-radius: 999px;
-        background: rgba(47, 92, 246, 0.1);
-        color: var(--smm-primary);
+        background: rgba(57, 199, 244, 0.1);
+        color: #39c7f4;
         font-size: 14px;
         font-weight: 600;
-        box-shadow: 0 14px 34px rgba(47, 92, 246, 0.08);
+        box-shadow: 0 14px 34px rgba(57, 199, 244, 0.08);
     }
 
     .smm-hero__badge::before {
@@ -144,9 +144,9 @@ include __DIR__ . '/header.php';
     }
 
     .smm-hero__btn--primary {
-        background: linear-gradient(135deg, #2F5CF6 0%, #5b82ff 100%);
+        background: linear-gradient(135deg, #1b3664 0%, #39c7f4 100%);
         color: var(--smm-white);
-        box-shadow: 0 20px 34px rgba(47, 92, 246, 0.22);
+        box-shadow: 0 20px 34px rgba(57, 199, 244, 0.22);
     }
 
     .smm-hero__btn--primary i {
@@ -156,9 +156,9 @@ include __DIR__ . '/header.php';
 
     .smm-hero__btn--secondary {
         background: rgba(255, 255, 255, 0.78);
-        border: 1px solid rgba(47, 92, 246, 0.28);
+        border: 1px solid rgba(57, 199, 244, 0.28);
         color: var(--smm-primary);
-        box-shadow: 0 16px 30px rgba(15, 35, 95, 0.08);
+        box-shadow: 0 16px 30px rgba(27, 54, 100, 0.08);
     }
 
     .smm-hero__btn--secondary i {
@@ -199,7 +199,7 @@ include __DIR__ . '/header.php';
         height: auto;
         display: block;
         object-fit: contain;
-        filter: drop-shadow(0 30px 50px rgba(23, 56, 150, 0.16));
+        filter: drop-shadow(0 30px 50px rgba(27, 54, 100, 0.16));
     }
 
     .smm-trusted {
@@ -279,7 +279,7 @@ include __DIR__ . '/header.php';
         width: 86%;
         height: 112%;
         border-radius: 50%;
-        background: radial-gradient(circle, rgba(47, 92, 246, 0.12) 0%, rgba(47, 92, 246, 0) 70%);
+        background: radial-gradient(circle, rgba(57, 199, 244, 0.12) 0%, rgba(57, 199, 244, 0) 70%);
         z-index: 0;
     }
 
@@ -288,8 +288,8 @@ include __DIR__ . '/header.php';
         z-index: 1;
         border-radius: 34px;
         overflow: hidden;
-        box-shadow: 0 28px 58px rgba(23, 56, 150, 0.14);
-        background: linear-gradient(135deg, rgba(47, 92, 246, 0.08), rgba(255, 255, 255, 0.82));
+        box-shadow: 0 28px 58px rgba(27, 54, 100, 0.14);
+        background: linear-gradient(135deg, rgba(57, 199, 244, 0.08), rgba(255, 255, 255, 0.82));
     }
 
     .smm-why__image {
@@ -310,8 +310,8 @@ include __DIR__ . '/header.php';
         padding: 10px 18px;
         margin-bottom: 24px;
         border-radius: 999px;
-        background: rgba(47, 92, 246, 0.1);
-        color: var(--smm-primary);
+        background: rgba(57, 199, 244, 0.1);
+        color: #39c7f4;
         font-size: 14px;
         font-weight: 600;
     }
@@ -360,7 +360,7 @@ include __DIR__ . '/header.php';
         color: var(--smm-primary-dark);
         font-size: 0.98rem;
         font-weight: 600;
-        box-shadow: 0 10px 22px rgba(15, 35, 95, 0.05);
+        box-shadow: 0 10px 22px rgba(27, 54, 100, 0.05);
     }
 
     .smm-why__list li i {
@@ -383,12 +383,12 @@ include __DIR__ . '/header.php';
         min-height: 58px;
         padding: 0 26px;
         border-radius: 999px;
-        background: linear-gradient(135deg, #2F5CF6 0%, #5b82ff 100%);
+        background: linear-gradient(135deg, #1b3664 0%, #39c7f4 100%);
         color: var(--smm-white);
         font-size: 1rem;
         font-weight: 600;
         text-decoration: none;
-        box-shadow: 0 18px 34px rgba(47, 92, 246, 0.2);
+        box-shadow: 0 18px 34px rgba(57, 199, 244, 0.2);
         transition: transform 0.28s ease;
     }
 
@@ -475,8 +475,8 @@ include __DIR__ . '/header.php';
         min-height: 202px;
         padding: 28px 24px;
         border-radius: 26px;
-        border: 1px solid rgba(47, 92, 246, 0.08);
-        box-shadow: 0 18px 40px rgba(15, 35, 95, 0.08);
+        border: 1px solid rgba(57, 199, 244, 0.08);
+        box-shadow: 0 18px 40px rgba(27, 54, 100, 0.08);
         overflow: hidden;
     }
 
@@ -527,7 +527,7 @@ include __DIR__ . '/header.php';
         display: flex;
         align-items: center;
         justify-content: center;
-        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), 0 14px 28px rgba(23, 56, 150, 0.08);
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), 0 14px 28px rgba(27, 54, 100, 0.08);
     }
 
     .smm-services__icon i {
@@ -539,7 +539,7 @@ include __DIR__ . '/header.php';
     }
 
     .smm-services__card--violet .smm-services__icon i {
-        color: #2F5CF6;
+        color: #39c7f4;
     }
 
     .smm-services__card--yellow .smm-services__icon i {
@@ -555,7 +555,7 @@ include __DIR__ . '/header.php';
     }
 
     .smm-services__card--blue .smm-services__icon i {
-        color: #3d74ff;
+        color: #39c7f4;
     }
 
     .smm-services__content {
@@ -603,8 +603,8 @@ include __DIR__ . '/header.php';
         padding: 10px 18px;
         margin-bottom: 24px;
         border-radius: 999px;
-        background: rgba(47, 92, 246, 0.1);
-        color: var(--smm-primary);
+        background: rgba(57, 199, 244, 0.1);
+        color: #39c7f4;
         font-size: 14px;
         font-weight: 600;
     }
@@ -642,12 +642,12 @@ include __DIR__ . '/header.php';
         min-height: 58px;
         padding: 0 24px;
         border-radius: 999px;
-        background: linear-gradient(135deg, #2F5CF6 0%, #5b82ff 100%);
+        background: linear-gradient(135deg, #1b3664 0%, #39c7f4 100%);
         color: var(--smm-white);
         font-size: 1rem;
         font-weight: 600;
         text-decoration: none;
-        box-shadow: 0 18px 34px rgba(47, 92, 246, 0.2);
+        box-shadow: 0 18px 34px rgba(57, 199, 244, 0.2);
         transition: transform 0.28s ease;
     }
 
@@ -683,16 +683,16 @@ include __DIR__ . '/header.php';
         padding: 22px 22px;
         border-radius: 24px;
         background: rgba(245, 248, 255, 0.95);
-        border: 1px solid rgba(47, 92, 246, 0.08);
-        box-shadow: 0 16px 32px rgba(15, 35, 95, 0.06);
+        border: 1px solid rgba(57, 199, 244, 0.08);
+        box-shadow: 0 16px 32px rgba(27, 54, 100, 0.06);
     }
 
     .smm-growth__stat-icon {
         width: 58px;
         height: 58px;
         border-radius: 50%;
-        background: rgba(47, 92, 246, 0.1);
-        color: var(--smm-primary);
+        background: rgba(57, 199, 244, 0.1);
+        color: #39c7f4;
         display: inline-flex;
         align-items: center;
         justify-content: center;
@@ -737,7 +737,7 @@ include __DIR__ . '/header.php';
     .smm-growth__gallery-card {
         border-radius: 28px;
         overflow: hidden;
-        box-shadow: 0 20px 40px rgba(15, 35, 95, 0.1);
+        box-shadow: 0 20px 40px rgba(27, 54, 100, 0.1);
         background: rgba(255, 255, 255, 0.8);
     }
 
@@ -765,7 +765,7 @@ include __DIR__ . '/header.php';
     .smm-faq__image-wrap {
         border-radius: 34px;
         overflow: hidden;
-        box-shadow: 0 22px 44px rgba(15, 35, 95, 0.1);
+        box-shadow: 0 22px 44px rgba(27, 54, 100, 0.1);
         background: rgba(255, 255, 255, 0.85);
     }
 
@@ -787,8 +787,8 @@ include __DIR__ . '/header.php';
         padding: 9px 18px;
         margin-bottom: 22px;
         border-radius: 999px;
-        background: rgba(47, 92, 246, 0.12);
-        color: var(--smm-primary);
+        background: rgba(57, 199, 244, 0.12);
+        color: #39c7f4;
         font-size: 14px;
         font-weight: 600;
     }
@@ -810,7 +810,7 @@ include __DIR__ . '/header.php';
     }
 
     .smm-faq__text span {
-        color: var(--smm-primary);
+        color: #39c7f4;
         font-weight: 600;
     }
 
@@ -821,9 +821,9 @@ include __DIR__ . '/header.php';
 
     .smm-faq__item {
         background: rgba(255, 255, 255, 0.92);
-        border: 1px solid rgba(47, 92, 246, 0.08);
+        border: 1px solid rgba(57, 199, 244, 0.08);
         border-radius: 20px;
-        box-shadow: 0 14px 28px rgba(15, 35, 95, 0.06);
+        box-shadow: 0 14px 28px rgba(27, 54, 100, 0.06);
         overflow: hidden;
     }
 
@@ -838,7 +838,7 @@ include __DIR__ . '/header.php';
         width: 34px;
         height: 34px;
         border-radius: 10px;
-        background: linear-gradient(135deg, #2F5CF6 0%, #5b82ff 100%);
+        background: linear-gradient(135deg, #1b3664 0%, #39c7f4 100%);
         color: var(--smm-white);
         display: inline-flex;
         align-items: center;
@@ -860,8 +860,8 @@ include __DIR__ . '/header.php';
         width: 28px;
         height: 28px;
         border-radius: 50%;
-        background: rgba(47, 92, 246, 0.12);
-        color: var(--smm-primary);
+        background: rgba(57, 199, 244, 0.12);
+        color: #39c7f4;
         display: inline-flex;
         align-items: center;
         justify-content: center;
@@ -1206,9 +1206,9 @@ include __DIR__ . '/header.php';
         display: grid;
         grid-template-columns: repeat(5, minmax(0, 1fr));
         background: var(--smm-white);
-        border: 1px solid rgba(47, 92, 246, 0.08);
+        border: 1px solid rgba(57, 199, 244, 0.08);
         border-radius: 28px;
-        box-shadow: 0 18px 40px rgba(15, 35, 95, 0.08);
+        box-shadow: 0 18px 40px rgba(27, 54, 100, 0.08);
         overflow: hidden;
     }
 
@@ -1218,7 +1218,7 @@ include __DIR__ . '/header.php';
     }
 
     .smm-choose__item+.smm-choose__item {
-        border-left: 1px solid rgba(47, 92, 246, 0.12);
+        border-left: 1px solid rgba(57, 199, 244, 0.12);
     }
 
     .smm-choose__icon {
@@ -1229,8 +1229,8 @@ include __DIR__ . '/header.php';
         height: 60px;
         margin-bottom: 16px;
         border-radius: 18px;
-        background: rgba(47, 92, 246, 0.1);
-        color: var(--smm-primary);
+        background: rgba(57, 199, 244, 0.1);
+        color: #39c7f4;
         font-size: 1.4rem;
     }
 
@@ -1262,7 +1262,7 @@ include __DIR__ . '/header.php';
 
         .smm-choose__item+.smm-choose__item {
             border-left: 0;
-            border-top: 1px solid rgba(47, 92, 246, 0.12);
+            border-top: 1px solid rgba(57, 199, 244, 0.12);
         }
     }
 
@@ -1397,7 +1397,7 @@ include __DIR__ . '/header.php';
     }
 
     .smm-faq__actions a {
-        color: var(--smm-primary);
+        color: #39c7f4;
         font-weight: 600;
         text-decoration: none;
     }

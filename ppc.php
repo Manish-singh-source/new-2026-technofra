@@ -58,14 +58,14 @@ include __DIR__ . '/header.php';
         --ls-heading: -0.02em;
 
         /* Shared brand colors (used across every section) */
-        --ppc-navy: #0d1b3e;
-        --ppc-blue: #2f5cf6;
+        --ppc-navy: #1b3664;
+        --ppc-blue: #1b3664;
         --ppc-blue-light: #eaf0fe;
         --ppc-text-muted: #5b6270;
         --ppc-card-bg: #ffffff;
 
         /* Purple accent (PPC Overview section only) */
-        --ppc-purple: #2F5CF6;
+        --ppc-purple: #1b3664;
         --ppc-purple-light: #eaf0fe;
     }
 
@@ -196,7 +196,7 @@ include __DIR__ . '/header.php';
         align-items: center;
         gap: 0.5rem;
         background-color: #ffffff;
-        color: var(--ppc-blue);
+        color: #39c7f4;
         font-size: var(--p-small);
         font-weight: 600;
         padding: 0.5rem 1rem;
@@ -219,7 +219,7 @@ include __DIR__ . '/header.php';
     }
 
     .hero-heading .text-accent {
-        color: var(--ppc-blue);
+        color: #39c7f4;
     }
 
     .hero-heading .text-underline {
@@ -270,7 +270,7 @@ include __DIR__ . '/header.php';
     }
 
     .hero-btn-primary:hover {
-        background-color: #1c46e0;
+        background-color: #1b3664;
         color: #ffffff;
     }
 
@@ -307,7 +307,7 @@ include __DIR__ . '/header.php';
     }
 
     .hero-check-item i {
-        color: var(--ppc-blue);
+        color: #39c7f4;
         font-size: 0.9rem;
     }
 
@@ -326,7 +326,7 @@ include __DIR__ . '/header.php';
         position: absolute;
         width: 78%;
         height: 78%;
-        background: radial-gradient(circle, rgba(47, 92, 246, 0.14) 0%, rgba(47, 92, 246, 0) 70%);
+        background: radial-gradient(circle, rgba(57, 199, 244, 0.14) 0%, rgba(57, 199, 244, 0) 70%);
         border-radius: 50%;
         z-index: 0;
     }
@@ -487,7 +487,7 @@ include __DIR__ . '/header.php';
         position: relative;
         border-radius: 1.25rem;
         overflow: hidden;
-        background: linear-gradient(160deg, #7b9bfa 0%, #2F5CF6 100%);
+        background: linear-gradient(160deg, #39c7f4 0%, #1b3664 100%);
         height: 100%;
         min-height: 380px;
         display: flex;
@@ -523,7 +523,7 @@ include __DIR__ . '/header.php';
     .overview-eyebrow {
         font-size: var(--p-small);
         font-weight: 700;
-        color: var(--ppc-purple);
+        color: #39c7f4;
         letter-spacing: 0.06em;
     }
 
@@ -532,7 +532,7 @@ include __DIR__ . '/header.php';
         align-items: center;
         gap: 0.5rem;
         background-color: var(--ppc-purple-light);
-        color: var(--ppc-purple);
+        color: #39c7f4;
         font-size: var(--p-small);
         font-weight: 600;
         padding: 0.5rem 1rem;
@@ -550,7 +550,7 @@ include __DIR__ . '/header.php';
     }
 
     .overview-heading .text-accent {
-        color: var(--ppc-purple);
+        color: #39c7f4;
     }
 
     .overview-desc {
@@ -564,7 +564,7 @@ include __DIR__ . '/header.php';
     .overview-focus-label {
         font-size: var(--p-small);
         font-weight: 700;
-        color: var(--ppc-purple);
+        color: #39c7f4;
         letter-spacing: 0.04em;
         margin-bottom: 0.35rem;
         margin-top: 0.5rem;
@@ -598,12 +598,12 @@ include __DIR__ . '/header.php';
 
     .focus-chip:hover {
         border-color: var(--ppc-purple);
-        box-shadow: 0 4px 14px rgba(47, 92, 246, 0.1);
+        box-shadow: 0 4px 14px rgba(57, 199, 244, 0.1);
     }
 
     .focus-chip i {
         flex-shrink: 0;
-        color: var(--ppc-purple);
+        color: #39c7f4;
         font-size: 1.05rem;
         width: 1.3rem;
         text-align: center;
@@ -654,7 +654,7 @@ include __DIR__ . '/header.php';
     }
 
     .overview-btn:hover {
-        background-color: #1c46e0;
+        background-color: #1b3664;
         color: #ffffff;
     }
 
@@ -814,7 +814,7 @@ include __DIR__ . '/header.php';
         display: inline-block;
         font-size: var(--p-small);
         font-weight: 600;
-        color: var(--ppc-blue);
+        color: #39c7f4;
         margin-bottom: 1rem;
         letter-spacing: 0.01em;
     }
@@ -877,7 +877,7 @@ include __DIR__ . '/header.php';
     .ppc-stat-number {
         font-size: clamp(2.75rem, 2rem + 3vw, 4rem);
         font-weight: 800;
-        color: var(--ppc-blue);
+        color: #39c7f4;
         line-height: 1;
         white-space: nowrap;
     }
@@ -927,7 +927,7 @@ include __DIR__ . '/header.php';
 
     .ppc-icon-circle i {
         font-size: clamp(1.1rem, 1vw + 0.8rem, 1.35rem);
-        color: var(--ppc-blue);
+        color: #39c7f4;
     }
 
     .ppc-feature-content {
@@ -965,7 +965,7 @@ include __DIR__ . '/header.php';
         padding: 0 0 0 2rem;
         border: none;
         background: linear-gradient(to right, rgba(247, 248, 251, 0), #f7f8fb 40%);
-        color: var(--ppc-blue);
+        color: #39c7f4;
         font-size: inherit;
         font-weight: 700;
         line-height: 1.6;
@@ -1138,7 +1138,7 @@ include __DIR__ . '/header.php';
         content: "";
         position: absolute;
         border-radius: 50%;
-        background: radial-gradient(circle, rgba(47, 92, 246, 0.10) 0%, rgba(47, 92, 246, 0) 70%);
+        background: radial-gradient(circle, rgba(57, 199, 244, 0.10) 0%, rgba(57, 199, 244, 0) 70%);
         z-index: 0;
     }
 
@@ -1191,7 +1191,7 @@ include __DIR__ . '/header.php';
         gap: 0.85rem;
         font-size: var(--p-small);
         font-weight: 700;
-        color: var(--ppc-blue);
+        color: #39c7f4;
         letter-spacing: 0.08em;
         margin-bottom: 1rem;
     }
@@ -1213,7 +1213,7 @@ include __DIR__ . '/header.php';
     }
 
     .services-heading .text-accent {
-        color: var(--ppc-blue);
+        color: #39c7f4;
     }
 
     /* ---- Cards grid ---- */
@@ -1225,13 +1225,13 @@ include __DIR__ . '/header.php';
         padding: clamp(1.75rem, 1.4rem + 1.2vw, 2.25rem) clamp(1.25rem, 1rem + 1vw, 1.75rem);
         height: 100%;
         text-align: center;
-        box-shadow: 0 4px 18px rgba(13, 27, 62, 0.05);
+        box-shadow: 0 4px 18px rgba(27, 54, 100, 0.05);
         transition: transform 0.25s ease, box-shadow 0.25s ease;
     }
 
     .service-card:hover {
         transform: translateY(-4px);
-        box-shadow: 0 10px 28px rgba(13, 27, 62, 0.09);
+        box-shadow: 0 10px 28px rgba(27, 54, 100, 0.09);
     }
 
     .service-icon-circle {
@@ -1248,7 +1248,7 @@ include __DIR__ . '/header.php';
 
     .service-icon-circle i {
         font-size: clamp(1.5rem, 1vw + 1.2rem, 1.9rem);
-        color: var(--ppc-blue);
+        color: #39c7f4;
     }
 
     /* Meta icon cluster: infinity glyph + brand icons stacked */
@@ -1262,7 +1262,7 @@ include __DIR__ . '/header.php';
 
     .meta-icons .meta-infinity {
         font-size: clamp(1.3rem, 1vw + 1rem, 1.6rem);
-        color: var(--ppc-blue);
+        color: #39c7f4;
         line-height: 1;
     }
 
@@ -1462,12 +1462,12 @@ include __DIR__ . '/header.php';
         gap: 0.5rem;
         align-self: flex-start;
         background-color: var(--ppc-card-bg);
-        color: var(--ppc-blue);
+        color: #39c7f4;
         font-size: var(--p-small);
         font-weight: 600;
         padding: 0.5rem 1rem;
         border-radius: 2rem;
-        box-shadow: 0 2px 8px rgba(13, 27, 62, 0.06);
+        box-shadow: 0 2px 8px rgba(27, 54, 100, 0.06);
         margin-bottom: 1.25rem;
     }
 
@@ -1485,7 +1485,7 @@ include __DIR__ . '/header.php';
     }
 
     .faq-heading .text-accent {
-        color: var(--ppc-blue);
+        color: #39c7f4;
     }
 
     .faq-desc {
@@ -1550,7 +1550,7 @@ include __DIR__ . '/header.php';
 
     .faq-accordion .accordion-item.active-item {
         background-color: var(--ppc-card-bg);
-        box-shadow: 0 6px 20px rgba(13, 27, 62, 0.08);
+        box-shadow: 0 6px 20px rgba(27, 54, 100, 0.08);
     }
 
     .faq-accordion .accordion-button {
@@ -1602,7 +1602,7 @@ include __DIR__ . '/header.php';
         height: 28px;
         border-radius: 50%;
         border: 1.5px solid var(--ppc-blue);
-        color: var(--ppc-blue);
+        color: #39c7f4;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -1784,7 +1784,7 @@ include __DIR__ . '/header.php';
                 <h1 class="hero-heading">
                     PPC Company in Mumbai
                     <span class="text-accent">Focused on Leads, Sales and</span>
-                    <span class="text-accent text-underline">Clear ROI</span>
+                    <span class="text-accent">Clear ROI</span>
                 </h1>
 
                 <p class="hero-desc">

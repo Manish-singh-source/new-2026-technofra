@@ -50,7 +50,7 @@
 }
 
 .tf-crm-page p a {
-    color: var(--crm-blue);
+    color: #39c7f4;
     font-weight: 750;
     text-decoration: underline;
     text-underline-offset: .2em;
@@ -116,7 +116,7 @@
     padding: 8px 30px;
     border-radius: 50px;
     background: #dce8ff;
-    color: #006cff;
+    color: #39c7f4;
     font-size: 14px;
     font-weight: 800;
 }
@@ -131,7 +131,7 @@
 }
 
 .crm-hero-title-accent {
-    color: #164bbf;
+    color: #39c7f4;
 }
 
 @media (min-width: 769px) {
@@ -163,7 +163,7 @@
 }
 
 .crm-buttons .crm-btn-primary {
-    background: #126dff;
+    background: #1b3664;
     color: #fff;
 }
 
@@ -369,7 +369,7 @@
     height: 44px;
     border-radius: 11px;
     background: #e8efff;
-    color: var(--crm-blue);
+    color: #39c7f4;
     font-size: 1.2rem;
 }
 
@@ -556,7 +556,7 @@
     height: 38px;
     border-radius: 9px;
     background: #e8efff;
-    color: #194ed6;
+    color: #39c7f4;
 }
 
 .tf-crm-locations {
@@ -596,7 +596,7 @@
     height: 38px;
     border-radius: 10px;
     background: #e4edff;
-    color: var(--crm-blue);
+    color: #39c7f4;
 }
 
 .tf-crm-page .tf-crm-location h2 {
@@ -667,7 +667,7 @@
 
 .tf-crm-growth-panel i {
     background: #dbe9ff;
-    color: #1644a6;
+    color: #39c7f4;
 }
 
 .tf-crm-growth-panel p {
@@ -737,7 +737,7 @@
 
 .tf-crm-page .tf-crm-question:hover,
 .tf-crm-page .tf-crm-question[aria-expanded='true'] {
-    color: var(--crm-blue);
+    color: #39c7f4;
 }
 
 .tf-crm-page .tf-crm-question:focus-visible {
@@ -961,7 +961,7 @@
     border-radius: 999px;
     background: linear-gradient(135deg, #dce8ff, #e8f0ff);
     border: 1px solid #c0d5f7;
-    color: #194ed6;
+    color: #39c7f4;
     font-size: .78rem;
     font-weight: 800;
     letter-spacing: .08em;
@@ -1260,7 +1260,7 @@
     height: 44px;
     border-radius: 12px;
     background: #eaf1ff;
-    color: var(--crm-blue);
+    color: #39c7f4;
     font-size: 1.1rem;
     transition: background-color .25s ease, color .25s ease;
 }
@@ -1281,7 +1281,7 @@
 }
 
 .tf-crm-ind-item:hover .tf-crm-ind-num {
-    color: #8bb0f7;
+    color: #39c7f4;
 }
 
 .tf-crm-page .tf-crm-ind-item h3 {
@@ -1437,7 +1437,7 @@
     height: 40px;
     border-radius: 12px;
     background: #fff;
-    color: var(--crm-blue);
+    color: #39c7f4;
     font-size: .95rem;
 }
 
@@ -1588,7 +1588,7 @@
     border-radius: 999px;
     background: rgba(118, 173, 241, 0.18);
     border: 1px solid rgba(147, 197, 253, 0.42);
-    color: #bfdbfe;
+    color: #39c7f4;
     font-size: .78rem;
     font-weight: 800;
     letter-spacing: .08em;
@@ -1604,7 +1604,7 @@
     border-radius: 12px;
     background: rgba(118, 173, 241, 0.2);
     border: 1px solid rgba(147, 197, 253, 0.35);
-    color: #93c5fd;
+    color: #39c7f4;
     font-size: 1.1rem;
     margin-bottom: 14px;
 }
@@ -1625,7 +1625,7 @@
 }
 
 .tf-crm-page .tf-crm-showcase-copy p a {
-    color: #93c5fd;
+    color: #39c7f4;
 }
 
 .tf-crm-page .tf-crm-showcase-copy p a:hover {
