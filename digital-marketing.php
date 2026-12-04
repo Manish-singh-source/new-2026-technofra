@@ -3480,6 +3480,393 @@ include __DIR__ . '/header.php';
             padding-bottom: 64px;
         }
     }
+
+    /* ==========================================
+       FOUR COLUMN DIGITAL MARKETING SECTION
+       ONLY TARGETS THIS PARTICULAR SECTION
+    ========================================== */
+
+    /* Section container width */
+    .dm-four-column-section > .container {
+        width: 97%;
+        max-width: 1800px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Desktop: Four cards in one row */
+    .dm-four-column-section.dm-campaign-showcase--pair .dm-campaign-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 20px;
+        align-items: stretch;
+    }
+
+    /* Equal card height */
+    .dm-four-column-section .dm-campaign-grid > .dm-campaign-card {
+        grid-column: auto;
+        min-width: 0;
+        height: 100%;
+    }
+
+    /* Card internal spacing */
+    .dm-four-column-section.dm-campaign-showcase--pair
+    .dm-campaign-card .dm-campaign-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 20px;
+        height: 100%;
+        padding: 24px 22px;
+        box-sizing: border-box;
+    }
+
+    /* Content width */
+    .dm-four-column-section.dm-campaign-showcase--pair
+    .dm-campaign-card .dm-campaign-content {
+        width: 100%;
+        min-width: 0;
+        padding: 0;
+    }
+
+    /* Light cards: Text first and image below */
+    .dm-four-column-section.dm-campaign-showcase--pair
+    .dm-campaign-card--feature .dm-campaign-content {
+        order: 0;
+    }
+
+    .dm-four-column-section.dm-campaign-showcase--pair
+    .dm-campaign-card--feature .dm-campaign-visual {
+        order: 1;
+    }
+
+    /* Dark cards: Image first and text below */
+    .dm-four-column-section.dm-campaign-showcase--pair
+    .dm-campaign-card--banner .dm-campaign-visual {
+        order: 0;
+    }
+
+    .dm-four-column-section.dm-campaign-showcase--pair
+    .dm-campaign-card--banner .dm-campaign-content {
+        order: 1;
+    }
+
+    /* Image container */
+    .dm-four-column-section.dm-campaign-showcase--pair
+    .dm-campaign-card .dm-campaign-art {
+        width: 100%;
+        max-width: 100%;
+        aspect-ratio: 16 / 10;
+        min-height: 0;
+        margin: 0;
+        border-radius: 18px;
+        overflow: hidden;
+    }
+
+    /* Image alignment */
+    .dm-four-column-section .dm-campaign-card
+    .dm-campaign-art img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        object-fit: cover;
+    }
+
+    /* Heading size for four-column layout */
+    .dm-four-column-section.dm-campaign-showcase--pair
+    .dm-campaign-card .dm-campaign-content h3 {
+        font-size: clamp(1.25rem, 1.4vw, 1.75rem);
+        line-height: 1.2;
+        margin-bottom: 16px;
+        font-weight: 700;
+    }
+
+    /* Paragraph readability */
+    .dm-four-column-section.dm-campaign-showcase--pair
+    .dm-campaign-card .dm-campaign-content p {
+        font-size: 0.9rem;
+        line-height: 1.75;
+        max-width: none;
+        overflow-wrap: break-word;
+    }
+
+    /* Card 3: Numbered questions */
+    .dm-four-column-section .dm-agency-questions {
+        list-style: decimal;
+        padding-left: 20px;
+        margin: 18px 0 0;
+    }
+
+    /* Question spacing */
+    .dm-four-column-section .dm-agency-questions li {
+        margin-bottom: 12px;
+        padding-left: 2px;
+        color: #1b3664;
+        font-size: 0.9rem;
+        line-height: 1.6;
+    }
+
+    .dm-four-column-section .dm-agency-questions li:last-child {
+        margin-bottom: 0;
+    }
+
+    /* Question number */
+    .dm-four-column-section .dm-agency-questions li::marker {
+        color: #1b3664;
+        font-weight: 700;
+    }
+
+    /* Bold question */
+    .dm-four-column-section .dm-agency-questions strong {
+        display: block;
+        color: #1b3664;
+        font-weight: 700;
+        margin-bottom: 3px;
+    }
+
+    /* Question description */
+    .dm-four-column-section .dm-agency-questions li p {
+        color: #5f6f89;
+        margin: 0;
+    }
+
+    /* Dark card internal links */
+    .dm-four-column-section .dm-campaign-card--banner
+    .dm-campaign-content a {
+        color: #39c7f4;
+        font-weight: 600;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+
+    .dm-four-column-section .dm-campaign-card--banner
+    .dm-campaign-content a:hover {
+        color: #ffffff;
+    }
+
+    /* ==========================================
+       TABLET RESPONSIVE
+    ========================================== */
+    @media (max-width: 1199px) {
+        .dm-four-column-section.dm-campaign-showcase--pair
+        .dm-campaign-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+        }
+
+        .dm-four-column-section.dm-campaign-showcase--pair
+        .dm-campaign-card .dm-campaign-content h3 {
+            font-size: 1.5rem;
+        }
+    }
+
+    /* ==========================================
+       MOBILE RESPONSIVE
+    ========================================== */
+    @media (max-width: 767px) {
+        .dm-four-column-section > .container {
+            width: 100%;
+            padding-left: 15px;
+            padding-right: 15px;
+        }
+
+        .dm-four-column-section.dm-campaign-showcase--pair
+        .dm-campaign-grid {
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        .dm-four-column-section.dm-campaign-showcase--pair
+        .dm-campaign-card .dm-campaign-inner {
+            padding: 22px 18px;
+        }
+
+        .dm-four-column-section.dm-campaign-showcase--pair
+        .dm-campaign-card .dm-campaign-content h3 {
+            font-size: 1.4rem;
+        }
+    }
+
+    /* ==========================================
+       DIGITAL MARKETING - SIX CARD LAYOUT
+       2 ROWS AND 3 COLUMNS
+    ========================================== */
+
+    .dm-benefit-list.dm-six-card-layout {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        align-items: stretch;
+    }
+
+    .dm-six-card-layout > .dm-benefit-item {
+        width: 100%;
+        min-width: 0;
+        height: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Tablet: Two columns */
+    @media (max-width: 991px) {
+        .dm-benefit-list.dm-six-card-layout {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    /* Mobile: One column */
+    @media (max-width: 575px) {
+        .dm-benefit-list.dm-six-card-layout {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    /* ==========================================
+       FOUR COLUMN SECTION
+       TOP IMAGE + READ MORE
+    ========================================== */
+
+    .dm-four-column-section.dm-campaign-showcase--pair
+    .dm-campaign-card .dm-campaign-visual {
+        order: 0 !important;
+        width: 100%;
+    }
+
+    .dm-four-column-section.dm-campaign-showcase--pair
+    .dm-campaign-card .dm-campaign-content {
+        order: 1 !important;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .dm-four-column-section .dm-campaign-art {
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        overflow: hidden;
+    }
+
+    .dm-four-column-section .dm-campaign-art img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .dm-four-column-section .dm-campaign-inner {
+        justify-content: flex-start;
+    }
+
+    .dm-four-column-section .dm-read-more-content {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .dm-four-column-section
+    .dm-read-more-content.is-collapsed {
+        max-height: 180px;
+    }
+
+    .dm-four-column-section
+    .dm-read-more-content.is-expanded {
+        max-height: none;
+        overflow: visible;
+    }
+
+    .dm-four-column-section
+    .dm-campaign-card--feature
+    .dm-read-more-content.is-collapsed::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 40px;
+        background: linear-gradient(
+            to bottom,
+            transparent,
+            #edf3fc
+        );
+        pointer-events: none;
+    }
+
+    .dm-four-column-section
+    .dm-campaign-card--banner
+    .dm-read-more-content.is-collapsed::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 40px;
+        background: linear-gradient(
+            to bottom,
+            transparent,
+            #050609
+        );
+        pointer-events: none;
+    }
+
+    .dm-four-column-section .dm-read-more-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 0;
+        margin-top: 15px;
+        border: none;
+        background: transparent;
+        color: #1b3664;
+        font-family: inherit;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        text-align: left;
+        transition: color 0.3s ease;
+    }
+
+    .dm-four-column-section .dm-read-more-btn:hover {
+        color: #39c7f4;
+    }
+
+    .dm-four-column-section
+    .dm-campaign-card--banner .dm-read-more-btn {
+        color: #39c7f4;
+    }
+
+    .dm-four-column-section
+    .dm-campaign-card--banner .dm-read-more-btn:hover {
+        color: #ffffff;
+    }
+
+    .dm-four-column-section .dm-read-more-btn[hidden] {
+        display: none;
+    }
+
+    @media (max-width: 767px) {
+        .dm-four-column-section
+        .dm-read-more-content.is-collapsed {
+            max-height: 150px;
+        }
+    }
+
+    /* Fix Read More button outline */
+    .dm-four-column-section .dm-read-more-btn,
+    .dm-four-column-section .dm-read-more-btn:hover,
+    .dm-four-column-section .dm-read-more-btn:active,
+    .dm-four-column-section .dm-read-more-btn:focus:not(:focus-visible) {
+        outline: none !important;
+        border: none !important;
+        box-shadow: none !important;
+        background: transparent !important;
+        appearance: none;
+        -webkit-appearance: none;
+    }
+
+    /* Retain keyboard accessibility */
+    .dm-four-column-section .dm-read-more-btn:focus-visible {
+        outline: 2px solid #39c7f4 !important;
+        outline-offset: 4px;
+    }
 </style>
 
 
@@ -3494,13 +3881,18 @@ include __DIR__ . '/header.php';
                 <div class="col-lg-6">
                     <div class="dm-copy">
                         <h1 class="dm-title"><span>Digital Marketing</span><br>Agency in Mumbai</h1>
-                        <p class="dm-lead">Grow your business with a result-driven digital marketing agency in Mumbai that combines strategy, creativity, technology, and performance marketing. At Technofra, we help businesses improve their online visibility, reach the right audience, generate qualified leads, and increase conversions through customized digital marketing strategies.</p>
+                        <p class="dm-lead">Technofra is a digital marketing agency in Mumbai that helps businesses get found on Google, reach the right buyers on social media and turn that attention into enquiries and sales. We plan and run SEO, Google Ads, social media, content and lead generation campaigns, and we tie every rupee you spend to a result you can see.
+</p>
                         <div class="dm-actions">
                             <a href="enquirynow.php" class="ibt-btn ibt-btn-outline-3 ibt-btn-rounded"><span>Enquiry Now </span></a>
                             <!-- <a href="#dm-services" class="dm-btn-secondary">
                                 <span class="play-icon"><i class="fa-solid fa-play"></i></span>
                                 <span>See How It Works</span>
                             </a> -->
+
+                             <a href="https://technofra.com/contact.php" class="ibt-btn ibt-btn-outline-3 ibt-btn-rounded">
+                             <span>Book a free consultation</span>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -3603,53 +3995,74 @@ include __DIR__ . '/header.php';
             </div>
             <div class="dm-benefits-copy">
                 <h2 class="dm-benefits-title">Why Choose Technofra as Your <span>Digital Marketing Agency</span> in Mumbai?</h2>
-                <p class="dm-benefits-intro">Choosing the right marketing partner can make a significant difference to your online growth. Technofra focuses on building measurable digital strategies instead of simply running campaigns.</p>
-                <p class="dm-benefits-intro">Our approach combines search engine optimization, paid advertising, social media, content, and conversion-focused marketing to help businesses build a stronger digital presence.</p>
+                <p class="dm-benefits-intro">Most businesses don't need more marketing activity. They need marketing that pays for itself, and that's the standard we hold ourselves to. Before we suggest a single campaign, we look at where your customers are searching, what your competitors do well and where your website is losing people.</p>
+                <p class="dm-benefits-intro">Here's what that looks like in practice.</p>
             </div>
         </div>
-        <div class="dm-benefit-list">
+        <div class="dm-benefit-list dm-six-card-layout">
             <div class="dm-benefit-item">
                 <span class="dm-benefit-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
                 <div>
-                    <h3>SEO-Focused Strategies</h3>
-                    <p>We optimize your website and content to improve search visibility, attract relevant organic traffic, and create sustainable long-term growth.</p>
+                    <h3>SEO That Brings Buyers, Not Just Traffic</h3>
+                    <p>Ranking for a keyword nobody buys from is a vanity win. We go after the searches people make when they're ready to call, book or buy, then build the pages and authority to rank for them. Our <a href="https://technofra.com/seo-agency-mumbai/">SEO agency in Mumbai</a> team handles everything from technical fixes to local search.</p>
                 </div>
             </div>
             <div class="dm-benefit-item">
                 <span class="dm-benefit-icon"><i class="fa-solid fa-bullhorn"></i></span>
                 <div>
-                    <h3>Performance Marketing</h3>
-                    <p>Our paid marketing campaigns are designed to reach the right audience, generate quality leads, and improve your return on advertising investment.</p>
+                    <h3>Paid Campaigns With a Clear Return</h3>
+                    <p>Every Google Ads and Meta campaign we run has conversion tracking set up from day one. You'll know your cost per lead, which ads are pulling their weight and where the next rupee should go. Find out more about our PPC services in Mumbai.</p>
                 </div>
             </div>
             <div class="dm-benefit-item">
                 <span class="dm-benefit-icon"><i class="fa-solid fa-comments"></i></span>
                 <div>
-                    <h3>Social Media Marketing</h3>
-                    <p>We develop engaging social media strategies that help businesses increase brand awareness, connect with their audience, and build a consistent online presence.</p>
+                    <h3>Social Media That Builds Your Brand</h3>
+                    <p>People check your Instagram and LinkedIn before they call you. We make sure what they find is consistent, current and worth following, with social media marketing planned around your audience rather than a posting calendar.</p>
                 </div>
             </div>
             <div class="dm-benefit-item">
                 <span class="dm-benefit-icon"><i class="fa-solid fa-filter-circle-dollar"></i></span>
                 <div>
-                    <h3>Quality Lead Generation</h3>
-                    <p>Our campaigns focus on attracting potential customers with genuine purchase intent rather than simply increasing website traffic.</p>
+                    <h3>Leads From People Who Actually Want to Buy</h3>
+                    <p>A form fill from someone who'll never buy just wastes your sales team's time. We filter out the wrong people through targeting, landing page copy and follow-up, so the enquiries you get are worth answering.</p>
+                </div>
+            </div>
+            <!-- Card 5: Website Design and Conversion Optimization -->
+            <div class="dm-benefit-item">
+                <span class="dm-benefit-icon">
+                    <i class="fa-solid fa-laptop-code"></i>
+                </span>
+                <div>
+                    <h3>Website Design and Conversion Optimization</h3>
+                    <p>Traffic means very little if your website doesn't convert. We design and improve websites and landing pages for speed, mobile use and clear calls to action. Our <a href="https://technofra.com/web-development-company-mumbai/">website design and development</a> and <a href="https://technofra.com/ui-ux-design-services-mumbai/">UI/UX design</a> teams work side by side with marketing, and for online stores we build on <a href="https://technofra.com/shopify-development.php">Shopify</a> and <a href="https://technofra.com/wordpress.php">WordPress</a>.</p>
+                </div>
+            </div>
+
+            <!-- Card 6: Analytics and Reporting -->
+            <div class="dm-benefit-item">
+                <span class="dm-benefit-icon">
+                    <i class="fa-solid fa-chart-simple"></i>
+                </span>
+                <div>
+                    <h3>Analytics and Reporting</h3>
+                    <p>We set up Google Analytics 4, Google Search Console and conversion tracking so you can see what each channel brings in. Then we report on what matters to your business: leads, cost per lead, sales and growth over time.</p>
+                </div>
+            </div>
+            <!-- <div class="dm-benefit-item">
+                <span class="dm-benefit-icon"><i class="fa-solid fa-laptop-code"></i></span>
+                <div>
+                    <h3>Website Design and Conversion Optimization</h3>
+                    <p>Traffic means very little if your website doesn't convert. We design and improve websites and landing pages for speed, mobile use and clear calls to action. Our <a href="https://technofra.com/web-development-company-mumbai/">website design and development</a> and <a href="https://technofra.com/ui-ux-design-services-mumbai/">UI/UX design</a> teams work side by side with marketing, and for online stores we build on <a href="https://technofra.com/shopify-development.php">Shopify</a> and <a href="https://technofra.com/wordpress.php">WordPress</a>.</p>
                 </div>
             </div>
             <div class="dm-benefit-item">
                 <span class="dm-benefit-icon"><i class="fa-solid fa-chart-simple"></i></span>
                 <div>
-                    <h3>Data-Driven Decisions</h3>
-                    <p>We monitor campaign performance, user behavior, conversions, and other important metrics to continuously improve marketing performance.</p>
+                    <h3>Analytics and Reporting</h3>
+                    <p>We set up Google Analytics 4, Google Search Console and conversion tracking so you can see what each channel brings in. Then we report on what matters to your business: leads, cost per lead, sales and growth over time.</p>
                 </div>
-            </div>
-            <!-- <div class="dm-benefit-item">
-                            <span class="dm-benefit-icon"><i class="fa-solid fa-chart-simple"></i></span>
-                            <div>
-                                <h3>Analytics & Reporting</h3>
-                                <p>Track performance and optimize your marketing with real-time insights and clear reporting.</p>
-                            </div>
-                        </div> -->
+            </div> -->
         </div>
     </div>
 </section>
@@ -3660,7 +4073,7 @@ include __DIR__ . '/header.php';
     <div class="container">
         <div class="dm-best-services-head">
             <h2 class="dm-best-services-title">Our <span>Digital Marketing</span> Services in Mumbai</h2>
-            <p class="dm-best-services-text">As a full-service digital marketing agency in Mumbai, Technofra offers a range of services designed to support businesses at every stage of their online growth. As an experienced digital marketing company in Mumbai, we provide comprehensive online marketing solutions including SEO, social media marketing, Google Ads, PPC, content marketing, email marketing, lead generation, analytics, and online reputation management.</p>
+            <p class="dm-best-services-text">As a full-service digital marketing company in Mumbai, we can run a single channel for you or bring all of them together under one plan. Here's what we offer. We've been at this for more than 14 years, working out of our office in Kandivali West. In that time we've delivered 2,500+ projects for 500+ clients, from first-time founders to well-known brands. Some came to us without a website. Others had a good site that nobody could find. Both needed the same thing: a clear plan and a team that answers for the numbers. You can <a href="https://technofra.com/portfolios.php">see some of our work here</a>.</p>
             <!-- <p class="dm-best-services-text">As an experienced digital marketing company in Mumbai, we provide comprehensive online marketing solutions including SEO, social media marketing, Google Ads, PPC, content marketing, email marketing, lead generation, analytics, and online reputation management.</p> -->
         </div>
         <div class="dm-svc-tabs" data-dm-svc-tabs>
@@ -3711,56 +4124,64 @@ include __DIR__ . '/header.php';
                     <span class="dm-svc-panel-icon dm-best-blue-soft"><i class="fa-solid fa-magnifying-glass-chart"></i></span>
                     <h3>Search Engine Optimization</h3>
                     <div class="dm-campaign-line"></div>
-                    <p>Our SEO services help improve your website's organic visibility and rankings for relevant search terms. We work on keyword research, on-page SEO, technical optimization, content optimization, internal linking, and other important SEO factors.</p>
+                    <p>Whether you need one service or a full plan, we can help. Some clients come to us for search rankings. Others want a brand marketing agency that can shape how people see them across every channel. Most need a mix of both.
+                   </p>
                     <span class="dm-svc-panel-float dm-best-navy"><i class="fa-solid fa-magnifying-glass"></i></span>
                 </div>
                 <div class="dm-svc-panel" role="tabpanel" id="dm-svc-panel-2" aria-labelledby="dm-svc-tab-2" hidden>
                     <span class="dm-svc-panel-icon dm-best-blue-soft"><i class="fa-solid fa-comments"></i></span>
                     <h3>Social Media Marketing</h3>
                     <div class="dm-campaign-line"></div>
-                    <p>Build a stronger connection with your audience through strategic social media marketing. We create platform-specific content and campaigns designed to increase engagement, brand awareness, and customer interaction.</p>
+                    <p>Build a stronger connection with your audienceBuild a stronger connection with your audience through strategic social media marketing. We create platform-specific content and campaigns designed to increase engagement, brand awareness, and customer interaction.
+                    </p>
                     <span class="dm-svc-panel-float dm-best-blue"><i class="fa-regular fa-message"></i></span>
                 </div>
                 <div class="dm-svc-panel" role="tabpanel" id="dm-svc-panel-3" aria-labelledby="dm-svc-tab-3" hidden>
                     <span class="dm-svc-panel-icon dm-best-green-soft"><i class="fa-solid fa-bullhorn"></i></span>
                     <h3>Google Ads and PPC</h3>
                     <div class="dm-campaign-line"></div>
-                    <p>Reach potential customers when they are actively searching for your products or services. Our PPC campaigns are planned around relevant keywords, audience targeting, conversion tracking, and continuous optimization.</p>
+                    <p>Reach potential customers when they are actively searching for your products or services.Reach potential customers when they are actively searching for your products or services. Our PPC campaigns are planned around relevant keywords, audience targeting, conversion tracking, and continuous optimization.
+                   .</p>
                     <span class="dm-svc-panel-float dm-best-blue"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
                 </div>
                 <div class="dm-svc-panel" role="tabpanel" id="dm-svc-panel-4" aria-labelledby="dm-svc-tab-4" hidden>
                     <span class="dm-svc-panel-icon dm-best-orange-soft"><i class="fa-solid fa-file-pen"></i></span>
                     <h3>Content Marketing</h3>
                     <div class="dm-campaign-line"></div>
-                    <p>Useful content can help your brand attract, educate, and convert potential customers. We develop content strategies that support SEO, brand authority, customer engagement, and lead generation.</p>
+                    <p> Useful content can help your brand attract, educate, and convert potential customers. We develop content strategies that support SEO, brand authority, customer engagement, and lead generation.
+</p>
                     <span class="dm-svc-panel-float dm-best-orange"><i class="fa-regular fa-pen-to-square"></i></span>
                 </div>
                 <div class="dm-svc-panel" role="tabpanel" id="dm-svc-panel-5" aria-labelledby="dm-svc-tab-5" hidden>
                     <span class="dm-svc-panel-icon dm-best-green-soft"><i class="fa-solid fa-filter-circle-dollar"></i></span>
                     <h3>Lead Generation</h3>
                     <div class="dm-campaign-line"></div>
-                    <p>Generate more relevant business enquiries with targeted digital campaigns. We combine paid advertising, landing pages, SEO, content, and conversion optimization to create effective lead-generation systems.</p>
+                    <p>Generate more relevant 
+                    .</p>
                     <span class="dm-svc-panel-float dm-best-teal"><i class="fa-solid fa-bullseye"></i></span>
                 </div>
                 <div class="dm-svc-panel" role="tabpanel" id="dm-svc-panel-6" aria-labelledby="dm-svc-tab-6" hidden>
                     <span class="dm-svc-panel-icon dm-best-violet-soft"><i class="fa-regular fa-envelope"></i></span>
                     <h3>Email Marketing</h3>
                     <div class="dm-campaign-line"></div>
-                    <p>Stay connected with prospects and customers through personalized email campaigns. Our email marketing strategies can support lead nurturing, customer retention, promotions, and conversions.</p>
+                    <p>Stay connected with prospects and customers through personalized email campaigns. Our email marketing strategies can support lead nurturing, customer retention, promotions, and conversions.
+ </p>
                     <span class="dm-svc-panel-float dm-best-violet"><i class="fa-regular fa-envelope"></i></span>
                 </div>
                 <div class="dm-svc-panel" role="tabpanel" id="dm-svc-panel-7" aria-labelledby="dm-svc-tab-7" hidden>
                     <span class="dm-svc-panel-icon dm-best-blue-soft"><i class="fa-solid fa-chart-column"></i></span>
                     <h3>Analytics and Reporting</h3>
                     <div class="dm-campaign-line"></div>
-                    <p>Understand what is working and where improvements are needed. We monitor key performance indicators and provide actionable insights to help you make better marketing decisions.</p>
+                    <p>Understand what is workingUnderstand what is working and where improvements are needed. We monitor key performance indicators and provide actionable insights to help you make better marketing decisions.
+                   .</p>
                     <span class="dm-svc-panel-float dm-best-sky"><i class="fa-solid fa-chart-simple"></i></span>
                 </div>
                 <div class="dm-svc-panel" role="tabpanel" id="dm-svc-panel-8" aria-labelledby="dm-svc-tab-8" hidden>
                     <span class="dm-svc-panel-icon dm-best-gold-soft"><i class="fa-solid fa-shield-heart"></i></span>
                     <h3>Online Reputation Management</h3>
                     <div class="dm-campaign-line"></div>
-                    <p>Your online reputation can influence customer trust and purchasing decisions. We help businesses build a positive digital presence and maintain consistent brand communication across online channels.</p>
+                    <p>Your online reputation can influence customer trust and purchasing decisions. We help businesses build a positive digital presence and maintain consistent brand communication across online channels.
+                    .</p>
                     <span class="dm-svc-panel-float dm-best-mint"><i class="fa-solid fa-star"></i></span>
                 </div>
             </div>
@@ -3782,7 +4203,7 @@ include __DIR__ . '/header.php';
                                 <span><i class="fa-regular fa-file-lines"></i> Content Strategy</span>
                                 <span><i class="fa-solid fa-arrow-trend-up"></i> On-Page SEO</span>
                             </div> -->
-                        <p>Every business has different customers, competitors, goals, and challenges. That is why we don't believe in a one-size-fits-all marketing approach.<br><br>Our team studies your business, target audience, competitors, existing online presence, and marketing objectives before developing a strategy.<br><br>We then identify the most suitable combination of SEO, paid advertising, social media, content marketing, and lead-generation activities to support your growth.</p>
+                        <p>Every business has different customers <br><br>Our team studies your business, target audience, competitors, existing online presence, and marketing objectives before developing a strategy.<br><br>We then identify the most suitable combination of SEO, paid advertising, social media, content marketing, and lead-generation activities to support your growth.</p>
                     </div>
                     <div class="dm-campaign-visual">
                         <div class="dm-campaign-art">
@@ -3876,7 +4297,7 @@ include __DIR__ . '/header.php';
     <div class="container">
         <div class="dm-growth-process-head">
             <h2>Our <span>Digital Marketing Process</span></h2>
-            <p>Whether you are a startup, small business, growing brand, or established enterprise, our team creates digital marketing campaigns aligned with your business objectives and target audience.</p>
+            <p>Whether you run a startup, a growing D2C brand, a local clinic or a B2B company, we'll build a plan around your customers, your competitors and your budget. Not a template.</p>
         </div>
 
         <div class="dm-growth-process-grid">
@@ -3886,7 +4307,8 @@ include __DIR__ . '/header.php';
                     <span class="dm-growth-badge">01</span>
                 </div>
                 <h3>Research and Audit</h3>
-                <p>We begin by understanding your business, target audience, competitors, website, current rankings, and existing digital marketing performance.</p>
+                <p> We review your website, Google rankings, ad accounts, social pages, analytics and top competitors. You get a plain-English summary of what's working and what's holding you back.
+</p>
             </article>
 
             <article class="dm-growth-step">
@@ -3895,7 +4317,7 @@ include __DIR__ . '/header.php';
                     <span class="dm-growth-badge">02</span>
                 </div>
                 <h3>Strategy Development</h3>
-                <p>Based on our research, we create a customized digital marketing strategy covering the channels and activities most relevant to your business.</p>
+                <p>  We choose the channels most likely to work for your budget and agree on clear targets, such as leads, cost per lead, rankings or sales.</p>
             </article>
 
             <article class="dm-growth-step">
@@ -3903,8 +4325,9 @@ include __DIR__ . '/header.php';
                     <span class="dm-growth-icon"><i class="fa-solid fa-bullhorn"></i></span>
                     <span class="dm-growth-badge">03</span>
                 </div>
-                <h3>Campaign Execution</h3>
-                <p>Our team implements the strategy across SEO, paid advertising, social media, content marketing, and other relevant channels.</p>
+                <h3>Launch.</h3>
+                <p> Our team builds and runs the campaigns, from SEO fixes and content to ads and social posts.
+                </p>
             </article>
 
             <article class="dm-growth-step">
@@ -3912,8 +4335,10 @@ include __DIR__ . '/header.php';
                     <span class="dm-growth-icon"><i class="fa-solid fa-sliders"></i></span>
                     <span class="dm-growth-badge">04</span>
                 </div>
-                <h3>Monitoring and Optimization</h3>
-                <p>We continuously monitor campaign performance and make data-driven improvements to increase visibility, traffic, leads, and conversions.</p>
+                <h3> Optimize</h3>
+                <p> We check performance every week, cut what isn't working and put more behind what is.
+
+                 </p>
             </article>
 
             <article class="dm-growth-step">
@@ -3922,7 +4347,7 @@ include __DIR__ . '/header.php';
                     <span class="dm-growth-badge">05</span>
                 </div>
                 <h3>Reporting and Growth</h3>
-                <p>Regular reporting helps you understand campaign performance and the opportunities available for continued digital growth.</p>
+                <p>Monthly reports and review calls keep you in the loop and set the next round of priorities.</p>
             </article>
         </div>
     </div>
@@ -3930,7 +4355,7 @@ include __DIR__ . '/header.php';
 
 
 
-<section class="dm-campaign-showcase dm-campaign-showcase--pair">
+<section class="dm-campaign-showcase dm-campaign-showcase--pair dm-four-column-section">
     <div class="container">
         <div class="dm-campaign-grid">
             <article class="dm-campaign-card dm-campaign-card--feature dm-campaign-reverse">
@@ -3938,8 +4363,9 @@ include __DIR__ . '/header.php';
                     <div class="dm-campaign-content">
                         <h3>Why Businesses Need a Digital Marketing Company in Mumbai</h3>
                         <div class="dm-campaign-line"></div>
-                        <p>Mumbai is a highly competitive business market, and having an online presence is no longer enough. Businesses need a well-planned digital strategy to stand out, reach potential customers, and compete effectively.<br><br>A professional digital marketing company in Mumbai can help your business identify the right audience, improve search visibility, create engaging content, manage advertising campaigns, and generate measurable business opportunities.<br><br>Whether your goal is to increase website traffic, generate leads, improve brand awareness, or increase online sales, the right digital marketing strategy can help you move toward those objectives.</p>
-                    </div>
+                        <p>Mumbai is one of India's most crowded markets. Whatever you sell, there's probably a competitor a few streets away and another a few clicks away. Customers compare you on Google, Instagram and review sites long before they pick up the phone.
+                           Marketing online lets you reach those customers at the moment they're deciding, and it shows you exactly what you got for your money. A hoarding on the Western Express Highway can't tell you that <br><br>A good digital marketing company in Mumbai brings the skills, tools and local market knowledge that would take years and several hires to build in-house. For most businesses, that's a full specialist team for less than the cost of one senior marketing hire.
+
                     <div class="dm-campaign-visual">
                         <div class="dm-campaign-art">
                             <img src="assets/images/new/dm2.png" alt="Why businesses need a digital marketing company in Mumbai">
@@ -3952,11 +4378,89 @@ include __DIR__ . '/header.php';
                     <div class="dm-campaign-content">
                         <h3>Partner With a Result-Driven Marketing Agency in Mumbai</h3>
                         <div class="dm-campaign-line"></div>
-                        <p>Looking for a reliable marketing agency in Mumbai to grow your online presence?<br><br>Technofra provides integrated digital marketing solutions designed around your business goals. From SEO and social media to PPC, content marketing, and lead generation, we bring multiple digital channels together to create a consistent and measurable growth strategy.<br><br>Let's build a digital marketing strategy that helps your business reach more customers, generate better leads, and grow online.<br><br>Get in touch with Technofra today to discuss your digital marketing requirements.</p>
+                        <p>Looking for a reliable marketing agency in Mumbai to grow your online presence?<br><br>Technofra provides integrated digital marketing solutions designed around your business goals. From SEO and social media to PPC, content marketing, and lead generation, we bring multiple digital channels together to create a consistent and measurable growth strategy.
+                        <br><br>Technofra provides integrated digital marketing solutions designed around your business goals. From SEO and social media to PPC, content marketing, and lead generation, we bring multiple digital channels together to create a consistent and measurable growth strategy.
+                        <br><br>Get in touch with Technofra today to discuss your digital marketing requirements.
+                         </p>
                     </div>
                     <div class="dm-campaign-visual">
                         <div class="dm-campaign-art">
                             <img src="assets/images/new//dm3.png" alt="Partner with a result-driven marketing agency in Mumbai">
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="dm-campaign-card dm-campaign-card--feature dm-campaign-reverse">
+                <div class="dm-campaign-inner">
+                    <div class="dm-campaign-content">
+                        <h3>How to Choose the Right Marketing Agency in Mumbai</h3>
+                        <div class="dm-campaign-line"></div>
+                        <p>
+                            Finding a digital marketing agency Mumbai business owners can trust takes some homework. Before you sign with any marketing agency in Mumbai, including us, ask these six questions:
+                        </p>
+                        <ol class="dm-agency-questions">
+                            <li>
+                                <strong>Can they show results for businesses like yours?</strong>
+                                <p>Ask for case studies and references, not just a portfolio of nice designs.</p>
+                            </li>
+                            <li>
+                                <strong>Do they start with an audit?</strong>
+                                <p>A proposal sent before anyone has looked at your website is a template.</p>
+                            </li>
+                            <li>
+                                <strong>How will success be measured?</strong>
+                                <p>Agree on leads, cost per lead or sales before work begins.</p>
+                            </li>
+                            <li>
+                                <strong>Who will actually work on your account?</strong>
+                                <p>Meet the team, not just the salesperson.</p>
+                            </li>
+                            <li>
+                                <strong>Will you own your accounts and data?</strong>
+                                <p>Your Google Ads, analytics and social media accounts should be in your business's name.</p>
+                            </li>
+                            <li>
+                                <strong>How often will you hear from them?</strong>
+                                <p>A monthly report and a regular review call are a sensible minimum.</p>
+                            </li>
+                        </ol>
+                    </div>
+                    <div class="dm-campaign-visual">
+                        <div class="dm-campaign-art">
+                            <img src="assets/images/new/31.jpg"
+                                alt="How to choose the right digital marketing agency in Mumbai"
+                                width="800"
+                                height="500"
+                                loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="dm-campaign-card dm-campaign-card--banner">
+                <div class="dm-campaign-inner">
+                    <div class="dm-campaign-content">
+                        <h3>Businesses We Work With</h3>
+                        <div class="dm-campaign-line"></div>
+                        <p>
+                            We work with startups launching their first campaigns, small and medium businesses that want a steady flow of leads, ecommerce brands, B2B companies with long sales cycles and established businesses ready for their next stage of growth.
+
+                            <br><br>
+
+                            Our team is based in Mumbai and works with clients across Mumbai, Thane and Navi Mumbai, as well as across India and overseas.
+
+                            <br><br>
+
+                            If you also need an app alongside your marketing, our <a href="https://technofra.com/app-development.php">app development</a> team can help.
+                        </p>
+                    </div>
+                    <div class="dm-campaign-visual">
+                        <div class="dm-campaign-art">
+                            <img src="assets/images/new/32.jpg"
+                            
+                                alt="Digital marketing services for startups, ecommerce and B2B businesses"
+                                width="800"
+                                height="500"
+                                loading="lazy">
                         </div>
                     </div>
                 </div>
@@ -4303,5 +4807,98 @@ include __DIR__ . '/header.php';
         render();
         startAuto();
     }());
+</script>
+<script>
+(function () {
+    function initReadMore() {
+        const cards = document.querySelectorAll(
+            '.dm-four-column-section .dm-campaign-content'
+        );
+
+        cards.forEach(function (card, index) {
+            if (card.querySelector('.dm-read-more-content')) {
+                return;
+            }
+
+            const line = card.querySelector('.dm-campaign-line');
+            if (!line) return;
+
+            const wrapper = document.createElement('div');
+            wrapper.className = 'dm-read-more-content is-collapsed';
+            wrapper.id = 'dm-read-more-content-' + index;
+
+            const inner = card.closest('.dm-campaign-inner');
+            const visual = card.querySelector('.dm-campaign-visual');
+
+            if (inner && visual && visual.parentElement !== inner) {
+                inner.appendChild(visual);
+            }
+
+            const contentNodes = [];
+            let currentNode = line.nextSibling;
+
+            while (currentNode) {
+                contentNodes.push(currentNode);
+                currentNode = currentNode.nextSibling;
+            }
+
+            contentNodes.forEach(function (node) {
+                wrapper.appendChild(node);
+            });
+
+            card.appendChild(wrapper);
+
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'dm-read-more-btn';
+            button.innerHTML =
+                '... Read More <i class="fa-solid fa-angle-down"></i>';
+            button.setAttribute('aria-expanded', 'false');
+            button.setAttribute('aria-controls', wrapper.id);
+
+            function checkContent() {
+                const limit = window.innerWidth <= 767 ? 150 : 180;
+                const isLong = wrapper.scrollHeight > limit + 2;
+                button.hidden = !isLong;
+
+                if (!isLong) {
+                    wrapper.classList.remove('is-collapsed');
+                    wrapper.classList.add('is-expanded');
+                } else if (
+                    button.getAttribute('aria-expanded') === 'false'
+                ) {
+                    wrapper.classList.add('is-collapsed');
+                    wrapper.classList.remove('is-expanded');
+                }
+            }
+
+            button.addEventListener('click', function () {
+                const isExpanded =
+                    button.getAttribute('aria-expanded') === 'true';
+
+                wrapper.classList.toggle('is-collapsed', isExpanded);
+                wrapper.classList.toggle('is-expanded', !isExpanded);
+                button.setAttribute('aria-expanded', String(!isExpanded));
+                button.innerHTML = isExpanded
+                    ? '... Read More <i class="fa-solid fa-angle-down"></i>'
+                    : 'Read Less <i class="fa-solid fa-angle-up"></i>';
+            });
+
+            card.appendChild(button);
+            checkContent();
+            window.addEventListener('resize', checkContent);
+
+            if (document.fonts && document.fonts.ready) {
+                document.fonts.ready.then(checkContent);
+            }
+        });
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initReadMore);
+    } else {
+        initReadMore();
+    }
+}());
 </script>
 <?php include __DIR__ . '/footer.php'; ?>

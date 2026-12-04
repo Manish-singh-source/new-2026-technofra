@@ -115,6 +115,13 @@ include __DIR__ . '/header.php';
         width: 100%;
     }
 
+    .contact-form.v2 .contact-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+    }
+
     .contact-captcha-box {
         margin-bottom: 5px;
         transform-origin: left top;
@@ -214,10 +221,15 @@ include __DIR__ . '/header.php';
                         <div class="contact-captcha-box">
                             <div class="g-recaptcha" data-sitekey="6LekpbEqAAAAANkc3FduPE52-p4Wqu5ghQFXjPhF"></div>
                         </div>
-                        <button type="submit" class="ibt-btn ibt-btn-outline">
-                            <span>Send message</span>
-                            <i class="icon-arrow-top"></i>
-                        </button>
+                        <div class="contact-actions">
+                            <button type="submit" class="ibt-btn ibt-btn-outline">
+                                <span>Send message</span>
+                                <i class="icon-arrow-top"></i>
+                            </button>
+                            <a href="enquirynow.php" class="ibt-btn ibt-btn-outline-3 ibt-btn-rounded">
+                                <span>Enquiry Now</span>
+                            </a>
+                        </div>
                     </form>
                 </div>
             </div>
