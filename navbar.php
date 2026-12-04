@@ -1,13 +1,12 @@
 <?php
 // Pages listed here will use the white logo in the normal header.
-// Add or remove filenames as needed, for example: 'index.php', 'ios-development.php'
+// Add or remove filenames as needed, for example: 'index.php', 'seo.php'
 $currentScript = trim(str_replace('\\', '/', $_SERVER['SCRIPT_NAME'] ?? ''), '/');
 $currentPage = basename($currentScript);
 $bodyClass = $bodyClass ?? '';
 $forceBlackHeader = !empty($forceBlackHeader);
 $whiteLogoPages = [
     'index.php',
-    'ios-development.php',
     'ui-ux.php',
     'domain-hosting.php',
     'wotm.php',

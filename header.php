@@ -89,7 +89,7 @@
                 'web-design-and-development.php' => '/web-development-company-mumbai/',
                 'ui-ux.php'                      => '/ui-ux-design-services-mumbai/',
                 'crm-development.php'            => '/crm-development-company-mumbai/',
-                'web&appmaintenance.php'         => '/website-maintenance',
+                'web&appmaintenance.php'         => '/web-app-maintenance',
                 'wordpress.php'                  => '/wordpress-development',
                 'portfolios.php'                 => '/portfolio',
             ];

@@ -2223,7 +2223,7 @@ include __DIR__ . '/header.php';
                 <!-- <hr class="services-rule"> -->
                 <h2 class="services-heading">What Our Web Development Company in Mumbai Builds</h2>
                 <p class="services-desc">
-                    If you run a store, our <a class="wdd-link" href="shopify-development.php">Shopify development page</a> covers that side in more detail. Planning to manage customers from one place later? Our <a class="wdd-link" href="crm-development-company-mumbai/">CRM development team</a> builds that. We also take on <a class="wdd-link" href="ios-development.php">iOS app development</a> and <a class="wdd-link" href="android-app-development.php">Android app development</a> when a website needs a companion app.
+                    If you run a store, our <a class="wdd-link" href="shopify-development.php">Shopify development page</a> covers that side in more detail. Planning to manage customers from one place later? Our <a class="wdd-link" href="crm-development-company-mumbai/">CRM development team</a> builds that. We also take on <a class="wdd-link" href="app-development">iOS and Android app development</a> when a website needs a companion app.
                 </p>
                 <p class="services-desc">
                     We would rather do a handful of things well than promise everything. Most clients come to us for one of these:
@@ -2307,7 +2307,8 @@ include __DIR__ . '/header.php';
         <div class="row align-items-center">
             <div class="col-lg-6 feature-img-sec">
                 <div class="feature-img14">
-                    <img src="assets/images/about/about2.png" alt="Web design and development illustration">
+                    <img src="assets/images/about/about2.png" alt="Web design and development illustration" loading="lazy"
+                        decoding="async">
                 </div>
             </div>
             <div class="col-lg-6 feature-content-sec">
@@ -2374,7 +2375,7 @@ include __DIR__ . '/header.php';
                         </div>
                         <div class="tab-pane fade" id="wdd-pane-support" role="tabpanel" aria-labelledby="wdd-tab-support" tabindex="0">
                             <h2 class="wdd-pane-title">Website Maintenance and Support After Launch</h2>
-                            <p class="wdd-pane-text">A website is never really finished. Plugins need updating, pages slow down over time, and search engines keep changing what they reward. Our <a class="wdd-link" href="web&amp;appmaintenance.php">web and app maintenance service</a> handles updates, speed improvements, and basic SEO upkeep, so the site you launched keeps working the way you planned. Think of it as having a developer on call without hiring one full time.</p>
+                            <p class="wdd-pane-text">A website is never really finished. Plugins need updating, pages slow down over time, and search engines keep changing what they reward. Our <a class="wdd-link" href="web-app-maintenance">web and app maintenance service</a> handles updates, speed improvements, and basic SEO upkeep, so the site you launched keeps working the way you planned. Think of it as having a developer on call without hiring one full time.</p>
                         </div>
                     </div>
                 </div>
@@ -2559,7 +2560,7 @@ include __DIR__ . '/header.php';
                             <div class="service-number">06</div>
                             <div>
                                 <h3 class="service-title">Launch and support.</h3>
-                                <p class="service-text">We go live, then keep the site updated through our <a class="wdd-link" href="web&amp;appmaintenance.php">web and app maintenance service</a>.</p>
+                                <p class="service-text">We go live, then keep the site updated through our <a class="wdd-link" href="web-app-maintenance">web and app maintenance service</a>.</p>
                             </div>
                         </div>
                     </div>
@@ -2630,7 +2631,13 @@ include __DIR__ . '/header.php';
                 </div>
 
                 <div class="portfolio-card">
-                    <div class="portfolio-thumb"><img src="./assets/images/about/files/sukanya.jpeg" alt="Sukanya India"></div>
+                    <div class="portfolio-thumb"><img
+                            src="assets/images/about/files/sukanya-320.webp"
+                            alt="Sukanya India"
+                            loading="lazy"
+                            decoding="async"
+                            width="320"
+                            height="294"></div>
                 </div>
 
                 <div class="portfolio-card">
@@ -2652,7 +2659,8 @@ include __DIR__ . '/header.php';
         <div class="row">
             <div class="col-lg-4 faq-img-sec">
                 <div class="faq-img2">
-                    <img src="assets/images/new/elemets.png" alt="Frequently asked questions illustration">
+                    <img src="assets/images/new/elemets.png" alt="Frequently asked questions illustration" loading="lazy"
+                        decoding="async">
                 </div>
             </div>
             <div class="col-lg-8">

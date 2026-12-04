@@ -15,6 +15,16 @@
 
 RewriteEngine On
 
+# ---------- Duplicate host technofra.com.technofra.co.in -> https://technofra.com ----------
+# cPanel addon-domain alias that serves a copy of the whole site; send it to the real domain.
+RewriteCond %{HTTP_HOST} ^(?:www\.)?technofra\.com\.technofra\.co\.in$ [NC]
+RewriteRule ^(.*)$ https://technofra.com/$1 [R=301,L]
+
+# ---------- Old iOS / Android pages -> /app-development ----------
+RewriteCond %{THE_REQUEST} \s[^\s?]*/(?:ios-development|ios-app-development|android-app-development)(?:\.php)?/?[\s?] [NC]
+RewriteCond %{REQUEST_URI} ^(.*/)(?:ios-development|ios-app-development|android-app-development)(?:\.php)?/?$ [NC]
+RewriteRule ^ %1app-development [R=301,L]
+
 # ---------- Digital Marketing -> /digital-marketing-agency-mumbai/ ----------
 RewriteCond %{THE_REQUEST} \s[^\s?]*/digital-marketing(?:\.php)?/?[\s?] [NC]
 RewriteCond %{REQUEST_URI} ^(.*/)digital-marketing(?:\.php)?/?$ [NC]    
@@ -78,3 +88,12 @@ RewriteRule ^ %1crm-development-company-mumbai/ [R=301,L]
 RewriteCond %{REQUEST_URI} ^(.*/)crm-development-company-mumbai$ [NC]
 RewriteRule ^ %1crm-development-company-mumbai/ [R=301,L]
 RewriteRule ^crm-development-company-mumbai/$ crm-development.php [L,NC]
+
+# ---------- Web & App Maintenance -> /web-app-maintenance (no trailing slash) ----------
+# Old addresses: web&appmaintenance(.php), web%26appmaintenance, website-maintenance -> 301
+RewriteCond %{THE_REQUEST} \s[^\s?]*/(?:web(?:&|%26)appmaintenance|website-maintenance)(?:\.php)?/?[\s?] [NC]
+RewriteCond %{REQUEST_URI} ^(.*/)(?:web&appmaintenance|website-maintenance)(?:\.php)?/?$ [NC]
+RewriteRule ^ %1web-app-maintenance [R=301,L]
+RewriteCond %{REQUEST_URI} ^(.*/)web-app-maintenance/$ [NC]
+RewriteRule ^ %1web-app-maintenance [R=301,L]
+RewriteRule ^web-app-maintenance$ web&appmaintenance.php [L,NC]
