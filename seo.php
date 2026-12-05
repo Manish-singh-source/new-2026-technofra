@@ -2217,12 +2217,35 @@ include __DIR__ . '/header.php';
             </div>
 
             <!-- RIGHT COLUMN -->
-            <div class="col-12 col-lg-6">
+            <!-- <div class="col-12 col-lg-6">
                 <div class="hero-graphic-wrap">
                     <img
                         src="./assets/images/about/hero.png"
                         alt="SEO performance dashboard showing rankings, traffic, conversions, and an upward growth trend across search engines"
                         class="hero-graphic" />
+                </div>
+            </div> -->
+
+            <div class="col-12 col-lg-6">
+                <div class="hero-graphic-wrap">
+                    <picture>
+                        <!-- Optimized image for mobile -->
+                        <source
+                            media="(max-width: 767px)"
+                            srcset="./assets/images/about/seo-hero-mobile.webp"
+                            type="image/webp">
+
+                        <!-- Original image for desktop -->
+                        <img
+                            src="./assets/images/about/hero.png"
+                            alt="SEO performance dashboard showing rankings, traffic, conversions, and an upward growth trend across search engines"
+                            class="hero-graphic"
+                            width="1448"
+                            height="1086"
+                            loading="eager"
+                            fetchpriority="high"
+                            decoding="async">
+                    </picture>
                 </div>
             </div>
         </div>
@@ -2748,7 +2771,9 @@ include __DIR__ . '/header.php';
                     <img
                         src="./assets/images/about/seo_image.png"
                         alt="Marketing professional holding a tablet, representing our PPC team"
-                        class="overview-photo" />
+                        class="overview-photo"
+                        loading="lazy"
+                        decoding="async" />
                 </div>
             </div>
 
@@ -2854,7 +2879,9 @@ include __DIR__ . '/header.php';
                     <img
                         src="./assets/images/about/faq-illustration.png"
                         alt="Illustration of a magnifying glass and question mark representing frequently asked questions"
-                        class="faq-illustration" />
+                        class="faq-illustration"
+                        loading="lazy"
+                        decoding="async" />
                 </div>
             </div>
 
@@ -3042,7 +3069,7 @@ include __DIR__ . '/header.php';
 
 
 <!-- Bootstrap JS bundle (required for accordion toggle behavior) -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> -->
 
 <script>
     // Toggle 'active-item' styling (white bg + shadow) to match the open accordion item in the reference

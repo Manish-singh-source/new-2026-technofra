@@ -13,3 +13,5 @@ inovizideas/
 
 # to remove pdfs 
 assets/images/brandbook/*.pdf
+# Local-only Apache config (do not push to live)
+/.htaccess
