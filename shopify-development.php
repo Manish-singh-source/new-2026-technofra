@@ -183,6 +183,20 @@ include __DIR__ . '/header.php';
             display: none;
         }
     }
+
+
+    /* adding for Page speed test */
+    /* Shopify hero heading image optimization */
+    .gradient-title9 span {
+        background-image: url("assets/images/hero/shopify-text-1200-q85.webp");
+    }
+
+
+    /* for banner image */
+    /* Shopify hero optimized background */
+    .hero-style9::before {
+        background-image: url("assets/images/new/bannerbg.webp");
+    }
 </style>
 
 <!-- main-sec4 -->
@@ -217,7 +231,25 @@ include __DIR__ . '/header.php';
         <div class="client-trust-wrap1">
             <div class="row align-items-center g-4">
                 <div class="col-lg-6">
-                    <img src="./assets/images/new/shopify-service.png" alt="Shopify development company in Mumbai – Technofra">
+                    <!-- <img src="./assets/images/new/shopify-service.png" alt="Shopify development company in Mumbai – Technofra"> -->
+
+
+                    <!-- adding this for page speed test -->
+                    <picture>
+                        <source
+                            media="(max-width: 767px)"
+                            srcset="./assets/images/new/shopify-service-mobile.webp"
+                            type="image/webp">
+
+                        <img
+                            src="./assets/images/new/shopify-service.png"
+                            alt="Shopify development company in Mumbai – Technofra"
+                            width="1416"
+                            height="1111"
+                            loading="eager"
+                            fetchpriority="high"
+                            decoding="async">
+                    </picture>
                 </div>
                 <div class="col-lg-6">
                     <div class="client-trust-content1">
@@ -271,7 +303,8 @@ include __DIR__ . '/header.php';
                     </div>
                 </div>
                 <div class="ser-card14-card3" style="background: linear-gradient(180deg, #f6f9ef 0%, #eef5e4 100%); border-radius: 30px; box-shadow: 0 12px 40px rgba(38, 74, 42, 0.08);">
-                    <img src="assets/images/new/shopify2.jpg" alt="Shopify development company in Mumbai – Technofra">
+                    <img src="assets/images/new/shopify2.jpg" alt="Shopify development company in Mumbai – Technofra" loading="lazy"
+                        decoding="async">
                     <div class="ser-content14">
                         <h4 class="title">Conversion-focused design</h4>
                         <p style="margin: 18px 0 20px; max-width: 420px;">Layouts, product pages and checkout flows designed to increase orders</p>
@@ -290,10 +323,42 @@ include __DIR__ . '/header.php';
                             </ul>
                             <p>Payments, shipping, reviews, WhatsApp, email marketing and more</p>
                         </div>
-                        <img src="assets/images/new/shopify4.png" alt="Shopify store setup services dashboard">
+                        <!-- <img src="assets/images/new/shopify4.png" alt="Shopify store setup services dashboard" loading="lazy"
+                            decoding="async"> -->
+
+                        <picture>
+                            <source
+                                media="(max-width: 767px)"
+                                srcset="assets/images/new/shopify4-mobile.webp"
+                                type="image/webp">
+
+                            <img
+                                src="assets/images/new/shopify4.png"
+                                alt="Shopify store setup services dashboard"
+                                width="1774"
+                                height="887"
+                                loading="lazy"
+                                decoding="async">
+                        </picture>
                     </div>
                     <div class="ser-card14-card5" style="background: #f7f8f1; border-radius: 28px; overflow: hidden; box-shadow: 0 10px 30px rgba(28, 53, 34, 0.08);">
-                        <img src="assets/images/new/shopify3.png" alt="Growth-ready Shopify development">
+                        <!-- <img src="assets/images/new/shopify3.png" alt="Growth-ready Shopify development" loading="lazy"
+                            decoding="async"> -->
+
+                        <picture>
+                            <source
+                                media="(max-width: 767px)"
+                                srcset="assets/images/new/shopify3-mobile.webp"
+                                type="image/webp">
+
+                            <img
+                                src="assets/images/new/shopify3.png"
+                                alt="Growth-ready Shopify development"
+                                width="1342"
+                                height="1172"
+                                loading="lazy"
+                                decoding="async">
+                        </picture>
                         <div class="ser-counter14 v2 shp-overlay" style="background: rgba(34, 52, 36, 0.88); border-radius: 22px;">
                             <strong>Growth-ready development</strong>
                             <span class="review">Scalable stores that handle more products, traffic and sales as you grow</span>

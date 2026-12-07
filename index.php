@@ -2963,8 +2963,8 @@ include __DIR__ . '/header.php'; ?>
             loop
             playsinline
             preload="metadata"
-            data-desktop-src="assets/images/new/technofra_hero-optimized.mp4"
-            data-mobile-src="assets/images/new/technofra_hero-vertical-optimized.mp4">
+            data-desktop-src="assets/images/new/Des-Banner.mp4"
+            data-mobile-src="assets/images/new/Mob-Banner.mp4">
             <source type="video/mp4">
         </video>
         <div class="hero-overlay4"></div>
@@ -3133,12 +3133,36 @@ include __DIR__ . '/header.php'; ?>
                 </div>
             </aside>
             <div class="technofra-services-cards" id="technofra-services-cards">
-                <article class="technofra-service-card"><div class="service-card-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></div><h3>Web Design &amp; Development</h3><p>Fast, responsive websites and web applications built to turn visitors into customers.</p><a class="service-card-link" href="web-design-and-development.php">Explore More <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></article>
-                <article class="technofra-service-card"><div class="service-card-icon"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i></div><h3>E-Commerce Development</h3><p>Conversion-focused online stores with smooth product, cart, and checkout journeys.</p><a class="service-card-link" href="shopify-development.php">Explore More <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></article>
-                <article class="technofra-service-card"><div class="service-card-icon"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i></div><h3>iOS &amp; Android App Development</h3><p>Reliable, user-friendly mobile apps that keep your business connected to customers.</p><a class="service-card-link" href="app-development.php">Explore More <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></article>
-                <article class="technofra-service-card"><div class="service-card-icon"><i class="fa-solid fa-pen-ruler" aria-hidden="true"></i></div><h3>Branding</h3><p>Distinctive visual identities and brand systems that make your business memorable.</p><a class="service-card-link" href="https://markidentitiez.com/" target="_blank">Explore More <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></article>
-                <article class="technofra-service-card"><div class="service-card-icon"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i></div><h3>Digital Marketing</h3><p>SEO, social media, paid campaigns, and content strategies designed for growth.</p><a class="service-card-link" href="digital-marketing.php">Explore More <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></article>
-                <article class="technofra-service-card"><div class="service-card-icon"><i class="fa-solid fa-server" aria-hidden="true"></i></div><h3>Domain &amp; Hosting</h3><p>Secure domains, reliable hosting, and dependable support for your online presence.</p><a class="service-card-link" href="domain-hosting.php">Explore More <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></article>
+                <article class="technofra-service-card">
+                    <div class="service-card-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></div>
+                    <h3>Web Design &amp; Development</h3>
+                    <p>Fast, responsive websites and web applications built to turn visitors into customers.</p><a class="service-card-link" href="web-design-and-development.php">Explore More <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                </article>
+                <article class="technofra-service-card">
+                    <div class="service-card-icon"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i></div>
+                    <h3>E-Commerce Development</h3>
+                    <p>Conversion-focused online stores with smooth product, cart, and checkout journeys.</p><a class="service-card-link" href="shopify-development.php">Explore More <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                </article>
+                <article class="technofra-service-card">
+                    <div class="service-card-icon"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i></div>
+                    <h3>iOS &amp; Android App Development</h3>
+                    <p>Reliable, user-friendly mobile apps that keep your business connected to customers.</p><a class="service-card-link" href="app-development.php">Explore More <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                </article>
+                <article class="technofra-service-card">
+                    <div class="service-card-icon"><i class="fa-solid fa-pen-ruler" aria-hidden="true"></i></div>
+                    <h3>Branding</h3>
+                    <p>Distinctive visual identities and brand systems that make your business memorable.</p><a class="service-card-link" href="https://markidentitiez.com/" target="_blank">Explore More <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                </article>
+                <article class="technofra-service-card">
+                    <div class="service-card-icon"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i></div>
+                    <h3>Digital Marketing</h3>
+                    <p>SEO, social media, paid campaigns, and content strategies designed for growth.</p><a class="service-card-link" href="digital-marketing.php">Explore More <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                </article>
+                <article class="technofra-service-card">
+                    <div class="service-card-icon"><i class="fa-solid fa-server" aria-hidden="true"></i></div>
+                    <h3>Domain &amp; Hosting</h3>
+                    <p>Secure domains, reliable hosting, and dependable support for your online presence.</p><a class="service-card-link" href="domain-hosting.php">Explore More <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                </article>
             </div>
         </div>
     </div>
