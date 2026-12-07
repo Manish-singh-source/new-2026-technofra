@@ -3487,7 +3487,7 @@ include __DIR__ . '/header.php';
     ========================================== */
 
     /* Section container width */
-    .dm-four-column-section > .container {
+    .dm-four-column-section>.container {
         width: 97%;
         max-width: 1800px;
         margin-left: auto;
@@ -3503,15 +3503,14 @@ include __DIR__ . '/header.php';
     }
 
     /* Equal card height */
-    .dm-four-column-section .dm-campaign-grid > .dm-campaign-card {
+    .dm-four-column-section .dm-campaign-grid>.dm-campaign-card {
         grid-column: auto;
         min-width: 0;
         height: 100%;
     }
 
     /* Card internal spacing */
-    .dm-four-column-section.dm-campaign-showcase--pair
-    .dm-campaign-card .dm-campaign-inner {
+    .dm-four-column-section.dm-campaign-showcase--pair .dm-campaign-card .dm-campaign-inner {
         display: flex;
         flex-direction: column;
         align-items: stretch;
@@ -3523,38 +3522,32 @@ include __DIR__ . '/header.php';
     }
 
     /* Content width */
-    .dm-four-column-section.dm-campaign-showcase--pair
-    .dm-campaign-card .dm-campaign-content {
+    .dm-four-column-section.dm-campaign-showcase--pair .dm-campaign-card .dm-campaign-content {
         width: 100%;
         min-width: 0;
         padding: 0;
     }
 
     /* Light cards: Text first and image below */
-    .dm-four-column-section.dm-campaign-showcase--pair
-    .dm-campaign-card--feature .dm-campaign-content {
+    .dm-four-column-section.dm-campaign-showcase--pair .dm-campaign-card--feature .dm-campaign-content {
         order: 0;
     }
 
-    .dm-four-column-section.dm-campaign-showcase--pair
-    .dm-campaign-card--feature .dm-campaign-visual {
+    .dm-four-column-section.dm-campaign-showcase--pair .dm-campaign-card--feature .dm-campaign-visual {
         order: 1;
     }
 
     /* Dark cards: Image first and text below */
-    .dm-four-column-section.dm-campaign-showcase--pair
-    .dm-campaign-card--banner .dm-campaign-visual {
+    .dm-four-column-section.dm-campaign-showcase--pair .dm-campaign-card--banner .dm-campaign-visual {
         order: 0;
     }
 
-    .dm-four-column-section.dm-campaign-showcase--pair
-    .dm-campaign-card--banner .dm-campaign-content {
+    .dm-four-column-section.dm-campaign-showcase--pair .dm-campaign-card--banner .dm-campaign-content {
         order: 1;
     }
 
     /* Image container */
-    .dm-four-column-section.dm-campaign-showcase--pair
-    .dm-campaign-card .dm-campaign-art {
+    .dm-four-column-section.dm-campaign-showcase--pair .dm-campaign-card .dm-campaign-art {
         width: 100%;
         max-width: 100%;
         aspect-ratio: 16 / 10;
@@ -3565,8 +3558,7 @@ include __DIR__ . '/header.php';
     }
 
     /* Image alignment */
-    .dm-four-column-section .dm-campaign-card
-    .dm-campaign-art img {
+    .dm-four-column-section .dm-campaign-card .dm-campaign-art img {
         display: block;
         width: 100%;
         height: 100%;
@@ -3575,8 +3567,7 @@ include __DIR__ . '/header.php';
     }
 
     /* Heading size for four-column layout */
-    .dm-four-column-section.dm-campaign-showcase--pair
-    .dm-campaign-card .dm-campaign-content h3 {
+    .dm-four-column-section.dm-campaign-showcase--pair .dm-campaign-card .dm-campaign-content h3 {
         font-size: clamp(1.25rem, 1.4vw, 1.75rem);
         line-height: 1.2;
         margin-bottom: 16px;
@@ -3584,8 +3575,7 @@ include __DIR__ . '/header.php';
     }
 
     /* Paragraph readability */
-    .dm-four-column-section.dm-campaign-showcase--pair
-    .dm-campaign-card .dm-campaign-content p {
+    .dm-four-column-section.dm-campaign-showcase--pair .dm-campaign-card .dm-campaign-content p {
         font-size: 0.9rem;
         line-height: 1.75;
         max-width: none;
@@ -3633,16 +3623,14 @@ include __DIR__ . '/header.php';
     }
 
     /* Dark card internal links */
-    .dm-four-column-section .dm-campaign-card--banner
-    .dm-campaign-content a {
+    .dm-four-column-section .dm-campaign-card--banner .dm-campaign-content a {
         color: #39c7f4;
         font-weight: 600;
         text-decoration: underline;
         text-underline-offset: 3px;
     }
 
-    .dm-four-column-section .dm-campaign-card--banner
-    .dm-campaign-content a:hover {
+    .dm-four-column-section .dm-campaign-card--banner .dm-campaign-content a:hover {
         color: #ffffff;
     }
 
@@ -3650,14 +3638,12 @@ include __DIR__ . '/header.php';
        TABLET RESPONSIVE
     ========================================== */
     @media (max-width: 1199px) {
-        .dm-four-column-section.dm-campaign-showcase--pair
-        .dm-campaign-grid {
+        .dm-four-column-section.dm-campaign-showcase--pair .dm-campaign-grid {
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 24px;
         }
 
-        .dm-four-column-section.dm-campaign-showcase--pair
-        .dm-campaign-card .dm-campaign-content h3 {
+        .dm-four-column-section.dm-campaign-showcase--pair .dm-campaign-card .dm-campaign-content h3 {
             font-size: 1.5rem;
         }
     }
@@ -3666,25 +3652,22 @@ include __DIR__ . '/header.php';
        MOBILE RESPONSIVE
     ========================================== */
     @media (max-width: 767px) {
-        .dm-four-column-section > .container {
+        .dm-four-column-section>.container {
             width: 100%;
             padding-left: 15px;
             padding-right: 15px;
         }
 
-        .dm-four-column-section.dm-campaign-showcase--pair
-        .dm-campaign-grid {
+        .dm-four-column-section.dm-campaign-showcase--pair .dm-campaign-grid {
             grid-template-columns: 1fr;
             gap: 20px;
         }
 
-        .dm-four-column-section.dm-campaign-showcase--pair
-        .dm-campaign-card .dm-campaign-inner {
+        .dm-four-column-section.dm-campaign-showcase--pair .dm-campaign-card .dm-campaign-inner {
             padding: 22px 18px;
         }
 
-        .dm-four-column-section.dm-campaign-showcase--pair
-        .dm-campaign-card .dm-campaign-content h3 {
+        .dm-four-column-section.dm-campaign-showcase--pair .dm-campaign-card .dm-campaign-content h3 {
             font-size: 1.4rem;
         }
     }
@@ -3701,7 +3684,7 @@ include __DIR__ . '/header.php';
         align-items: stretch;
     }
 
-    .dm-six-card-layout > .dm-benefit-item {
+    .dm-six-card-layout>.dm-benefit-item {
         width: 100%;
         min-width: 0;
         height: 100%;
@@ -3727,14 +3710,12 @@ include __DIR__ . '/header.php';
        TOP IMAGE + READ MORE
     ========================================== */
 
-    .dm-four-column-section.dm-campaign-showcase--pair
-    .dm-campaign-card .dm-campaign-visual {
+    .dm-four-column-section.dm-campaign-showcase--pair .dm-campaign-card .dm-campaign-visual {
         order: 0 !important;
         width: 100%;
     }
 
-    .dm-four-column-section.dm-campaign-showcase--pair
-    .dm-campaign-card .dm-campaign-content {
+    .dm-four-column-section.dm-campaign-showcase--pair .dm-campaign-card .dm-campaign-content {
         order: 1 !important;
         width: 100%;
         min-width: 0;
@@ -3762,48 +3743,38 @@ include __DIR__ . '/header.php';
         overflow: hidden;
     }
 
-    .dm-four-column-section
-    .dm-read-more-content.is-collapsed {
+    .dm-four-column-section .dm-read-more-content.is-collapsed {
         max-height: 180px;
     }
 
-    .dm-four-column-section
-    .dm-read-more-content.is-expanded {
+    .dm-four-column-section .dm-read-more-content.is-expanded {
         max-height: none;
         overflow: visible;
     }
 
-    .dm-four-column-section
-    .dm-campaign-card--feature
-    .dm-read-more-content.is-collapsed::after {
+    .dm-four-column-section .dm-campaign-card--feature .dm-read-more-content.is-collapsed::after {
         content: "";
         position: absolute;
         bottom: 0;
         left: 0;
         right: 0;
         height: 40px;
-        background: linear-gradient(
-            to bottom,
-            transparent,
-            #edf3fc
-        );
+        background: linear-gradient(to bottom,
+                transparent,
+                #edf3fc);
         pointer-events: none;
     }
 
-    .dm-four-column-section
-    .dm-campaign-card--banner
-    .dm-read-more-content.is-collapsed::after {
+    .dm-four-column-section .dm-campaign-card--banner .dm-read-more-content.is-collapsed::after {
         content: "";
         position: absolute;
         bottom: 0;
         left: 0;
         right: 0;
         height: 40px;
-        background: linear-gradient(
-            to bottom,
-            transparent,
-            #050609
-        );
+        background: linear-gradient(to bottom,
+                transparent,
+                #050609);
         pointer-events: none;
     }
 
@@ -3828,13 +3799,11 @@ include __DIR__ . '/header.php';
         color: #39c7f4;
     }
 
-    .dm-four-column-section
-    .dm-campaign-card--banner .dm-read-more-btn {
+    .dm-four-column-section .dm-campaign-card--banner .dm-read-more-btn {
         color: #39c7f4;
     }
 
-    .dm-four-column-section
-    .dm-campaign-card--banner .dm-read-more-btn:hover {
+    .dm-four-column-section .dm-campaign-card--banner .dm-read-more-btn:hover {
         color: #ffffff;
     }
 
@@ -3843,8 +3812,7 @@ include __DIR__ . '/header.php';
     }
 
     @media (max-width: 767px) {
-        .dm-four-column-section
-        .dm-read-more-content.is-collapsed {
+        .dm-four-column-section .dm-read-more-content.is-collapsed {
             max-height: 150px;
         }
     }
@@ -3863,7 +3831,7 @@ include __DIR__ . '/header.php';
                     <div class="dm-copy">
                         <h1 class="dm-title"><span>Digital Marketing</span><br>Agency in Mumbai</h1>
                         <p class="dm-lead">Technofra is a digital marketing agency in Mumbai that helps businesses get found on Google, reach the right buyers on social media and turn that attention into enquiries and sales. We plan and run SEO, Google Ads, social media, content and lead generation campaigns, and we tie every rupee you spend to a result you can see.
-</p>
+                        </p>
                         <div class="dm-actions">
                             <a href="enquirynow.php" class="ibt-btn ibt-btn-outline-3 ibt-btn-rounded"><span>Enquiry Now </span></a>
                             <!-- <a href="#dm-services" class="dm-btn-secondary">
@@ -3871,16 +3839,44 @@ include __DIR__ . '/header.php';
                                 <span>See How It Works</span>
                             </a> -->
 
-                             <a href="https://technofra.com/contact.php" class="ibt-btn ibt-btn-outline-3 ibt-btn-rounded">
-                             <span>Book a free consultation</span>
+                            <a href="https://technofra.com/contact.php" class="ibt-btn ibt-btn-outline-3 ibt-btn-rounded">
+                                <span>Book a free consultation</span>
                             </a>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6">
+                <!-- <div class="col-lg-6">
                     <div class="dm-visual">
                         <div class="dm-visual-core">
                             <img src="assets/images/new/digitalmarketing-banner.png" alt="Digital marketing banner" class="dm-hero-image">
+                        </div>
+                    </div>
+                </div> -->
+
+                <!-- adding this tag to test for webp image -->
+                <div class="col-lg-6">
+                    <div class="dm-visual">
+                        <div class="dm-visual-core">
+
+                            <picture>
+                                <!-- Optimized image for mobile -->
+                                <source
+                                    media="(max-width: 767px)"
+                                    srcset="assets/images/new/digitalmarketing-banner-mobile.webp"
+                                    type="image/webp">
+
+                                <!-- Original image for desktop -->
+                                <img
+                                    src="assets/images/new/digitalmarketing-banner.png"
+                                    alt="Digital marketing banner"
+                                    class="dm-hero-image"
+                                    width="1448"
+                                    height="1086"
+                                    loading="eager"
+                                    fetchpriority="high"
+                                    decoding="async">
+                            </picture>
+
                         </div>
                     </div>
                 </div>
@@ -3972,7 +3968,8 @@ include __DIR__ . '/header.php';
     <div class="container">
         <div class="dm-benefits-wrap">
             <div class="dm-benefits-media">
-                <img src="./assets/images/new/dmabout.png" alt="Why choose Technofra as your digital marketing agency in Mumbai">
+                <img src="./assets/images/new/dmabout.png" alt="Why choose Technofra as your digital marketing agency in Mumbai" loading="lazy"
+                    decoding="async">
             </div>
             <div class="dm-benefits-copy">
                 <h2 class="dm-benefits-title">Why Choose Technofra as Your <span>Digital Marketing Agency</span> in Mumbai?</h2>
@@ -4106,7 +4103,7 @@ include __DIR__ . '/header.php';
                     <h3>Search Engine Optimization</h3>
                     <div class="dm-campaign-line"></div>
                     <p>Whether you need one service or a full plan, we can help. Some clients come to us for search rankings. Others want a brand marketing agency that can shape how people see them across every channel. Most need a mix of both.
-                   </p>
+                    </p>
                     <span class="dm-svc-panel-float dm-best-navy"><i class="fa-solid fa-magnifying-glass"></i></span>
                 </div>
                 <div class="dm-svc-panel" role="tabpanel" id="dm-svc-panel-2" aria-labelledby="dm-svc-tab-2" hidden>
@@ -4122,7 +4119,7 @@ include __DIR__ . '/header.php';
                     <h3>Google Ads and PPC</h3>
                     <div class="dm-campaign-line"></div>
                     <p>Reach potential customers when they are actively searching for your products or services.Reach potential customers when they are actively searching for your products or services. Our PPC campaigns are planned around relevant keywords, audience targeting, conversion tracking, and continuous optimization.
-                   .</p>
+                        .</p>
                     <span class="dm-svc-panel-float dm-best-blue"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
                 </div>
                 <div class="dm-svc-panel" role="tabpanel" id="dm-svc-panel-4" aria-labelledby="dm-svc-tab-4" hidden>
@@ -4130,15 +4127,15 @@ include __DIR__ . '/header.php';
                     <h3>Content Marketing</h3>
                     <div class="dm-campaign-line"></div>
                     <p> Useful content can help your brand attract, educate, and convert potential customers. We develop content strategies that support SEO, brand authority, customer engagement, and lead generation.
-</p>
+                    </p>
                     <span class="dm-svc-panel-float dm-best-orange"><i class="fa-regular fa-pen-to-square"></i></span>
                 </div>
                 <div class="dm-svc-panel" role="tabpanel" id="dm-svc-panel-5" aria-labelledby="dm-svc-tab-5" hidden>
                     <span class="dm-svc-panel-icon dm-best-green-soft"><i class="fa-solid fa-filter-circle-dollar"></i></span>
                     <h3>Lead Generation</h3>
                     <div class="dm-campaign-line"></div>
-                    <p>Generate more relevant 
-                    .</p>
+                    <p>Generate more relevant
+                        .</p>
                     <span class="dm-svc-panel-float dm-best-teal"><i class="fa-solid fa-bullseye"></i></span>
                 </div>
                 <div class="dm-svc-panel" role="tabpanel" id="dm-svc-panel-6" aria-labelledby="dm-svc-tab-6" hidden>
@@ -4146,7 +4143,7 @@ include __DIR__ . '/header.php';
                     <h3>Email Marketing</h3>
                     <div class="dm-campaign-line"></div>
                     <p>Stay connected with prospects and customers through personalized email campaigns. Our email marketing strategies can support lead nurturing, customer retention, promotions, and conversions.
- </p>
+                    </p>
                     <span class="dm-svc-panel-float dm-best-violet"><i class="fa-regular fa-envelope"></i></span>
                 </div>
                 <div class="dm-svc-panel" role="tabpanel" id="dm-svc-panel-7" aria-labelledby="dm-svc-tab-7" hidden>
@@ -4154,7 +4151,7 @@ include __DIR__ . '/header.php';
                     <h3>Analytics and Reporting</h3>
                     <div class="dm-campaign-line"></div>
                     <p>Understand what is workingUnderstand what is working and where improvements are needed. We monitor key performance indicators and provide actionable insights to help you make better marketing decisions.
-                   .</p>
+                        .</p>
                     <span class="dm-svc-panel-float dm-best-sky"><i class="fa-solid fa-chart-simple"></i></span>
                 </div>
                 <div class="dm-svc-panel" role="tabpanel" id="dm-svc-panel-8" aria-labelledby="dm-svc-tab-8" hidden>
@@ -4162,7 +4159,7 @@ include __DIR__ . '/header.php';
                     <h3>Online Reputation Management</h3>
                     <div class="dm-campaign-line"></div>
                     <p>Your online reputation can influence customer trust and purchasing decisions. We help businesses build a positive digital presence and maintain consistent brand communication across online channels.
-                    .</p>
+                        .</p>
                     <span class="dm-svc-panel-float dm-best-mint"><i class="fa-solid fa-star"></i></span>
                 </div>
             </div>
@@ -4188,7 +4185,12 @@ include __DIR__ . '/header.php';
                     </div>
                     <div class="dm-campaign-visual">
                         <div class="dm-campaign-art">
+<<<<<<< HEAD
+                            <img src="assets/images/new/dm1.png" alt="Digital marketing strategy designed for your business" loading="lazy"
+                                decoding="async">
+=======
                             <img src="assets/images/new/leptop.jpeg" alt="Digital marketing strategy designed for your business">
+>>>>>>> 688b544a2b95af7cead6428339dd092de05810e6
                         </div>
                     </div>
                 </div>
@@ -4237,7 +4239,8 @@ include __DIR__ . '/header.php';
                     </div>
                 </div>
                 <div class="dm-why-partner-visual">
-                    <img src="./assets/images/new/dm4.png" alt="" srcset="">
+                    <img src="./assets/images/new/dm4.png" alt="" srcset="" loading="lazy"
+                        decoding="async">
                 </div>
                 <div class="dm-why-partner-points dm-why-partner-points--right">
                     <div class="dm-why-partner-point">
@@ -4289,7 +4292,7 @@ include __DIR__ . '/header.php';
                 </div>
                 <h3>Research and Audit</h3>
                 <p> We review your website, Google rankings, ad accounts, social pages, analytics and top competitors. You get a plain-English summary of what's working and what's holding you back.
-</p>
+                </p>
             </article>
 
             <article class="dm-growth-step">
@@ -4298,7 +4301,7 @@ include __DIR__ . '/header.php';
                     <span class="dm-growth-badge">02</span>
                 </div>
                 <h3>Strategy Development</h3>
-                <p>  We choose the channels most likely to work for your budget and agree on clear targets, such as leads, cost per lead, rankings or sales.</p>
+                <p> We choose the channels most likely to work for your budget and agree on clear targets, such as leads, cost per lead, rankings or sales.</p>
             </article>
 
             <article class="dm-growth-step">
@@ -4319,7 +4322,7 @@ include __DIR__ . '/header.php';
                 <h3> Optimize</h3>
                 <p> We check performance every week, cut what isn't working and put more behind what is.
 
-                 </p>
+                </p>
             </article>
 
             <article class="dm-growth-step">
@@ -4345,14 +4348,15 @@ include __DIR__ . '/header.php';
                         <h3>Why Businesses Need a Digital Marketing Company in Mumbai</h3>
                         <div class="dm-campaign-line"></div>
                         <p>Mumbai is one of India's most crowded markets. Whatever you sell, there's probably a competitor a few streets away and another a few clicks away. Customers compare you on Google, Instagram and review sites long before they pick up the phone.
-                           Marketing online lets you reach those customers at the moment they're deciding, and it shows you exactly what you got for your money. A hoarding on the Western Express Highway can't tell you that <br><br>A good digital marketing company in Mumbai brings the skills, tools and local market knowledge that would take years and several hires to build in-house. For most businesses, that's a full specialist team for less than the cost of one senior marketing hire.
+                            Marketing online lets you reach those customers at the moment they're deciding, and it shows you exactly what you got for your money. A hoarding on the Western Express Highway can't tell you that <br><br>A good digital marketing company in Mumbai brings the skills, tools and local market knowledge that would take years and several hires to build in-house. For most businesses, that's a full specialist team for less than the cost of one senior marketing hire.
 
-                    <div class="dm-campaign-visual">
-                        <div class="dm-campaign-art">
-                            <img src="assets/images/new/dm2.png" alt="Why businesses need a digital marketing company in Mumbai">
+                        <div class="dm-campaign-visual">
+                            <div class="dm-campaign-art">
+                                <img src="assets/images/new/dm2.png" alt="Why businesses need a digital marketing company in Mumbai" loading="lazy"
+                                    decoding="async">
+                            </div>
                         </div>
                     </div>
-                </div>
             </article>
             <article class="dm-campaign-card dm-campaign-card--banner">
                 <div class="dm-campaign-inner">
@@ -4360,13 +4364,14 @@ include __DIR__ . '/header.php';
                         <h3>Partner With a Result-Driven Marketing Agency in Mumbai</h3>
                         <div class="dm-campaign-line"></div>
                         <p>Looking for a reliable marketing agency in Mumbai to grow your online presence?<br><br>Technofra provides integrated digital marketing solutions designed around your business goals. From SEO and social media to PPC, content marketing, and lead generation, we bring multiple digital channels together to create a consistent and measurable growth strategy.
-                        <br><br>Technofra provides integrated digital marketing solutions designed around your business goals. From SEO and social media to PPC, content marketing, and lead generation, we bring multiple digital channels together to create a consistent and measurable growth strategy.
-                        <br><br>Get in touch with Technofra today to discuss your digital marketing requirements.
-                         </p>
+                            <br><br>Technofra provides integrated digital marketing solutions designed around your business goals. From SEO and social media to PPC, content marketing, and lead generation, we bring multiple digital channels together to create a consistent and measurable growth strategy.
+                            <br><br>Get in touch with Technofra today to discuss your digital marketing requirements.
+                        </p>
                     </div>
                     <div class="dm-campaign-visual">
                         <div class="dm-campaign-art">
-                            <img src="assets/images/new//dm3.png" alt="Partner with a result-driven marketing agency in Mumbai">
+                            <img src="assets/images/new//dm3.png" alt="Partner with a result-driven marketing agency in Mumbai" loading="lazy"
+                                decoding="async">
                         </div>
                     </div>
                 </div>
@@ -4437,7 +4442,7 @@ include __DIR__ . '/header.php';
                     <div class="dm-campaign-visual">
                         <div class="dm-campaign-art">
                             <img src="assets/images/new/32.jpg"
-                            
+
                                 alt="Digital marketing services for startups, ecommerce and B2B businesses"
                                 width="800"
                                 height="500"
@@ -4530,7 +4535,7 @@ include __DIR__ . '/header.php';
                             <h3 class="dm-client-name">Uday Parkhi</h3>
                             <div class="dm-client-brand">
                                 <img src="assets/images/new/c11.png" alt="Blue Orbith logo">
-                            </div>
+                            </div>.
                         </div>
                     </article>
                 </div>
@@ -4553,7 +4558,8 @@ include __DIR__ . '/header.php';
                     <img
                         src="./assets/images/about/faq-illustration.png"
                         alt="Illustration of a magnifying glass and question mark representing frequently asked questions"
-                        class="faq-illustration" />
+                        class="faq-illustration" loading="lazy"
+                        decoding="async" />
                 </div>
             </div>
 
@@ -4790,96 +4796,96 @@ include __DIR__ . '/header.php';
     }());
 </script>
 <script>
-(function () {
-    function initReadMore() {
-        const cards = document.querySelectorAll(
-            '.dm-four-column-section .dm-campaign-content'
-        );
+    (function() {
+        function initReadMore() {
+            const cards = document.querySelectorAll(
+                '.dm-four-column-section .dm-campaign-content'
+            );
 
-        cards.forEach(function (card, index) {
-            if (card.querySelector('.dm-read-more-content')) {
-                return;
-            }
-
-            const line = card.querySelector('.dm-campaign-line');
-            if (!line) return;
-
-            const wrapper = document.createElement('div');
-            wrapper.className = 'dm-read-more-content is-collapsed';
-            wrapper.id = 'dm-read-more-content-' + index;
-
-            const inner = card.closest('.dm-campaign-inner');
-            const visual = card.querySelector('.dm-campaign-visual');
-
-            if (inner && visual && visual.parentElement !== inner) {
-                inner.appendChild(visual);
-            }
-
-            const contentNodes = [];
-            let currentNode = line.nextSibling;
-
-            while (currentNode) {
-                contentNodes.push(currentNode);
-                currentNode = currentNode.nextSibling;
-            }
-
-            contentNodes.forEach(function (node) {
-                wrapper.appendChild(node);
-            });
-
-            card.appendChild(wrapper);
-
-            const button = document.createElement('button');
-            button.type = 'button';
-            button.className = 'dm-read-more-btn';
-            button.innerHTML =
-                '... Read More <i class="fa-solid fa-angle-down"></i>';
-            button.setAttribute('aria-expanded', 'false');
-            button.setAttribute('aria-controls', wrapper.id);
-
-            function checkContent() {
-                const limit = window.innerWidth <= 767 ? 150 : 180;
-                const isLong = wrapper.scrollHeight > limit + 2;
-                button.hidden = !isLong;
-
-                if (!isLong) {
-                    wrapper.classList.remove('is-collapsed');
-                    wrapper.classList.add('is-expanded');
-                } else if (
-                    button.getAttribute('aria-expanded') === 'false'
-                ) {
-                    wrapper.classList.add('is-collapsed');
-                    wrapper.classList.remove('is-expanded');
+            cards.forEach(function(card, index) {
+                if (card.querySelector('.dm-read-more-content')) {
+                    return;
                 }
-            }
 
-            button.addEventListener('click', function () {
-                const isExpanded =
-                    button.getAttribute('aria-expanded') === 'true';
+                const line = card.querySelector('.dm-campaign-line');
+                if (!line) return;
 
-                wrapper.classList.toggle('is-collapsed', isExpanded);
-                wrapper.classList.toggle('is-expanded', !isExpanded);
-                button.setAttribute('aria-expanded', String(!isExpanded));
-                button.innerHTML = isExpanded
-                    ? '... Read More <i class="fa-solid fa-angle-down"></i>'
-                    : 'Read Less <i class="fa-solid fa-angle-up"></i>';
+                const wrapper = document.createElement('div');
+                wrapper.className = 'dm-read-more-content is-collapsed';
+                wrapper.id = 'dm-read-more-content-' + index;
+
+                const inner = card.closest('.dm-campaign-inner');
+                const visual = card.querySelector('.dm-campaign-visual');
+
+                if (inner && visual && visual.parentElement !== inner) {
+                    inner.appendChild(visual);
+                }
+
+                const contentNodes = [];
+                let currentNode = line.nextSibling;
+
+                while (currentNode) {
+                    contentNodes.push(currentNode);
+                    currentNode = currentNode.nextSibling;
+                }
+
+                contentNodes.forEach(function(node) {
+                    wrapper.appendChild(node);
+                });
+
+                card.appendChild(wrapper);
+
+                const button = document.createElement('button');
+                button.type = 'button';
+                button.className = 'dm-read-more-btn';
+                button.innerHTML =
+                    '... Read More <i class="fa-solid fa-angle-down"></i>';
+                button.setAttribute('aria-expanded', 'false');
+                button.setAttribute('aria-controls', wrapper.id);
+
+                function checkContent() {
+                    const limit = window.innerWidth <= 767 ? 150 : 180;
+                    const isLong = wrapper.scrollHeight > limit + 2;
+                    button.hidden = !isLong;
+
+                    if (!isLong) {
+                        wrapper.classList.remove('is-collapsed');
+                        wrapper.classList.add('is-expanded');
+                    } else if (
+                        button.getAttribute('aria-expanded') === 'false'
+                    ) {
+                        wrapper.classList.add('is-collapsed');
+                        wrapper.classList.remove('is-expanded');
+                    }
+                }
+
+                button.addEventListener('click', function() {
+                    const isExpanded =
+                        button.getAttribute('aria-expanded') === 'true';
+
+                    wrapper.classList.toggle('is-collapsed', isExpanded);
+                    wrapper.classList.toggle('is-expanded', !isExpanded);
+                    button.setAttribute('aria-expanded', String(!isExpanded));
+                    button.innerHTML = isExpanded ?
+                        '... Read More <i class="fa-solid fa-angle-down"></i>' :
+                        'Read Less <i class="fa-solid fa-angle-up"></i>';
+                });
+
+                card.appendChild(button);
+                checkContent();
+                window.addEventListener('resize', checkContent);
+
+                if (document.fonts && document.fonts.ready) {
+                    document.fonts.ready.then(checkContent);
+                }
             });
+        }
 
-            card.appendChild(button);
-            checkContent();
-            window.addEventListener('resize', checkContent);
-
-            if (document.fonts && document.fonts.ready) {
-                document.fonts.ready.then(checkContent);
-            }
-        });
-    }
-
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', initReadMore);
-    } else {
-        initReadMore();
-    }
-}());
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initReadMore);
+        } else {
+            initReadMore();
+        }
+    }());
 </script>
 <?php include __DIR__ . '/footer.php'; ?>

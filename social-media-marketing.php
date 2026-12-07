@@ -1181,6 +1181,17 @@ include __DIR__ . '/header.php';
         font-size: clamp(1.6rem, 2.6vw, 2.4rem);
     }
 
+    .smm-why__head {
+        max-width: 900px;
+        margin: 0 auto 40px;
+        text-align: center;
+    }
+
+    .smm-why__head .smm-why__text {
+        max-width: 760px;
+        margin: 0 auto;
+    }
+
     .smm-services__title.smm-services__title--oneline {
         font-size: clamp(1.7rem, 3vw, 2.4rem);
     }
@@ -2465,6 +2476,10 @@ include __DIR__ . '/header.php';
 
     <section class="smm-why">
         <div class="container">
+            <div class="smm-why__head">
+                <h2 class="smm-why__title smm-why__title--sm">How to Choose From the Best Social Media Marketing Companies in Mumbai</h2>
+                <p class="smm-why__text">Searching for the best social media marketing companies in Mumbai can feel overwhelming because every agency promises growth. Here are a few simple things to check before you decide:</p>
+            </div>
             <div class="row smm-why__row">
                 <div class="col-lg-6 order-lg-2">
                     <div class="smm-why__visual">
@@ -2475,8 +2490,6 @@ include __DIR__ . '/header.php';
                 </div>
                 <div class="col-lg-6 order-lg-1">
                     <div class="smm-why__content">
-                        <h2 class="smm-why__title smm-why__title--sm">How to Choose From the Best Social Media Marketing Companies in Mumbai</h2>
-                        <p class="smm-why__text">Searching for the best social media marketing companies in Mumbai can feel overwhelming because every agency promises growth. Here are a few simple things to check before you decide:</p>
                         <ul class="smm-why__list smm-why__list--stacked">
                             <li><i class="fas fa-check"></i>Do they ask about your business first? A good agency starts with your goals, not a ready-made package.</li>
                             <li><i class="fas fa-check"></i>Can they show real work?  Ask for examples and what those campaigns achieved.</li>
