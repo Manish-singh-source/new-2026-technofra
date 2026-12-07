@@ -3816,25 +3816,6 @@ include __DIR__ . '/header.php';
             max-height: 150px;
         }
     }
-
-    /* Fix Read More button outline */
-    .dm-four-column-section .dm-read-more-btn,
-    .dm-four-column-section .dm-read-more-btn:hover,
-    .dm-four-column-section .dm-read-more-btn:active,
-    .dm-four-column-section .dm-read-more-btn:focus:not(:focus-visible) {
-        outline: none !important;
-        border: none !important;
-        box-shadow: none !important;
-        background: transparent !important;
-        appearance: none;
-        -webkit-appearance: none;
-    }
-
-    /* Retain keyboard accessibility */
-    .dm-four-column-section .dm-read-more-btn:focus-visible {
-        outline: 2px solid #39c7f4 !important;
-        outline-offset: 4px;
-    }
 </style>
 
 
@@ -4204,8 +4185,12 @@ include __DIR__ . '/header.php';
                     </div>
                     <div class="dm-campaign-visual">
                         <div class="dm-campaign-art">
+<<<<<<< HEAD
                             <img src="assets/images/new/dm1.png" alt="Digital marketing strategy designed for your business" loading="lazy"
                                 decoding="async">
+=======
+                            <img src="assets/images/new/leptop.jpeg" alt="Digital marketing strategy designed for your business">
+>>>>>>> 688b544a2b95af7cead6428339dd092de05810e6
                         </div>
                     </div>
                 </div>
