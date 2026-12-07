@@ -5,6 +5,7 @@
 <meta http-equiv="content-type" content="text/html;charset=UTF-8" />
 
 <head>
+    <meta charset="UTF-8">
     <?php
     // Folder-style addresses (e.g. /ppc-company-mumbai/) make the browser resolve relative
     // paths like "assets/css/..." against that folder, so CSS, images and links 404.
@@ -30,6 +31,15 @@
             }
         });
     </script>
+    <?php endif; ?>
+    <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') === 'social-media-marketing.php'): ?>
+        <link rel="preload"
+              href="assets/css/plugins/bootstrap.min.css"
+              as="style">
+
+        <link rel="preload"
+              href="assets/css/style.min.css"
+              as="style">
     <?php endif; ?>
     <!-- Google tag (gtag.js) - loaded after first interaction or idle, keeps it off the critical path -->
     <script>
@@ -107,7 +117,6 @@
         }
     }
     ?>
-    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8'); ?></title>
     <?php if ($canonicalUrl !== false && $canonicalUrl !== ''): ?>
@@ -138,17 +147,37 @@
     <?php endif; ?>
 
     <!-- Preconnect for faster font loading (PUT THIS FIRST!) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com/">
-    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') !== 'social-media-marketing.php'): ?>
+        <link rel="preconnect" href="https://fonts.googleapis.com/">
+        <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <?php endif; ?>
 
     <!-- favicon -->
     <link rel="icon" type="image/png" href="assets/images/favicon.ico">
 
-    <!-- Google Fonts (deferred) -->
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <noscript>
-        <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet">
-    </noscript>
+    <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') === 'social-media-marketing.php'): ?>
+
+        <link rel="stylesheet"
+              href="assets/fonts/google/google-fonts-local.css">
+
+        <noscript>
+            <link rel="stylesheet"
+                  href="assets/fonts/google/google-fonts-local.css">
+        </noscript>
+
+    <?php else: ?>
+
+        <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&amp;family=Manrope:wght@200..800&amp;display=swap"
+              rel="stylesheet"
+              media="print"
+              onload="this.media='all'">
+
+        <noscript>
+            <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&amp;family=Manrope:wght@200..800&amp;display=swap"
+                  rel="stylesheet">
+        </noscript>
+
+    <?php endif; ?>
 
 
     <!-- Load Font Awesome CSS asynchronously -->
@@ -167,9 +196,16 @@
     <link rel="stylesheet" href="assets/css/style.min.css">
     <!-- <link rel="stylesheet" href="assets/css/style2.min.css"> -->
     <?php
-    $currentPage = basename(parse_url($_SERVER['SCRIPT_NAME'], PHP_URL_PATH) ?: '');
+    $currentPage = basename($_SERVER['SCRIPT_NAME'] ?? '');
+    $isSmmPage = (
+        $currentPage === 'social-media-marketing.php'
+    );
 
-    if ($currentPage !== 'index.php' && $currentPage !== ''):
+    if (
+        $currentPage !== 'index.php'
+        && $currentPage !== ''
+        && !$isSmmPage
+    ):
     ?>
         <link rel="stylesheet" href="assets/css/style2.min.css">
     <?php endif; ?>
@@ -178,20 +214,35 @@
 
     <?php if (!empty($pageStylesheet)): ?>
         <?php foreach ((array) $pageStylesheet as $sheet): ?>
+
+            <?php
+            if (
+                $isSmmPage &&
+                basename(parse_url($sheet, PHP_URL_PATH) ?: '') === 'style2.min.css'
+            ) {
+                continue;
+            }
+            ?>
+
             <link rel="stylesheet" href="<?php echo htmlspecialchars($sheet, ENT_QUOTES, 'UTF-8'); ?>">
+
         <?php endforeach; ?>
     <?php endif; ?>
 
     <!-- Make these async - only used for specific components -->
-    <link rel="stylesheet" href="assets/css/plugins/swiper-bundle.min.css" media="print" onload="this.media='all'">
-    <noscript>
-        <link rel="stylesheet" href="assets/css/plugins/swiper-bundle.min.css">
-    </noscript>
+    <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') !== 'social-media-marketing.php'): ?>
+        <link rel="stylesheet" href="assets/css/plugins/swiper-bundle.min.css" media="print" onload="this.media='all'">
+        <noscript>
+            <link rel="stylesheet" href="assets/css/plugins/swiper-bundle.min.css">
+        </noscript>
+    <?php endif; ?>
 
-    <link rel="stylesheet" href="assets/css/plugins/lightgallery-bundle.min.css" media="print" onload="this.media='all'">
-    <noscript>
-        <link rel="stylesheet" href="assets/css/plugins/lightgallery-bundle.min.css">
-    </noscript>
+    <?php if (basename($_SERVER['SCRIPT_NAME']) !== 'social-media-marketing.php'): ?>
+        <link rel="stylesheet" href="assets/css/plugins/lightgallery-bundle.min.css" media="print" onload="this.media='all'">
+        <noscript>
+            <link rel="stylesheet" href="assets/css/plugins/lightgallery-bundle.min.css">
+        </noscript>
+    <?php endif; ?>
 
     <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" media="print" onload="this.media='all'"> -->
     <noscript>

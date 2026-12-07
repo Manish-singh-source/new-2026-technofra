@@ -2124,7 +2124,16 @@ include __DIR__ . '/header.php';
                 <div class="col-lg-6">
                     <div class="smm-hero__visual">
                         <div class="smm-hero__visual-wrap">
-                            <img src="assets/images/new/smmbanner.png" alt="Social media marketing hero placeholder" class="smm-hero__image">
+                            <img
+                                src="assets/images/new/smmbanner.webp"
+                                srcset="assets/images/new/smmbanner-640.webp 640w,
+                                        assets/images/new/smmbanner-768.webp 768w,
+                                        assets/images/new/smmbanner.webp 1024w"
+                                sizes="(max-width: 767px) 100vw, 620px"
+                                alt="Social media marketing hero placeholder"
+                                class="smm-hero__image"
+                                loading="eager"
+                                fetchpriority="high">
                         </div>
                     </div>
                 </div>
@@ -2138,7 +2147,7 @@ include __DIR__ . '/header.php';
                 <div class="col-lg-6">
                     <div class="smm-why__visual">
                         <div class="smm-why__image-wrap">
-                            <img src="assets/images/new/smmabout.png" alt="Social media strategy placeholder" class="smm-why__image">
+                            <img src="assets/images/new/smmabout.webp" alt="Social media strategy placeholder" class="smm-why__image" loading="lazy" decoding="async">
                         </div>
                     </div>
                 </div>
@@ -2460,7 +2469,7 @@ include __DIR__ . '/header.php';
                 <div class="col-lg-6 order-lg-2">
                     <div class="smm-why__visual">
                         <div class="smm-why__image-wrap">
-                            <img src="assets/images/new/smm1.png" alt="Social media analytics placeholder" class="smm-why__image">
+                            <img src="assets/images/new/smm1.webp" alt="Social media analytics placeholder" class="smm-why__image" loading="lazy" decoding="async">
                         </div>
                     </div>
                 </div>
@@ -2487,7 +2496,7 @@ include __DIR__ . '/header.php';
     <section class="smm-choose">
         <div class="container">
             <div class="smm-services__intro">
-                <h2 class="smm-services__title smm-services__title--sm">Why Brands Choose Technofra</h2>
+                <h2 class="smm-services__title smm-services__title--sm">Why Brands Choose Technofra as Their Social Media Marketing Agency</h2>
             </div>
             <div class="smm-choose__strip">
                 <div class="smm-choose__item">
@@ -2567,7 +2576,7 @@ include __DIR__ . '/header.php';
                 </div>
                 <div class="col-lg-4 order-lg-2 order-1">
                     <div class="smm-faq__image-wrap">
-                        <img src="assets/images/new/smmfq.png" alt="FAQ placeholder" class="smm-faq__image">
+                        <img src="assets/images/new/smmfq.webp" alt="FAQ placeholder" class="smm-faq__image" loading="lazy" decoding="async">
                     </div>
                 </div>
 
