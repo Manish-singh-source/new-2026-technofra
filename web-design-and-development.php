@@ -1911,6 +1911,27 @@ include __DIR__ . '/header.php';
         color: #3b5bfe;
     }
 
+    .wdd-builds .service-content-sec .services-desc {
+        margin-top: 36px;
+        margin-bottom: 40px;
+    }
+
+    .wdd-builds .wdd-builds-btn {
+        color: #3b5bfe;
+    }
+
+    .wdd-builds .wdd-builds-btn:hover,
+    .wdd-builds .wdd-builds-btn:hover span,
+    .wdd-builds .wdd-builds-btn:hover i {
+        color: #ffffff;
+    }
+
+    .feature-sec14 .feature-content12 .ibt-btn:hover,
+    .feature-sec14 .feature-content12 .ibt-btn:hover span,
+    .feature-sec14 .feature-content12 .ibt-btn:hover i {
+        color: #ffffff;
+    }
+
     .tech-stack-v2 .tech-stack-desc {
         max-width: 860px;
     }
@@ -1989,6 +2010,7 @@ include __DIR__ . '/header.php';
         margin-top: -14px;
     }
 
+
     /* "What Our Web Development Company in Mumbai Builds": align heading with cards */
     @media (min-width: 992px) {
         .wdd-builds .services-cards-column {
@@ -2006,7 +2028,7 @@ include __DIR__ . '/header.php';
         }
 
         .wdd-builds .services-heading {
-            font-size: 40px;
+            font-size: 52px;
             line-height: 1.15;
             /* pull up by the font's built-in top space so the letters sit level with the card tops */
             margin-top: -0.14em;
@@ -2132,6 +2154,60 @@ include __DIR__ . '/header.php';
         padding-top: var(--wdd-gap);
         padding-bottom: var(--wdd-gap);
     }
+
+    /* Even spacing between sections: "What We Build" and "Process" content sat 48px too high on desktop */
+    @media (min-width: 992px) {
+
+        section.services-section.wdd-builds .services-cards-column,
+        section.services-section.wdd-process .services-cards-column {
+            margin-top: var(--bs-gutter-y);
+        }
+
+        section.services-section.wdd-builds .service-content-sec {
+            top: 0;
+        }
+    }
+
+    /* FAQ: drop the extra 42px under the last question */
+    section.faq-sec2 .faq-content .accordion {
+        margin-bottom: 0;
+    }
+
+    /* Bullet lists from web-design-and-development.md */
+    .wdd-list {
+        margin: 0 0 16px;
+        padding-left: 20px;
+        list-style: disc;
+    }
+
+    .wdd-list li {
+        color: #5b6472;
+        line-height: 1.75;
+        margin-bottom: 6px;
+    }
+
+    .wdd-list li::marker {
+        color: #39c7f4;
+    }
+
+    .feature-sec14 .feature-content12 .wdd-list li {
+        color: #1a1a1a;
+    }
+
+    .feature-sec14 .feature-content12 p:has(+ .wdd-list) {
+        margin-bottom: 6px;
+    }
+
+    /* How to Choose: 6 checks in rows of 3 */
+    @media (min-width: 1200px) {
+        .wdd-check-grid {
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+        }
+    }
+
+    .wdd-check-col:nth-child(6) {
+        --num-color: #0d1b3d;
+    }
 </style>
 
 <link
@@ -2204,10 +2280,11 @@ include __DIR__ . '/header.php';
                     <div class="about-content6 wdd-why-text">
                         <p>Plenty of business owners have been burned once already. The site looked great in the demo, then it crawled on a phone, the contact form quietly stopped sending enquiries, or the developer disappeared the week after launch.
                         </p>
-                        <p class="paragraph">Before you sign with any partner, ask them to walk you through how the work gets done. A good team should still pick up the phone after the site goes live.
+                        <p class="paragraph">Before you sign with any partner, ask them to walk you through how the work gets done. A good team should still pick up the phone after the site goes live. That's how we work. Design, development, testing, and support sit with one team, so nobody has to point at someone else when something breaks.
                         </p>
-                        <p class="paragraph">That's how we work. Design, development, testing, and support sit with one team, so nobody has to point at someone else when something breaks. Our office is in Kandivali West, which makes meetings easy to set up, whether you'd rather come by or prefer a video call.
+                        <!-- <p class="paragraph">That's how we work. Design, development, testing, and support sit with one team, so nobody has to point at someone else when something breaks. Our office is in Kandivali West, which makes meetings easy to set up, whether you'd rather come by or prefer a video call. -->
                         </p>
+                        <p class="paragraph">That mix is why companies keep coming back to us as their Web Development Company in Mumbai, often for their second and third projects.</p>
                     </div>
                 </div>
             </div>
@@ -2219,19 +2296,20 @@ include __DIR__ . '/header.php';
     <div class="container">
         <div class="row g-5 align-items-start">
 
-            <div class="col-lg-4 col-md-12 service-content-sec">
+            <div class="col-lg-5 col-md-12 service-content-sec">
                 <!-- <hr class="services-rule"> -->
                 <h2 class="services-heading">What Our Web Development Company in Mumbai Builds</h2>
                 <p class="services-desc">
-                    If you run a store, our <a class="wdd-link" href="shopify-development.php">Shopify development page</a> covers that side in more detail. Planning to manage customers from one place later? Our <a class="wdd-link" href="crm-development-company-mumbai/">CRM development team</a> builds that. We also take on <a class="wdd-link" href="app-development">iOS and Android app development</a> when a website needs a companion app.
-                </p>
-                <p class="services-desc">
                     We would rather do a handful of things well than promise everything. Most clients come to us for one of these:
                 </p>
+                <a href="contact.php" class="ibt-btn ibt-btn-outline wdd-builds-btn">
+                    <span>Contact Us</span>
+                    <i class="icon-arrow-top"></i>
+                </a>
             </div>
 
             <!-- RIGHT COLUMN -->
-            <div class="col-lg-8 col-md-12 services-cards-column">
+            <div class="col-lg-7 col-md-12 services-cards-column">
                 <div class="row g-4">
 
                     <div class="col-md-6">
@@ -2294,6 +2372,26 @@ include __DIR__ . '/header.php';
                         </div>
                     </div>
 
+                    <div class="col-md-6">
+                        <div class="service-card">
+                            <div class="service-number">07</div>
+                            <div>
+                                <h3 class="service-title">Mobile Apps</h3>
+                                <p class="service-text">Android and iOS apps that connect to your website or store. See our <a class="wdd-link" href="app-development">app development services</a>.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="service-card">
+                            <div class="service-number">08</div>
+                            <div>
+                                <h3 class="service-title">Website redesign</h3>
+                                <p class="service-text">a fresh look and faster pages for old sites that have stopped bringing in visitors, without losing your Google rankings.</p>
+                            </div>
+                        </div>
+                    </div>
+
                 </div>
             </div>
 
@@ -2316,12 +2414,21 @@ include __DIR__ . '/header.php';
                     <div class="sec-title white">
                         <h2 class="title animated-heading">Custom Website Development in Mumbai, Planned Around Your Business</h2>
                     </div>
-                    <p>A template is fine for a small brochure site. But if you need booking rules, wholesale pricing, or a catalog with thousands of products, a generic theme will start working against you within months. Custom Website Development in Mumbai starts with how your business earns money and how customers actually find you. Only after that do we design the layouts.</p>
-                    <p>Before any code gets written, we map the sitemap, page structure, and user journey, and we review it with you. Timelines depend on the project. A simple business website usually takes a few days to a couple of weeks. Custom builds with advanced features often take several weeks or longer, depending on how quickly feedback comes back. If your site needs a fresh look from scratch, our <a class="wdd-link" href="ui-ux-design-services-mumbai/">UI/UX design team</a> usually starts there.</p>
-                    <a href="contact.php" class="ibt-btn ibt-btn-outline">
+                    <p>Templates are fine for a quick start. But when your business has its own way of quoting, booking or selling, a template starts getting in the way. That's where custom website development in Mumbai makes sense. With Custom Website Development in Mumbai at Technofra, we start with a conversation, not a theme. We look at who your customers are, what they need to find in the first ten seconds, and what you want them to do next. Then we design and code the site around that.</p>
+                    <!-- <p>With Custom Website Development in Mumbai at Technofra, we start with a conversation, not a theme. We look at who your customers are, what they need to find in the first ten seconds, and what you want them to do next. Then we design and code the site around that.</p> -->
+                    <p>Typical custom features we build:</p>
+                    <ul class="wdd-list">
+                        <li>Quote calculators and enquiry forms that feed straight into your CRM</li>
+                        <li>Multi-location or multi-language pages</li>
+                        <li>Client logins, dealer portals and document downloads</li>
+                        <li>Integrations with Tally, Zoho, HubSpot, WhatsApp Business API or your ERP</li>
+                        <li>Booking and appointment systems</li>
+                    </ul>
+                    <p>If you're unsure whether you need custom work or a well-built <a class="wdd-link" href="wordpress.php">WordPress site</a>, ask us. We'll tell you honestly, even if the cheaper option is the right one.</p>
+                    <!-- <a href="contact.php" class="ibt-btn ibt-btn-outline">
                         <span>Contact Us</span>
                         <i class="icon-arrow-top"></i>
-                    </a>
+                    </a> -->
                 </div>
             </div>
         </div>
@@ -2335,13 +2442,17 @@ include __DIR__ . '/header.php';
             <div class="row g-0">
                 <div class="col-lg-4">
                     <div class="nav wdd-tabs-nav" id="wddTabs" role="tablist" aria-orientation="vertical">
-                        <button class="wdd-tab-btn active" id="wdd-tab-shopify" data-bs-toggle="pill" data-bs-target="#wdd-pane-shopify" type="button" role="tab" aria-controls="wdd-pane-shopify" aria-selected="true">
+                        <button class="wdd-tab-btn active" id="wdd-tab-ecommerce" data-bs-toggle="pill" data-bs-target="#wdd-pane-ecommerce" type="button" role="tab" aria-controls="wdd-pane-ecommerce" aria-selected="true">
+                            <span class="wdd-tab-icon" aria-hidden="true"><i class="fa-solid fa-cart-shopping"></i></span>
+                            <span class="wdd-tab-label">E-commerce Website Development Mumbai: Stores That Turn Visitors Into Orders</span>
+                        </button>
+                        <button class="wdd-tab-btn" id="wdd-tab-shopify" data-bs-toggle="pill" data-bs-target="#wdd-pane-shopify" type="button" role="tab" aria-controls="wdd-pane-shopify" aria-selected="false">
                             <span class="wdd-tab-icon" aria-hidden="true"><i class="fa-brands fa-shopify"></i></span>
-                            <span class="wdd-tab-label">Shopify Website Development Company for Growing Online Stores</span>
+                            <span class="wdd-tab-label">Shopify Website Development Company for Growing D2C Brands</span>
                         </button>
                         <button class="wdd-tab-btn" id="wdd-tab-agency" data-bs-toggle="pill" data-bs-target="#wdd-pane-agency" type="button" role="tab" aria-controls="wdd-pane-agency" aria-selected="false">
                             <span class="wdd-tab-icon" aria-hidden="true"><i class="fa-solid fa-bullhorn"></i></span>
-                            <span class="wdd-tab-label">Website Development Agency in Mumbai That Also Handles Marketing</span>
+                            <span class="wdd-tab-label">A Website Development Agency in Mumbai That Also Handles Marketing</span>
                         </button>
                         <button class="wdd-tab-btn" id="wdd-tab-mumbai" data-bs-toggle="pill" data-bs-target="#wdd-pane-mumbai" type="button" role="tab" aria-controls="wdd-pane-mumbai" aria-selected="false">
                             <span class="wdd-tab-icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span>
@@ -2355,27 +2466,44 @@ include __DIR__ . '/header.php';
                 </div>
                 <div class="col-lg-8">
                     <div class="tab-content wdd-tabs-content">
-                        <div class="tab-pane fade show active" id="wdd-pane-shopify" role="tabpanel" aria-labelledby="wdd-tab-shopify" tabindex="0">
-                            <h2 class="wdd-pane-title">Shopify Website Development Company for Growing Online Stores</h2>
-                            <p class="wdd-pane-text">If you sell products online, you need a store that's easy to manage, quick on mobile, and simple to check out from. As a Shopify Website Development Company, we set up product pages, collections, and shipping rules. We also connect payments such as Razorpay and build checkout flows that feel natural to a buyer. When a store needs more than Shopify offers, we also build on WooCommerce and WordPress.</p>
-                            <p class="wdd-pane-text">Not sure which platform fits? Read our <a class="wdd-link" href="shopify-development.php">Shopify development page</a>, or look at our <a class="wdd-link" href="wordpress.php">WordPress website development service</a> if you want a content-heavy site with a store attached. We'll tell you honestly which one makes sense before you commit.</p>
+                        <div class="tab-pane fade show active" id="wdd-pane-ecommerce" role="tabpanel" aria-labelledby="wdd-tab-ecommerce" tabindex="0">
+                            <h2 class="wdd-pane-title">E-commerce Website Development Mumbai: Stores That Turn Visitors Into Orders</h2>
+                            <p class="wdd-pane-text">Selling online in India comes with its own quirks. Cash on delivery, pin code checks, GST invoices, return requests over WhatsApp. Our E-commerce Website Development Mumbai team builds stores that handle all of this without making the checkout painful.</p>
+                            <p class="wdd-pane-text">What goes into every store we build:</p>
+                            <ul class="wdd-list">
+                                <li>Fast product and category pages, optimised for Core Web Vitals</li>
+                                <li>Indian payment gateways, UPI and COD options</li>
+                                <li>Shipping partner integration (Shiprocket, Delhivery and others)</li>
+                                <li>GST-ready invoices and order emails</li>
+                                <li>Product schema and clean URLs so your products can rank on Google</li>
+                                <li>Abandoned cart emails and WhatsApp notifications</li>
+                            </ul>
+                            <p class="wdd-pane-text">Once the store is live, our <a class="wdd-link" href="ppc-company-mumbai/">PPC team</a> can run Google Shopping and Meta ads to bring in the first wave of buyers.</p>
+                        </div>
+                        <div class="tab-pane fade" id="wdd-pane-shopify" role="tabpanel" aria-labelledby="wdd-tab-shopify" tabindex="0">
+                            <h2 class="wdd-pane-title">Shopify Website Development Company for Growing D2C Brands</h2>
+                            <p class="wdd-pane-text">Shopify is often the quickest way for a brand to start selling, and it scales well once orders pick up. As a Shopify Website Development Company, we handle theme setup and customisation, custom sections, app selection, Indian payment and shipping setup, and migrations from WooCommerce or Magento without losing your SEO rankings.</p>
+                            <p class="wdd-pane-text">We also clean up slow Shopify stores. Too many apps, heavy images and bloated themes are the usual culprits, and fixing them often lifts both speed and sales. See our full <a class="wdd-link" href="shopify-development.php">Shopify development services</a>.</p>
                         </div>
                         <div class="tab-pane fade" id="wdd-pane-agency" role="tabpanel" aria-labelledby="wdd-tab-agency" tabindex="0">
-                            <h2 class="wdd-pane-title">Website Development Agency in Mumbai That Also Handles Marketing</h2>
-                            <p class="wdd-pane-text">Some clients come to us as a Website Development Agency in Mumbai for a brand-new build. Others already have a site and need help getting people to it. Either way works.</p>
-                            <p class="wdd-pane-text">Our <a class="wdd-link" href="digital-marketing-agency-mumbai/">digital marketing team</a> covers <a class="wdd-link" href="seo-agency-mumbai/">SEO</a>, <a class="wdd-link" href="ppc-company-mumbai/">PPC campaigns</a>, <a class="wdd-link" href="social-media-marketing-agency-mumbai/">social media marketing</a>, and <a class="wdd-link" href="content-marketing-company-mumbai/">content marketing</a>. That way, the traffic you earn after launch has a useful place to land.</p>
+                            <h2 class="wdd-pane-title">A Website Development Agency in Mumbai That Also Handles Marketing</h2>
+                            <p class="wdd-pane-text">A new website with no traffic is a brochure sitting in a drawer. That's why, as a Website Development Agency in Mumbai, we connect the build to what happens after launch:</p>
+                            <ul class="wdd-list">
+                                <li><a class="wdd-link" href="seo-agency-mumbai/">Search engine optimisation</a> to rank for the terms your customers type</li>
+                                <li><a class="wdd-link" href="ppc-company-mumbai/">Google Ads and paid marketing</a> for quick leads while SEO builds up</li>
+                                <li><a class="wdd-link" href="social-media-marketing-agency-mumbai/">Social media marketing</a> on Instagram, Facebook and LinkedIn</li>
+                                <li><a class="wdd-link" href="content-marketing-company-mumbai/">Content marketing</a> such as blogs, landing pages and guides</li>
+                                <li>A complete <a class="wdd-link" href="digital-marketing-agency-mumbai/">digital marketing plan</a> when you want one team to run it all</li>
+                            </ul>
+                            <p class="wdd-pane-text">Because the same team built the site, there's no back-and-forth about tracking codes, landing pages or page speed. It's all already set up.</p>
                         </div>
                         <div class="tab-pane fade" id="wdd-pane-mumbai" role="tabpanel" aria-labelledby="wdd-tab-mumbai" tabindex="0">
                             <h2 class="wdd-pane-title">Web Development Services Across Mumbai</h2>
-                            <p class="wdd-pane-text">Our office is at Office No. 501, 5th Floor, Ghanshyam Enclave, New Link Road, Kandivali (West), Mumbai 400067. If you're in Kandivali, Borivali, Malad, Goregaon, Andheri, or Powai, you're welcome to visit or book an in-person meeting. We also work with clients in other parts of Mumbai and beyond, using calls, video meetings, and shared project updates.</p>
-                            <div class="wdd-local-contact">
-                                <a class="wdd-local-chip" href="tel:+918080803374"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>Phone: +91 8080 80 3374</span></a>
-                                <a class="wdd-local-chip" href="mailto:info@technofra.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>Email: info@technofra.com</span></a>
-                            </div>
+                            <p class="wdd-pane-text">We work with businesses all over Mumbai and nearby: Kandivali, Borivali, Malad, Goregaon, Andheri, Bandra, Lower Parel, BKC, Powai, Dadar, Thane, Navi Mumbai and Mira-Bhayandar. We also build sites for clients across India and abroad, with meetings over Zoom or Google Meet.</p>
                         </div>
                         <div class="tab-pane fade" id="wdd-pane-support" role="tabpanel" aria-labelledby="wdd-tab-support" tabindex="0">
                             <h2 class="wdd-pane-title">Website Maintenance and Support After Launch</h2>
-                            <p class="wdd-pane-text">A website is never really finished. Plugins need updating, pages slow down over time, and search engines keep changing what they reward. Our <a class="wdd-link" href="web-app-maintenance">web and app maintenance service</a> handles updates, speed improvements, and basic SEO upkeep, so the site you launched keeps working the way you planned. Think of it as having a developer on call without hiring one full time.</p>
+                            <p class="wdd-pane-text">Websites need care. Plugins go out of date, content needs changing, and Google keeps moving the goalposts. Our <a class="wdd-link" href="web-app-maintenance">web and app maintenance plans</a> cover updates, backups, security checks, speed fixes and small content edits, so your site keeps working while you run your business.</p>
                         </div>
                     </div>
                 </div>
@@ -2384,106 +2512,55 @@ include __DIR__ . '/header.php';
     </div>
 </section>
 
-<!-- What to Check -->
+<!-- How to Choose -->
 <section class="wdd-check">
     <div class="container">
         <div class="wdd-check-head">
-            <h2 class="wdd-check-heading">What to Check Before You Hire the Best Website Development Company in Mumbai</h2>
-            <p class="wdd-check-intro">Plenty of firms claim to be the Best Website Development Company in Mumbai, so the label alone tells you little. Check these five things instead:</p>
+            <h2 class="wdd-check-heading">How to Choose the Best Website Development Company in Mumbai</h2>
+            <p class="wdd-check-intro">Mumbai has hundreds of agencies, so picking one can feel like a gamble. Whether you hire us or someone else, these checks will help you find the Best Website Development Company in Mumbai for your needs:</p>
         </div>
         <div class="wdd-check-grid">
             <div class="wdd-check-col">
                 <div class="wdd-check-num-box">
                     <div class="wdd-check-num-clip"><span class="wdd-check-num">01</span></div>
                 </div>
-                <h3 class="wdd-check-title">Live work you can test.</h3>
-                <p class="wdd-check-text">Ask for links to live sites and open them on your phone. Mockups are easy to polish, but working sites tell you more.</p>
-                <span class="wdd-check-icon" aria-hidden="true"><i class="fa-solid fa-display"></i></span>
+                <h3 class="wdd-check-title">Look at live work, not just screenshots.</h3>
+                <p class="wdd-check-text">Are they fast? Do they work? Browse our <a class="wdd-link" href="portfolios.php">portfolio</a>.</p>
             </div>
             <div class="wdd-check-col">
                 <div class="wdd-check-num-box">
                     <div class="wdd-check-num-clip"><span class="wdd-check-num">02</span></div>
                 </div>
-                <h3 class="wdd-check-title">A clear process.</h3>
-                <p class="wdd-check-text">Ask who designs, who codes, and who tests. If nobody can give you names, that is worth noticing.</p>
-                <span class="wdd-check-icon" aria-hidden="true"><i class="fa-solid fa-diagram-project"></i></span>
+                <h3 class="wdd-check-title">Ask who owns the code and hosting.</h3>
+                <p class="wdd-check-text">It should be you.</p>
             </div>
             <div class="wdd-check-col">
                 <div class="wdd-check-num-box">
                     <div class="wdd-check-num-clip"><span class="wdd-check-num">03</span></div>
                 </div>
-                <h3 class="wdd-check-title">Honest timelines.</h3>
-                <p class="wdd-check-text">Be wary of anyone who promises a full custom site in a week.</p>
-                <span class="wdd-check-icon" aria-hidden="true"><i class="fa-regular fa-clock"></i></span>
+                <h3 class="wdd-check-title">Ask about SEO.</h3>
+                <p class="wdd-check-text">If they can't explain how the site will rank, it probably won't.</p>
             </div>
             <div class="wdd-check-col">
                 <div class="wdd-check-num-box">
                     <div class="wdd-check-num-clip"><span class="wdd-check-num">04</span></div>
                 </div>
-                <h3 class="wdd-check-title">Support after launch.</h3>
-                <p class="wdd-check-text">Ask who fixes things when the contact form breaks at 11 pm, and how quickly they respond.</p>
-                <span class="wdd-check-icon" aria-hidden="true"><i class="fa-solid fa-headset"></i></span>
+                <h3 class="wdd-check-title">Check what happens after launch.</h3>
+                <p class="wdd-check-text">Is there a support plan, and what does it cost?</p>
             </div>
             <div class="wdd-check-col">
                 <div class="wdd-check-num-box">
                     <div class="wdd-check-num-clip"><span class="wdd-check-num">05</span></div>
                 </div>
-                <h3 class="wdd-check-title">Access to your own accounts.</h3>
-                <p class="wdd-check-text">You should hold the logins for your domain, hosting, and admin panel. A developer who won't share them is a warning sign.</p>
-                <span class="wdd-check-icon" aria-hidden="true"><i class="fa-solid fa-key"></i></span>
+                <h3 class="wdd-check-title">Get a written scope.</h3>
+                <p class="wdd-check-text">Vague quotes lead to surprise bills.</p>
             </div>
-        </div>
-        <p class="wdd-check-foot">Those are the points we'd like clients to judge us on. Ask for our portfolio and process, and check them against this list.</p>
-    </div>
-</section>
-
-<!-- Our Technologies -->
-<section class="lanuguage-sec tech-stack-v2">
-    <div class="tech-stack-decor" aria-hidden="true"></div>
-    <div class="container">
-        <div class="tech-stack-panel">
-            <div class="row align-items-end">
-                <div class="col-xl-10 col-lg-12 mx-auto text-center">
-                    <div class="sec-title mb-0">
-                        <h2 class="title animated-heading tech-stack-title">Our Technology Stack for <span class="highlight">Websites, Stores, and Apps</span></h2>
-                        <p class="tech-stack-desc">We choose tools to fit each project rather than forcing one stack onto everything. On the front end we use HTML5, CSS3, JavaScript, React, and Bootstrap. The back end runs on PHP and Laravel, Node.js, and Python. For stores and content sites we work with WordPress, Shopify, and WooCommerce. Data lives in MySQL, MongoDB, PostgreSQL, or Firebase. Designs start in Figma, code is tracked in GitHub, and deployment runs on AWS, Google Cloud, Docker, and cPanel. For mobile apps we use Flutter, Kotlin, and Swift.</p>
-                        <!-- <p class="tech-stack-desc">Data lives in MySQL, MongoDB, PostgreSQL, or Firebase. Designs start in Figma, code is tracked in GitHub, and deployment runs on AWS, Google Cloud, Docker, and cPanel. For mobile apps we use Flutter, Kotlin, and Swift.</p> -->
-                    </div>
+            <div class="wdd-check-col">
+                <div class="wdd-check-num-box">
+                    <div class="wdd-check-num-clip"><span class="wdd-check-num">06</span></div>
                 </div>
-            </div>
-            <div class="row g-3 tech-stack-grid">
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-html5"><i class="fab fa-html5"></i></span><span>HTML5</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-css3"><i class="fab fa-css3-alt"></i></span><span>CSS3</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-js"><i class="fab fa-js-square"></i></span><span>JavaScript</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-react"><i class="fab fa-react"></i></span><span>React</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-bootstrap"><i class="fab fa-bootstrap"></i></span><span>Bootstrap</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-php"><i class="fab fa-php"></i></span><span>PHP</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-laravel"><i class="fab fa-laravel"></i></span><span>Laravel</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-node"><i class="fab fa-node-js"></i></span><span>Node.js</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-python"><i class="fab fa-python"></i></span><span>Python</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-flutter"><i class="fas fa-mobile-alt"></i></span><span>Flutter</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-kotlin"><i class="fab fa-android"></i></span><span>Kotlin</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-swift"><i class="fab fa-apple"></i></span><span>Swift</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-mysql"><i class="fas fa-database"></i></span><span>MySQL</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-mongo"><i class="fas fa-leaf"></i></span><span>MongoDB</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6">
-                    <a href="javascript:void(0)" title="" class="tech-stack-card">
-                        <span class="tech-stack-icon tech-postgres">
-                            <img src="./assets/svg/postgresql.svg" alt="PostgreSQL" width="32" height="32">
-                        </span>
-                        <span>PostgreSQL</span>
-                    </a>
-                </div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-firebase"><i class="fas fa-fire"></i></span><span>Firebase</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-wordpress"><i class="fab fa-wordpress"></i></span><span>WordPress</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-shopify"><i class="fab fa-shopify"></i></span><span>Shopify</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-woocommerce"><i class="fas fa-shopping-bag"></i></span><span>WooCommerce</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-github"><i class="fab fa-github"></i></span><span>GitHub</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-figma"><i class="fab fa-figma"></i></span><span>Figma</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-aws"><i class="fab fa-aws"></i></span><span>AWS</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-google"><i class="fab fa-google"></i></span><span>Google Cloud</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-docker"><i class="fa-brands fa-docker"></i></span><span>Docker</span></a></div>
-                <div class="col-lg-3 col-md-4 col-sm-6"><a href="javascript:void(0)" title="" class="tech-stack-card"><span class="tech-stack-icon tech-cpanel"><i class="fas fa-server"></i></span><span>cPanel</span></a></div>
+                <h3 class="wdd-check-title">Meet the team.</h3>
+                <p class="wdd-check-text">A short call or office visit tells you a lot. You can meet ours <a class="wdd-link" href="our-team.php">here</a>.</p>
             </div>
         </div>
     </div>
@@ -2498,7 +2575,7 @@ include __DIR__ . '/header.php';
                 <hr class="services-rule">
                 <h2 class="services-heading">How Our Web Development Process Works</h2>
                 <p class="services-desc">
-                    Every project follows the same basic path, though the details change with scope:
+                    Every project with our Web Development Company in Mumbai follows six clear steps, so you always know what's happening and what comes next.
                 </p>
             </div>
 
@@ -2510,7 +2587,7 @@ include __DIR__ . '/header.php';
                             <div class="service-number">01</div>
                             <div>
                                 <h3 class="service-title">Discovery.</h3>
-                                <p class="service-text">We talk through your goals, your customers, and the sites your competitors run.</p>
+                                <p class="service-text">We talk about your business, customers, competitors and goals. You get a written scope and a fixed quote.</p>
                             </div>
                         </div>
                     </div>
@@ -2520,7 +2597,7 @@ include __DIR__ . '/header.php';
                             <div class="service-number">02</div>
                             <div>
                                 <h3 class="service-title">Planning.</h3>
-                                <p class="service-text">We agree on the page list, sitemap, and content needs.</p>
+                                <p class="service-text">Sitemap, page structure, keyword plan and content list.</p>
                             </div>
                         </div>
                     </div>
@@ -2530,7 +2607,7 @@ include __DIR__ . '/header.php';
                             <div class="service-number">03</div>
                             <div>
                                 <h3 class="service-title">Design.</h3>
-                                <p class="service-text">We build layouts and review them with you before development starts.</p>
+                                <p class="service-text">Homepage and key page designs for your review. We revise until you're happy.</p>
                             </div>
                         </div>
                     </div>
@@ -2540,7 +2617,7 @@ include __DIR__ . '/header.php';
                             <div class="service-number">04</div>
                             <div>
                                 <h3 class="service-title">Development.</h3>
-                                <p class="service-text">Front-end and back-end work happen together, with content added as it arrives.</p>
+                                <p class="service-text">We code the site, connect forms, payments and integrations, and add SEO basics.</p>
                             </div>
                         </div>
                     </div>
@@ -2550,7 +2627,7 @@ include __DIR__ . '/header.php';
                             <div class="service-number">05</div>
                             <div>
                                 <h3 class="service-title">Testing.</h3>
-                                <p class="service-text">We check speed, mobile layouts, forms, and checkout before anything goes live.</p>
+                                <p class="service-text">Checks on mobile, tablet and desktop, across browsers, plus speed and security tests.</p>
                             </div>
                         </div>
                     </div>
@@ -2560,7 +2637,7 @@ include __DIR__ . '/header.php';
                             <div class="service-number">06</div>
                             <div>
                                 <h3 class="service-title">Launch and support.</h3>
-                                <p class="service-text">We go live, then keep the site updated through our <a class="wdd-link" href="web-app-maintenance">web and app maintenance service</a>.</p>
+                                <p class="service-text">We go live, submit the site to Google Search Console and stay on for fixes and updates.</p>
                             </div>
                         </div>
                     </div>
@@ -2568,87 +2645,6 @@ include __DIR__ . '/header.php';
                 </div>
             </div>
 
-        </div>
-    </div>
-</section>
-
-<!-- Portfolio Section -->
-<section class="portfolio-section">
-    <div class="container-fluid px-4 px-lg-5">
-
-        <!-- HEADER -->
-        <div class="row portfolio-header-row wdd-portfolio-head">
-            <div class="col-12">
-                <h2 class="portfolio-heading">Recent Work From Our Web Development Company in Mumbai</h2>
-            </div>
-            <div class="col-12">
-                <p class="portfolio-desc">
-                    Our portfolio currently lists 11 projects. They include e-commerce stores such as ISH International, Aeritx, WOTM, and Sukanya India, a web application called Headquarters, and business websites such as Karan Telecom and Urban Sports. You can browse the full list on our <a class="wdd-link" href="portfolios.php">portfolio page</a>.
-                </p>
-            </div>
-        </div>
-        <!-- ROW 1 : scrolls left -> right -->
-        <div class="portfolio-row">
-            <div class="portfolio-track dir-ltr" id="trackRow1">
-
-                <div class="portfolio-card">
-                    <div class="portfolio-thumb"><img src="./assets/images/about/files/ish.jpg" alt="ISH International"></div>
-                </div>
-
-                <div class="portfolio-card">
-                    <div class="portfolio-thumb"><img src="./assets/images/about/files/aeritx.jpg" alt="Aeritx"></div>
-                </div>
-
-                <div class="portfolio-card">
-                    <div class="portfolio-thumb"><img src="./assets/images/about/files/karantelecom.jpg" alt="Karan Telecom"></div>
-                </div>
-
-                <div class="portfolio-card">
-                    <div class="portfolio-thumb"><img src="./assets/images/about/files/urbon.jpg" alt="Urban Sports"></div>
-                </div>
-
-                <div class="portfolio-card">
-                    <div class="portfolio-thumb"><img src="./assets/images/about/files/vp-son.jpg" alt="VP Son"></div>
-                </div>
-
-            </div>
-        </div>
-
-        <!-- ROW 2 : scrolls right -> left -->
-        <div class="portfolio-row">
-            <div class="portfolio-track dir-rtl" id="trackRow2">
-
-                <div class="portfolio-card">
-                    <div class="portfolio-thumb"><img src="./assets/images/about/files/link-promotion.jpg" alt="Link Promotion"></div>
-                </div>
-
-                <div class="portfolio-card">
-                    <div class="portfolio-thumb"><img src="./assets/images/about/files/transhubtech.jpg" alt="Transhubtech"></div>
-                </div>
-
-                <div class="portfolio-card">
-                    <div class="portfolio-thumb"><img src="./assets/images/about/files/wotm.jpg" alt="WOTM"></div>
-                </div>
-
-                <div class="portfolio-card">
-                    <div class="portfolio-thumb"><img
-                            src="assets/images/about/files/sukanya-320.webp"
-                            alt="Sukanya India"
-                            loading="lazy"
-                            decoding="async"
-                            width="320"
-                            height="294"></div>
-                </div>
-
-                <div class="portfolio-card">
-                    <div class="portfolio-thumb"><img src="./assets/images/about/files/headquarter.png" alt="Headquarters"></div>
-                </div>
-
-                <div class="portfolio-card">
-                    <div class="portfolio-thumb"><img src="./assets/images/about/files/frizcool.png" alt="Frizcool India"></div>
-                </div>
-
-            </div>
         </div>
     </div>
 </section>
@@ -2669,108 +2665,54 @@ include __DIR__ . '/header.php';
                         <h2 class="title animated-heading">Frequently Asked Questions About Our Web Development Company in Mumbai</h2>
                     </div>
                     <div class="accordion" id="accordionExample">
-                        <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingOne">
-                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                                    How much does a website cost in Mumbai?
-                                </button>
-                            </h2>
-                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
-                                <div class="accordion-body">
-                                    Cost depends on the number of pages, the design work, and features such as payments, bookings, or user logins. We don't publish fixed package prices because two businesses rarely need the same thing. Send us your requirements and we'll come back with a clear quote.
+                        <?php
+                        $wddFaqs = [
+                            ['How much does it cost to hire a web development company in Mumbai?', 'It depends on the size and features of the site. A simple business website costs far less than a custom e-commerce store or web app. At Technofra, we share a fixed written quote after a short discovery call, so you know the full cost before any work starts.'],
+                            ['How long does it take to build a website?', 'A simple business website usually takes a few days to a couple of weeks. Larger custom builds, e-commerce stores and web apps take several weeks or more, depending on features and how quickly content is ready.'],
+                            ['Why should I choose Technofra as my Web Development Company in Mumbai?', 'Because you get design, development, hosting, SEO and marketing from one Mumbai-based team with more than 14 years of experience. You own your domain, code and content, and you can meet us at our Kandivali (West) office.'],
+                            ['Do you offer custom website development in Mumbai or only templates?', "We do both. For businesses with specific workflows, our Custom Website Development in Mumbai service builds the site from scratch. For simpler needs, a well-built WordPress or Shopify site is often faster and more affordable, and we'll tell you which fits."],
+                            ['Are you a Shopify Website Development Company?', 'Yes. We set up new Shopify stores, customise themes, add Indian payment and shipping options, speed up slow stores and migrate stores from WooCommerce or Magento.'],
+                            ['Do you build e-commerce websites with Indian payment gateways?', 'Yes. Our E-commerce Website Development Mumbai projects include Razorpay, PayU, UPI and cash on delivery, plus GST-ready invoices and shipping integrations like Shiprocket.'],
+                            ['Will my new website be mobile-friendly and SEO-ready?', 'Yes. Every site we build is responsive, tested on real phones and built with clean code, fast load times, proper headings and schema markup. Our SEO team checks it before launch.'],
+                            ['Can you redesign my existing website without losing rankings?', "Yes. We map your old URLs, set up 301 redirects, keep your ranking content and check Search Console after launch so you don't lose traffic during the move."],
+                            ['What is the difference between a website development company and a web design agency?', 'A design agency mostly handles how the site looks. A Website Development Company in Mumbai like Technofra also builds the working site: code, forms, payments, integrations, hosting and security. We do both, along with SEO and marketing.'],
+                            ['How do I find the best website development company in Mumbai?', 'Check their live work on your phone, ask who owns the code and hosting, ask how they handle SEO, and get a written scope and support plan. The Best Website Development Company in Mumbai for you is the one that answers all of these clearly.'],
+                            ['Do you work with clients outside Mumbai?', 'Yes. Most of our clients are in Mumbai, Thane and Navi Mumbai, but we also work with businesses across India and overseas through video calls and shared project updates.'],
+                            ['Do you provide website maintenance after launch?', 'Yes. Our maintenance plans cover updates, backups, security checks, speed fixes and small content changes, so your site stays healthy without you having to think about it.'],
+                        ];
+                        foreach ($wddFaqs as $wddI => $wddFaq):
+                            $wddN = $wddI + 1;
+                            $wddOpen = $wddI === 0;
+                            $wddLast = $wddI === count($wddFaqs) - 1; ?>
+                            <div class="accordion-item<?php echo $wddLast ? ' mb-0' : ''; ?>">
+                                <h3 class="accordion-header" id="wddFaqHead<?php echo $wddN; ?>">
+                                    <button class="accordion-button<?php echo $wddOpen ? '' : ' collapsed'; ?>" type="button" data-bs-toggle="collapse" data-bs-target="#wddFaq<?php echo $wddN; ?>" aria-expanded="<?php echo $wddOpen ? 'true' : 'false'; ?>" aria-controls="wddFaq<?php echo $wddN; ?>">
+                                        <?php echo htmlspecialchars($wddFaq[0], ENT_QUOTES, 'UTF-8'); ?>
+                                    </button>
+                                </h3>
+                                <div id="wddFaq<?php echo $wddN; ?>" class="accordion-collapse collapse<?php echo $wddOpen ? ' show' : ''; ?>" aria-labelledby="wddFaqHead<?php echo $wddN; ?>" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <?php echo htmlspecialchars($wddFaq[1], ENT_QUOTES, 'UTF-8'); ?>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
-                        <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingTwo">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                                    How long does it take to build a website?
-                                </button>
-                            </h2>
-                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
-                                <div class="accordion-body">
-                                    A simple business website usually takes a few days to a couple of weeks. Custom websites with advanced features often take several weeks or longer, depending on how quickly content and feedback come in.
-                                </div>
-                            </div>
-                        </div>
-                        <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingThree">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-                                    Will my website be mobile-friendly?
-                                </button>
-                            </h2>
-                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
-                                <div class="accordion-body">
-                                    Yes. Every site we build is responsive, so it adapts to desktop, tablet, and phone screens. Google indexes the mobile version of pages first, so mobile design affects search rankings as well as visitors.
-                                </div>
-                            </div>
-                        </div>
-                        <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingfour">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefour" aria-expanded="false" aria-controls="collapsefour">
-                                    Can you redesign my existing website?
-                                </button>
-                            </h2>
-                            <div id="collapsefour" class="accordion-collapse collapse" aria-labelledby="headingfour" data-bs-parent="#accordionExample">
-                                <div class="accordion-body">
-                                    Yes. We can improve how your site looks, how easy it is to navigate, how fast it loads, how it works on phones, and how many visitors turn into enquiries. Your existing content and core features can stay in place.
-                                </div>
-                            </div>
-                        </div>
-                        <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingFive">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
-                                    What's the difference between a web development company and a web design agency?
-                                </button>
-                            </h2>
-                            <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#accordionExample">
-                                <div class="accordion-body">
-                                    A web design agency usually focuses on how a site looks and how it's laid out. A web development company builds the working side too, including code, databases, admin panels, and integrations. Technofra does both, and we also offer SEO and digital marketing, so you don't have to coordinate several vendors.
-                                </div>
-                            </div>
-                        </div>
-                        <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingSix">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
-                                    Do you build Shopify stores?
-                                </button>
-                            </h2>
-                            <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix" data-bs-parent="#accordionExample">
-                                <div class="accordion-body">
-                                    Yes. We build Shopify stores with product management, cart, checkout, and payment setup. You can read more on our <a class="wdd-link" href="shopify-development.php">Shopify development page</a>.
-                                </div>
-                            </div>
-                        </div>
-                        <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingSeven">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
-                                    Do you offer SEO after the website is built?
-                                </button>
-                            </h2>
-                            <div id="collapseSeven" class="accordion-collapse collapse" aria-labelledby="headingSeven" data-bs-parent="#accordionExample">
-                                <div class="accordion-body">
-                                    Yes. We build sites with clean page structure and fast loading, which gives search engines a solid starting point. For ongoing ranking work, you can add our <a class="wdd-link" href="seo-agency-mumbai/">SEO service</a>.
-                                </div>
-                            </div>
-                        </div>
-                        <div class="accordion-item mb-0">
-                            <h2 class="accordion-header" id="headingEight">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEight" aria-expanded="false" aria-controls="collapseEight">
-                                    Do you work with businesses outside Mumbai?
-                                </button>
-                            </h2>
-                            <div id="collapseEight" class="accordion-collapse collapse" aria-labelledby="headingEight" data-bs-parent="#accordionExample">
-                                <div class="accordion-body">
-                                    Yes. Our office is in Kandivali West, Mumbai, and we also work with clients in other cities through calls, video meetings, and shared updates.
-                                </div>
-                            </div>
-                        </div>
+                        <?php endforeach; ?>
                     </div>
                 </div>
             </div>
         </div>
     </div>
 </section>
+
+<?php
+$wddFaqSchema = ['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => []];
+foreach ($wddFaqs as $wddFaq) {
+    $wddFaqSchema['mainEntity'][] = ['@type' => 'Question', 'name' => $wddFaq[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $wddFaq[1]]];
+}
+?>
+<script type="application/ld+json">
+    <?php echo json_encode($wddFaqSchema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG); ?>
+</script>
 
 <!-- Final CTA -->
 <!-- <section class="main-sec3 wdd-cta-sec">
@@ -2795,12 +2737,6 @@ include __DIR__ . '/header.php';
     </div>
 </section> -->
 
-<script>
-    // Duplicate each track's cards once so the 50% translateX loop is seamless
-    ['trackRow1', 'trackRow2'].forEach(function(id) {
-        var track = document.getElementById(id);
-        track.innerHTML += track.innerHTML;
-    });
-</script>
+
 
 <?php include __DIR__ . '/footer.php'; ?>
