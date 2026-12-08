@@ -8,7 +8,7 @@ if (empty($_SESSION['Frago_admin_csrf'])) {
     $_SESSION['Frago_admin_csrf'] = bin2hex(random_bytes(32));
 }
 
-$adminActionUrl = strtok($_SERVER['REQUEST_URI'] ?? '/fragomatrixcomplaint.php/admin', '?');
+$adminActionUrl = strtok($_SERVER['REQUEST_URI'] ?? '/fragomatrixcomplaint/admin', '?');
 $notice = $_SESSION['Frago_admin_notice'] ?? null;
 unset($_SESSION['Frago_admin_notice']);
 
