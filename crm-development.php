@@ -2,7 +2,7 @@
 $pageTitle = 'CRM Development Company in Mumbai | Custom CRM | Technofra';
 $metaDescription = 'Looking for a CRM Development Company in Mumbai? Technofra builds custom CRM software that tracks leads, automates follow-ups and grows sales. Get a quote.';
 $bodyClass = 'hero-video-page crm-development-page';
-$pageStylesheet = 'assets/css/crm-development.css';
+$pageStylesheet = 'assets/css/crm-development.css?v=' . (int) filemtime(__DIR__ . '/assets/css/crm-development.css');
 include __DIR__ . '/header.php';
 ?>
 
@@ -12,7 +12,8 @@ include __DIR__ . '/header.php';
         <div class="crm-hero-bg">
             <div class="crm-content">
                 <div class="crm-tag">CRM DEVELOPMENT</div>
-                <h1>CRM Development Company in Mumbai <span class="crm-hero-title-line">That Builds CRM <span class="crm-hero-title-accent">Around How You Sell</span></span></h1>
+                <h1>CRM Development Company in Mumbai
+                </h1>
                 <p>Custom CRM software for leads, sales, support and follow-ups. Built in Mumbai, used by teams across India.</p>
                 <div class="crm-buttons">
                     <a href="enquirynow.php" class="crm-btn-primary">Get a Free CRM Consultation</a>
@@ -130,39 +131,41 @@ include __DIR__ . '/header.php';
     <section class="tf-crm-process tf-crm-section">
         <div class="tf-crm-wrap">
             <div class="tf-crm-heading">
-                <h2>How a CRM Software Development Company Should Work: Our Process</h2>
-                <p>A good CRM Software Development Company doesn't disappear for three months and come back with a surprise. We work in short, visible steps:</p>
+                <h2>CRM Software Development Company in Mumbai: Our 7-Step Process</h2>
+                <p>As a CRM Software Development Company in Mumbai, we follow a clear process so you always know what's happening and what comes next. Most projects go live within 4 to 12 weeks.
+</p>
             </div>
             <div>
                 <ol class="tf-crm-timeline" role="list">
                     <li>
-                        <p><strong>Discovery (week 1).</strong> We meet your teams, map your sales and support flow, and list what the CRM must do on day one.</p>
+                        <p><strong>Discovery (week 1).</strong> We map your sales process, pain points and must-have features.</p>
                     </li>
                     <li>
-                        <p><strong>Design (week 1–2).</strong> You see clickable screens before any coding, so changes are cheap and quick.</p>
+                        <p><strong>Design (week 1–2).</strong>  Wireframes and screen designs you can click through before any code is written.</p>
                     </li>
                     <li>
-                        <p><strong>Development (week 2 onward).</strong> We build in sprints and show you working modules every one to two weeks.</p>
+                        <p><strong>Development in sprints (week 2 onward).</strong> You see working pieces every few weeks, not one big reveal at the end.</p>
+                    </li>
+                    <li> 
+                        <p><strong>Integrations and migration.</strong> We connect your tools and move your existing data across safely.</p>
                     </li>
                     <li>
-                        <p><strong>Integrations and data migration.</strong> We connect your existing tools and bring across your customer data.</p>
+                        <p><strong>Testing.</strong> Every workflow, permission and report gets checked against real scenarios.</p>
                     </li>
                     <li>
-                        <p><strong>Testing.</strong> Our QA team and a few of your staff test real scenarios before launch.</p>
+                        <p><strong>Launch and training.</strong> We go live and train your team until they're comfortable.</p>
                     </li>
                     <li>
-                        <p><strong>Launch and training.</strong> We train your team, share simple guides and stay on call through the first weeks.</p>
-                    </li>
-                    <li>
-                        <p><strong>Support and upgrades.</strong> Monthly check-ins, fixes and new features as your business changes.</p>
+                        <p><strong>Ongoing support. </strong> We stay on to fix issues, add features and keep things running smoothly.
+</p>
                     </li>
                 </ol>
-                <p class="tf-crm-timeline-note">Most projects go live in 4 to 12 weeks, depending on how many modules and integrations you need.</p>
+                <p class="tf-crm-timeline-note">Prefer to talk it through face to face? Our office is in Kandivali (West), Mumbai, and you're welcome to <a href="https://technofra.com/contact.php">drop by or call us</a>.</p>
             </div>
         </div>
     </section>
 
-    <section class="tf-crm-showcase-banner tf-crm-section" id="crm-showcase-banner" aria-label="CRM comparison and service reach">
+    <!-- <section class="tf-crm-showcase-banner tf-crm-section" id="crm-showcase-banner" aria-label="CRM comparison and service reach">
         <div class="swiper tf-crm-showcase-slider">
             <div class="swiper-wrapper">
 
@@ -170,8 +173,11 @@ include __DIR__ . '/header.php';
                     <div class="tf-crm-wrap tf-crm-showcase-inner">
                         <div class="tf-crm-showcase-copy">
                             <span class="tf-crm-showcase-badge">CRM Comparison</span>
-                            <h2>Custom CRM Software Development vs Ready-Made CRM</h2>
-                            <p>Off-the-shelf CRMs are quick to start with. The trouble shows up six months later, when you're paying for 40 seats, using a third of the features and still exporting data to Excel because the tool can't handle one key step in your process. Here's a straight comparison:</p>
+                            <h2>CRM Software Development Built for Indian Sales Teams</h2>
+                            <p>Good CRM Software Development is less about code and more about understanding how business really happens here. Indian buyers ask questions on WhatsApp at 10 pm. Dealers want quotes in rupees with GST already worked out. Accounts runs on Tally. A CRM built abroad rarely handles all of that out of the box.</p>
+                             <br>
+                             <br>
+                            <p>We build for this reality. Expect WhatsApp-first follow-ups, rupee-based quotations, Tally sync and lead sources that Indian businesses rely on every day. That's the difference a local partner makes.</p>
                         </div>
                         <div class="tf-crm-showcase-media tf-crm-showcase-media--contain">
                             <img src="assets/images/crm3.png" alt="Custom CRM dashboard overview">
@@ -223,13 +229,164 @@ include __DIR__ . '/header.php';
                 <div class="swiper-pagination tf-crm-showcase-pagination"></div>
             </div>
         </div>
-    </section>
+    </section> -->
+
+    
+
+    <section class="tf-crm-showcase-banner tf-crm-section"
+    id="crm-showcase-banner"
+    aria-label="CRM comparison and service reach">
+
+    <div class="swiper tf-crm-showcase-slider">
+
+        <div class="swiper-wrapper">
+
+            <!-- Slide 1: CRM Comparison -->
+            <div class="swiper-slide tf-crm-showcase-slide">
+
+                <div class="tf-crm-wrap tf-crm-showcase-inner">
+
+                    <div class="tf-crm-showcase-copy">
+
+                        <span class="tf-crm-showcase-badge">
+                            CRM Comparison
+                        </span>
+
+                        <h2>
+                            CRM Software Development Built for Indian Sales Teams
+                        </h2>
+
+                        <p>
+                            Good CRM Software Development is less about code and
+                            more about understanding how business really happens
+                            here. Indian buyers ask questions on WhatsApp at 10 pm.
+                            Dealers want quotes in rupees with GST already worked
+                            out. Accounts runs on Tally. A CRM built abroad rarely
+                            handles all of that out of the box.
+                        </p>
+
+                        <p>
+                            We build for this reality. Expect WhatsApp-first
+                            follow-ups, rupee-based quotations, Tally sync and
+                            lead sources that Indian businesses rely on every day.
+                            That's the difference a local partner makes.
+                        </p>
+
+                        <div class="crm-buttons tf-crm-showcase-actions">
+                            <a href="contact.php" class="crm-btn-outline">Contact Us</a>
+                            <a href="enquirynow.php" class="crm-btn-primary">Enquiry Now</a>
+                        </div>
+
+                    </div>
+
+                    <div class="tf-crm-showcase-media tf-crm-showcase-media--contain">
+
+                        <img src="assets/images/crm3.png"
+                            alt="Custom CRM dashboard overview">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Slide 2: CRM in Cloud Computing -->
+            <div class="swiper-slide tf-crm-showcase-slide tf-crm-showcase-slide--cloud">
+
+                <div class="tf-crm-wrap tf-crm-showcase-inner">
+
+                    <div class="tf-crm-showcase-copy">
+
+                        <span class="tf-crm-showcase-icon" aria-hidden="true">
+                            <i class="fas fa-cloud"></i>
+                        </span>
+
+                        <h2>
+                            CRM in Cloud Computing: Access Your Sales Data
+                            From Anywhere
+                        </h2>
+
+                        <p>
+                            CRM in cloud computing simply means your CRM runs
+                            on secure online servers instead of a single office
+                            computer. Your team opens it in a browser or mobile
+                            app, from the office, a client site or home, and
+                            everyone sees the same live data.
+                        </p>
+
+                        <p class="tf-crm-cloud-list-heading">
+                            Why most of our clients choose cloud CRM:
+                        </p>
+
+                        <ul class="tf-crm-cloud-benefits">
+
+                            <li>
+                                <strong>No servers to manage.</strong>
+                                Updates and backups happen in the background.
+                            </li>
+
+                            <li>
+                                <strong>Scales as you grow.</strong>
+                                Add users or branches without buying new hardware.
+                            </li>
+
+                            <li>
+                                <strong>Works for field teams.</strong>
+                                Sales reps update deals from their phones on the go.
+                            </li>
+
+                            <li>
+                                <strong>Lower upfront cost.</strong>
+                                You pay for hosting, not for a server room.
+                            </li>
+
+                        </ul>
+
+                        <p>
+                            We handle the full setup of crm in cloud computing,
+                            including secure
+                            <a href="https://technofra.com/domain-hosting.php">
+                                domain and hosting</a>.
+                            For businesses that need the CRM on their own premises,
+                            our
+                            <a href="https://technofra.com/it-infrastructure.php">
+                                IT infrastructure team</a>
+                            can set up a private server instead.
+                        </p>
+
+                    </div>
+
+                    <div class="tf-crm-showcase-media">
+
+                        <img src="assets/images/new/best-digital-marketing-agency-in-mumbai-team.webp"
+                            alt="CRM development team collaborating in Mumbai office">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Slider Pagination -->
+        <div class="tf-crm-wrap tf-crm-showcase-controls">
+
+            <div class="swiper-pagination tf-crm-showcase-pagination"></div>
+
+        </div>
+
+    </div>
+
+</section>
 
     <section class="tf-crm-industries tf-crm-section">
         <div class="tf-crm-wrap">
             <div class="tf-crm-heading">
-                <h2>CRM Solutions for Every Industry</h2>
-                <p>We've built CRM systems for businesses with very different ways of selling. A few examples:</p>
+                <h2> CRM Development Services in India for Every Industry</h2>
+                <p>We offer CRM Development Services in India to businesses in Mumbai and well beyond it. Because we work in sprints with regular video calls, location rarely gets in the way. Here's how a CRM helps different industries:</p>
             </div>
 
             <div class="tf-crm-ind-grid" role="list">
@@ -239,7 +396,7 @@ include __DIR__ . '/header.php';
                         <span class="tf-crm-ind-num" aria-hidden="true">01</span>
                     </div>
                     <h3>Real estate</h3>
-                    <p>site-visit scheduling, broker management, inventory of units and booking follow-ups.</p>
+                    <p>Track site visits, bookings and broker leads in one place.</p>
                     <span class="tf-crm-ind-bar" aria-hidden="true"></span>
                 </article>
                 <article class="tf-crm-ind-item" role="listitem">
@@ -248,7 +405,7 @@ include __DIR__ . '/header.php';
                         <span class="tf-crm-ind-num" aria-hidden="true">02</span>
                     </div>
                     <h3>Healthcare and clinics</h3>
-                    <p>patient records, appointment reminders and treatment follow-ups.</p>
+                    <p>Manage appointments, patient follow-ups and reminders.</p>
                     <span class="tf-crm-ind-bar" aria-hidden="true"></span>
                 </article>
                 <article class="tf-crm-ind-item" role="listitem">
@@ -257,7 +414,7 @@ include __DIR__ . '/header.php';
                         <span class="tf-crm-ind-num" aria-hidden="true">03</span>
                     </div>
                     <h3>Education and coaching</h3>
-                    <p>admission enquiries, counsellor assignment and fee tracking.</p>
+                    <p>Follow every enquiry from first call to admission.</p>
                     <span class="tf-crm-ind-bar" aria-hidden="true"></span>
                 </article>
                 <article class="tf-crm-ind-item" role="listitem">
@@ -266,7 +423,7 @@ include __DIR__ . '/header.php';
                         <span class="tf-crm-ind-num" aria-hidden="true">04</span>
                     </div>
                     <h3>Manufacturing and distribution</h3>
-                    <p>dealer networks, quotations, orders and dispatch status.</p>
+                    <p>Handle dealer networks, quotes and order tracking.</p>
                     <span class="tf-crm-ind-bar" aria-hidden="true"></span>
                 </article>
                 <article class="tf-crm-ind-item" role="listitem">
@@ -275,7 +432,7 @@ include __DIR__ . '/header.php';
                         <span class="tf-crm-ind-num" aria-hidden="true">05</span>
                     </div>
                     <h3>E-commerce and D2C</h3>
-                    <p>customer history, repeat-order nudges and support tickets, linked to your Shopify or WordPress store.</p>
+                    <p> Connect store orders, customer history and repeat-purchase campaigns.</p>
                     <span class="tf-crm-ind-bar" aria-hidden="true"></span>
                 </article>
                 <article class="tf-crm-ind-item" role="listitem">
@@ -284,7 +441,7 @@ include __DIR__ . '/header.php';
                         <span class="tf-crm-ind-num" aria-hidden="true">06</span>
                     </div>
                     <h3>Finance, insurance and loans</h3>
-                    <p>lead verification, document collection and renewal alerts.</p>
+                    <p> Manage applications, documents and renewal reminders.</p>
                     <span class="tf-crm-ind-bar" aria-hidden="true"></span>
                 </article>
                 <article class="tf-crm-ind-item" role="listitem">
@@ -293,9 +450,19 @@ include __DIR__ . '/header.php';
                         <span class="tf-crm-ind-num" aria-hidden="true">07</span>
                     </div>
                     <h3>Travel, hospitality and services</h3>
-                    <p>bookings, quotes and post-service feedback.</p>
+                    <p>Handle bookings, packages and customer queries.</p>
                     <span class="tf-crm-ind-bar" aria-hidden="true"></span>
                 </article>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="tf-crm-marketing tf-crm-section tf-crm-section--wash">
+        <div class="tf-crm-wrap">
+            <div class="tf-crm-heading">
+                <h2>Pair Your CRM With Marketing That Fills It</h2>
+                <p>A CRM is only as good as the leads flowing into it. Many clients combine their CRM with our <a href="https://technofra.com/seo-agency-mumbai/">SEO services</a>, <a href="https://technofra.com/social-media-marketing-agency-mumbai/">social media marketing</a> or full <a href="https://technofra.com/digital-marketing-agency-mumbai/">digital marketing</a> support. Every lead from those campaigns lands in the CRM with its source tagged, so you know exactly what's working. Need a faster, better-converting website to go with it? Our <a href="https://technofra.com/web-development-company-mumbai/">web development team</a> can help there too.</p>
             </div>
         </div>
     </section>
@@ -304,25 +471,25 @@ include __DIR__ . '/header.php';
         <div class="tf-crm-wrap">
             <div class="tf-crm-split">
                 <div class="tf-crm-split-aside">
-                    <h2>How Much Does CRM Development Cost in Mumbai?</h2>
-                    <p class="tf-crm-split-intro">There's no single price, because no two CRMs are the same. As a CRM Software Development Company in Mumbai, we price each project on:</p>
+                    <h2>  How Much Does Custom CRM Development Cost?</h2>
+                    <p class="tf-crm-split-intro">There's no fixed price, because no two CRMs are the same. Your quote depends on:</p>
                     <div class="tf-crm-split-note">
                         <span class="tf-crm-split-note-icon" aria-hidden="true"><i class="fas fa-file-invoice"></i></span>
-                        <p>Tell us what you need and we'll send a clear, itemised quote, usually within two working days. <strong>No hidden costs.</strong></p>
+                        <p>Share your requirements and you'll usually get a detailed quote within two working days.</p>
                     </div>
                 </div>
 
                 <ol class="tf-crm-split-list">
                     <li class="tf-crm-split-item">
-                        <span class="tf-crm-split-text">The number of modules (leads, sales, support, inventory, HR and so on)</span>
+                        <span class="tf-crm-split-text">The number of modules and features</span>
                         <span class="tf-crm-split-icon" aria-hidden="true"><i class="fas fa-th-large"></i></span>
                     </li>
                     <li class="tf-crm-split-item">
-                        <span class="tf-crm-split-text">Integrations with other software such as ERP, Tally, WhatsApp or payment gateways</span>
+                        <span class="tf-crm-split-text">Integrations you need (WhatsApp, Tally, ERP, payment gateways)</span>
                         <span class="tf-crm-split-icon" aria-hidden="true"><i class="fas fa-plug"></i></span>
                     </li>
                     <li class="tf-crm-split-item">
-                        <span class="tf-crm-split-text">Number of users and roles</span>
+                        <span class="tf-crm-split-text">How many users will log in</span>
                         <span class="tf-crm-split-icon" aria-hidden="true"><i class="fas fa-users-cog"></i></span>
                     </li>
                     <li class="tf-crm-split-item">
@@ -330,11 +497,11 @@ include __DIR__ . '/header.php';
                         <span class="tf-crm-split-icon" aria-hidden="true"><i class="fas fa-mobile-alt"></i></span>
                     </li>
                     <li class="tf-crm-split-item">
-                        <span class="tf-crm-split-text">Data migration from older systems</span>
+                        <span class="tf-crm-split-text">Data migration from your current system</span>
                         <span class="tf-crm-split-icon" aria-hidden="true"><i class="fas fa-database"></i></span>
                     </li>
                     <li class="tf-crm-split-item">
-                        <span class="tf-crm-split-text">Hosting and ongoing support needs</span>
+                        <span class="tf-crm-split-text">Cloud hosting or on-premise setup</span>
                         <span class="tf-crm-split-icon" aria-hidden="true"><i class="fas fa-server"></i></span>
                     </li>
                 </ol>
@@ -354,68 +521,54 @@ include __DIR__ . '/header.php';
             </div>
         </section> -->
 
+    <?php
+    $crmFaqRows = [
+        [
+            'direction' => 'left',
+            'speed' => '48s',
+            'items' => [
+                ["What does a CRM Development Company do?", "A CRM Development Company builds customer relationship management software tailored to one business. That covers planning, design, coding, integrations, data migration, training and ongoing support. The result is a CRM that follows your sales process instead of forcing you into someone else's."],
+                [" Why choose Custom CRM Development over a ready-made CRM?", "Custom CRM Development fits your exact workflow and has no per-user monthly fees. You own the software and the data, and it connects to tools like WhatsApp, Tally and your ERP. Ready-made CRMs are quicker to start but often need workarounds as your team grows."],
+                ["How long does CRM Software Development take?", "Most CRM Software Development projects at Technofra go live in 4 to 12 weeks. A simple lead and pipeline CRM sits at the shorter end. Projects with mobile apps, several integrations or large data migrations take longer."],
+                ["How much does a custom CRM cost in India?", "The cost depends on modules, integrations, number of users, web or mobile access, data migration and hosting. There's no fixed price. Share your requirements with Technofra and you'll usually receive a detailed quote within two working days."],
+                ["Do you offer CRM Development Services in India outside Mumbai?\n", " Yes. Technofra provides CRM Development Services in India to businesses in any city. We work in sprints with regular video calls and screen sharing, so your team stays involved at every stage, wherever you're based."],
+                ["Why hire a CRM Software Development Company in Mumbai?", " A CRM Software Development Company in Mumbai understands how Indian businesses sell, from WhatsApp follow-ups to Tally accounting and IndiaMART leads. You can also meet the team in person. Technofra's office is in Kandivali (West), Mumbai."],
+            ]
+        ],
+        [
+            'direction' => 'right',
+            'speed' => '55s',
+            'items' => [
+                ["What is crm in cloud computing?", "CRM in cloud computing means your CRM runs on secure online servers rather than one office computer. Your team logs in from a browser or phone, anywhere, and sees the same live data. Updates, backups and scaling are handled in the background."],
+                [" Can the CRM integrate with WhatsApp, Tally and our website?", "Yes. Technofra connects custom CRMs with WhatsApp Business, Tally, ERP systems, payment gateways such as Razorpay and PayUMoney, Office 365, telephony, website forms, and Shopify or WordPress stores."],
+                ["Can you move our data from Excel or another CRM?", "Yes. We migrate customer records, leads, deal history and notes from Excel sheets or your current CRM. Data is cleaned and checked before go-live so nothing important gets lost along the way."],
+                ["Is our customer data safe in a custom CRM?", "Yes. Every CRM we build includes role-based access, so staff see only what they need. Data is encrypted, backed up regularly and tracked through audit logs that show who changed what and when."],
+                [" Do you provide support after the CRM goes live?", "Yes. Technofra offers maintenance and support plans that cover bug fixes, updates, new features, backups and security checks. Your CRM keeps up as your business changes."]
+            ]
+        ]
+    ];
+    ?>
     <section class="tf-crm-faq tf-crm-section" id="crm-faq" aria-labelledby="crm-faq-heading">
-        <div class="tf-crm-wrap">
-            <div class="tf-crm-heading">
-                <h2 id="crm-faq-heading">Frequently Asked Questions About CRM Development</h2>
-            </div>
-            <div class="tf-crm-faq-list">
-                <div class="tf-crm-faq-col">
-                    <div class="tf-crm-faq-item">
-                        <button type="button" class="tf-crm-question" aria-expanded="false" aria-controls="crm-answer-1">Which is the best CRM Development Company in Mumbai?</button>
-                        <p class="tf-crm-answer" id="crm-answer-1" hidden>The best CRM Development Company in Mumbai is one that builds around your process, gives you ownership of the code and supports you after launch. Technofra does all three, with an office in Kandivali West where you can meet the team that builds your CRM.</p>
-                    </div>
-                    <div class="tf-crm-faq-item">
-                        <button type="button" class="tf-crm-question" aria-expanded="false" aria-controls="crm-answer-2">What do your CRM Development Services include?</button>
-                        <p class="tf-crm-answer" id="crm-answer-2" hidden>Our CRM Development Services include planning, UI/UX design, custom development, integrations, data migration, mobile apps, testing, training and ongoing support. You can take the full package or only the parts you need.</p>
-                    </div>
-                    <div class="tf-crm-faq-item">
-                        <button type="button" class="tf-crm-question" aria-expanded="false" aria-controls="crm-answer-3">How long does it take to build a custom CRM?</button>
-                        <p class="tf-crm-answer" id="crm-answer-3" hidden>Most custom CRMs take 4 to 12 weeks. A simple lead-management CRM can be live in about a month, while a multi-department system with integrations and mobile apps takes closer to three months.</p>
-                    </div>
-                    <div class="tf-crm-faq-item">
-                        <button type="button" class="tf-crm-question" aria-expanded="false" aria-controls="crm-answer-4">How much does Custom CRM Software Development cost in Mumbai?</button>
-                        <p class="tf-crm-answer" id="crm-answer-4" hidden>The cost of Custom CRM Software Development depends on modules, integrations, user roles and whether you need mobile apps. Share your requirements and we'll send an itemised quote with no hidden charges.</p>
-                    </div>
-                    <div class="tf-crm-faq-item">
-                        <button type="button" class="tf-crm-question" aria-expanded="false" aria-controls="crm-answer-5">Why choose a custom CRM over Zoho, Salesforce or HubSpot?</button>
-                        <p class="tf-crm-answer" id="crm-answer-5" hidden>A custom CRM fits your exact workflow, has no per-user licence fees and keeps your data under your control. Ready-made tools work for simple needs, but growing businesses often end up paying for features they don't use while missing the ones they do.</p>
-                    </div>
-                    <div class="tf-crm-faq-item">
-                        <button type="button" class="tf-crm-question" aria-expanded="false" aria-controls="crm-answer-6">Can you integrate the CRM with WhatsApp, Tally and our website?</button>
-                        <p class="tf-crm-answer" id="crm-answer-6" hidden>Yes. We integrate CRMs with WhatsApp Business API, email, Tally and other accounting software, ERP systems, payment gateways, telephony and website or landing-page forms.</p>
+        <div class="tf-crm-faq-heading">
+            <h2 id="crm-faq-heading"> Frequently Asked Questions</h2>
+        </div>
+        <div class="tf-crm-faq-rows">
+            <?php foreach ($crmFaqRows as $rowIndex => $row): ?>
+                <div class="tf-crm-faq-marquee tf-crm-faq-marquee--<?php echo htmlspecialchars($row['direction'], ENT_QUOTES, 'UTF-8'); ?>" tabindex="0" aria-label="Frequently asked questions row <?php echo $rowIndex + 1; ?>">
+                    <div class="tf-crm-faq-track" style="--faq-scroll-duration: <?php echo htmlspecialchars($row['speed'], ENT_QUOTES, 'UTF-8'); ?>">
+                        <?php foreach ([false, true] as $isDuplicate): ?>
+                            <div class="tf-crm-faq-track-group"<?php echo $isDuplicate ? ' aria-hidden="true"' : ''; ?>>
+                                <?php foreach ($row['items'] as $faq): ?>
+                                    <article class="tf-crm-faq-card">
+                                        <h3><?php echo htmlspecialchars($faq[0], ENT_QUOTES, 'UTF-8'); ?></h3>
+                                        <p><?php echo htmlspecialchars($faq[1], ENT_QUOTES, 'UTF-8'); ?></p>
+                                    </article>
+                                <?php endforeach; ?>
+                            </div>
+                        <?php endforeach; ?>
                     </div>
                 </div>
-                <div class="tf-crm-faq-center-img">
-                    <img src="assets/images/new/crm/crm-faq.webp" alt="Frequently asked questions about CRM development" loading="lazy" width="250" height="350">
-                </div>
-                <div class="tf-crm-faq-col">
-                    <div class="tf-crm-faq-item">
-                        <button type="button" class="tf-crm-question" aria-expanded="false" aria-controls="crm-answer-7">Do you offer CRM Development Services in India outside Mumbai?</button>
-                        <p class="tf-crm-answer" id="crm-answer-7" hidden>Yes. We offer CRM Development Services in India to clients in Pune, Delhi NCR, Bengaluru, Hyderabad, Ahmedabad and other cities, working remotely with on-site visits when needed.</p>
-                    </div>
-                    <div class="tf-crm-faq-item">
-                        <button type="button" class="tf-crm-question" aria-expanded="false" aria-controls="crm-answer-8">Will my team find the CRM easy to use?</button>
-                        <p class="tf-crm-answer" id="crm-answer-8" hidden>Yes. We design screens with your team's input and run hands-on training at launch. Most users are comfortable within a day or two.</p>
-                    </div>
-                    <div class="tf-crm-faq-item">
-                        <button type="button" class="tf-crm-question" aria-expanded="false" aria-controls="crm-answer-9">Can you move our data from Excel or an old CRM?</button>
-                        <p class="tf-crm-answer" id="crm-answer-9" hidden>Yes. We clean, de-duplicate and migrate your contacts, deals and history from Excel, Google Sheets, Zoho, Salesforce or any in-house system.</p>
-                    </div>
-                    <div class="tf-crm-faq-item">
-                        <button type="button" class="tf-crm-question" aria-expanded="false" aria-controls="crm-answer-10">Is my customer data safe in a custom CRM?</button>
-                        <p class="tf-crm-answer" id="crm-answer-10" hidden>Yes. We use role-based access, encryption, secure hosting, regular backups and activity logs, so only the right people see the right data.</p>
-                    </div>
-                    <div class="tf-crm-faq-item">
-                        <button type="button" class="tf-crm-question" aria-expanded="false" aria-controls="crm-answer-11">Do you provide support after the CRM goes live?</button>
-                        <p class="tf-crm-answer" id="crm-answer-11" hidden>Yes. We offer maintenance and support plans covering bug fixes, updates, new features, security patches and performance monitoring.</p>
-                    </div>
-                    <div class="tf-crm-faq-item">
-                        <button type="button" class="tf-crm-question" aria-expanded="false" aria-controls="crm-answer-12">Why hire CRM Software Developers in Mumbai instead of offshore freelancers?</button>
-                        <p class="tf-crm-answer" id="crm-answer-12" hidden>Hiring CRM Software Developers in Mumbai gives you face-to-face meetings, the same time zone, a team that knows Indian business needs like GST and WhatsApp selling, and a company that's accountable long after launch.</p>
-                    </div>
-                </div>
-            </div>
+            <?php endforeach; ?>
         </div>
     </section>
 </main>
@@ -503,22 +656,6 @@ include __DIR__ . '/header.php';
         });
     }
 
-    const crmFaq = document.querySelector('.tf-crm-faq-list');
-    crmFaq.addEventListener('click', function(event) {
-        const question = event.target.closest('.tf-crm-question');
-        if (!question) return;
-
-        const openQuestion = crmFaq.querySelector('[aria-expanded="true"]');
-        if (openQuestion) {
-            openQuestion.setAttribute('aria-expanded', 'false');
-            document.getElementById(openQuestion.getAttribute('aria-controls')).hidden = true;
-        }
-
-        if (question !== openQuestion) {
-            question.setAttribute('aria-expanded', 'true');
-            document.getElementById(question.getAttribute('aria-controls')).hidden = false;
-        }
-    });
 </script>
 
 <?php include __DIR__ . '/footer.php'; ?>
