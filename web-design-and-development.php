@@ -1,4 +1,12 @@
 <?php
+$bodyClass = 'hero-video-page webdev-deferred-headings';
+$disableSwiper = true;
+$disableLightGallery = true;
+$disableLegacyFontAwesome = true;
+// adding above code for page speed
+
+
+
 $pageTitle = 'Web Development Company in Mumbai | Technofra';
 $metaDescription = 'Looking for a Web Development Company in Mumbai? Technofra builds fast, mobile-friendly websites and Shopify stores. Talk to our Kandivali team today.';
 // Keywords hidden for this page (header.php skips the meta tag when $metaKeywords is not set)
@@ -2738,5 +2746,72 @@ foreach ($wddFaqs as $wddFaq) {
 </section> -->
 
 
+<!-- adding this for page speed test -->
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const headings = document.querySelectorAll(
+            ".webdev-deferred-headings .title.animated-heading"
+        );
 
+        if (!headings.length || !window.gsap || !window.ScrollTrigger) {
+            console.warn("Deferred headings: requirements missing");
+            return;
+        }
+
+        const initialized = new WeakSet();
+
+        function animateHeading(title) {
+            if (initialized.has(title)) return;
+            initialized.add(title);
+
+            const words = title.textContent.trim().split(/\s+/);
+
+            title.innerHTML = words.map(function(word) {
+                const letters = word.split("").map(function(letter) {
+                    return '<span class="letter">' + letter + '</span>';
+                }).join("");
+
+                return '<span class="word">' + letters + '</span>';
+            }).join('<span class="space"> </span>');
+
+            const letters = title.querySelectorAll(".letter");
+
+            gsap.from(letters, {
+                y: 40,
+                opacity: 0,
+                stagger: 0.04,
+                duration: 0.9,
+                ease: "power3.out",
+                delay: 0.3,
+                scrollTrigger: {
+                    trigger: title,
+                    start: "top 85%",
+                    once: true
+                }
+            });
+
+            console.log("Deferred heading initialized:", letters.length);
+        }
+
+        if ("IntersectionObserver" in window) {
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (!entry.isIntersecting) return;
+
+                    animateHeading(entry.target);
+                    observer.unobserve(entry.target);
+                });
+            }, {
+                rootMargin: "80px 0px",
+                threshold: 0
+            });
+
+            headings.forEach(function(heading) {
+                observer.observe(heading);
+            });
+        } else {
+            headings.forEach(animateHeading);
+        }
+    });
+</script>
 <?php include __DIR__ . '/footer.php'; ?>
