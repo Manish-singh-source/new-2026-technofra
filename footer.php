@@ -1,3 +1,4 @@
+  <?php if (empty($hideSiteFooter)): ?>
   <!-- footer-style4 -->
   <footer class="footer-style4">
       <div class="container footer-shell4">
@@ -130,6 +131,7 @@
       </div>
   </footer>
   <!-- footer-style4 -->
+      <?php endif; ?>
   <div class="sticky-contact-actions" aria-label="Quick contact actions">
       <a
           href="https://wa.me/918080803374"
@@ -149,14 +151,8 @@
   <!-- Js Plugin -->
   <script src="assets/js/bootstrap.min.js" defer></script>
   <?php if (empty($lightJs)): /* light pages skip slider/animation/smooth-scroll libraries */ ?>
-<<<<<<< HEAD
-      <!-- <script src="assets/js/vendor/swiper-bundle.min.js" defer></script> -->
-
       <!-- adding this for page speed test -->
-      <?php if (empty($disableSwiper)): ?>
-=======
-      <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') !== 'social-media-marketing.php'): ?>
->>>>>>> 37b9b7047a5229dfb720f63ca05766b7c2f29f80
+      <?php if (empty($disableSwiper) && basename($_SERVER['SCRIPT_NAME'] ?? '') !== 'social-media-marketing.php'): ?>
           <script src="assets/js/vendor/swiper-bundle.min.js" defer></script>
       <?php endif; ?>
       <script src="assets/js/vendor/lenis.min.js" defer></script>

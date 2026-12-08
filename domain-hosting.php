@@ -1,5 +1,6 @@
 <?php
-$pageTitle = 'Reliable Domain & Hosting Services | Technofra';
+$pageTitle = 'Domain and Hosting Services in Mumbai | Technofra ';
+$metaDescription = 'Technofra offers domain and hosting services in Mumbai: domain registration plus shared, VPS and cloud hosting with SSL, 99.9% uptime and expert support.';
 $bodyClass = 'hero-video-page';
 include __DIR__ . '/header.php';
 ?>
@@ -612,17 +613,20 @@ include __DIR__ . '/header.php';
     }
 
     .dh-solutions-head {
-        max-width: 760px;
-        margin-bottom: 34px;
+        width: 100%;
+        max-width: none;
+        margin: 0 auto 34px;
+        text-align: center;
     }
 
     .dh-solutions-title {
         margin: 0 0 12px;
         color: #1a244b;
-        font-size: clamp(2rem, 3.8vw, 3.1rem);
+        font-size: clamp(1.5rem, 2.8vw, 3.1rem);
         line-height: 1.12;
         font-weight: 800;
         letter-spacing: -0.04em;
+        white-space: nowrap;
     }
 
     .dh-solutions-text {
@@ -639,6 +643,10 @@ include __DIR__ . '/header.php';
     }
 
     .dh-solution-card {
+        display: grid;
+        grid-template-rows: 98px minmax(4.5rem, auto) minmax(0, 1fr) 1px 54px;
+        gap: 16px;
+        height: 100%;
         padding: 28px 24px 22px;
         border-radius: 26px;
         background: rgba(255, 255, 255, 0.95);
@@ -657,9 +665,10 @@ include __DIR__ . '/header.php';
         display: inline-flex;
         align-items: center;
         justify-content: center;
+        justify-self: center;
         width: 98px;
         height: 98px;
-        margin-bottom: 20px;
+        margin-bottom: 0;
         border-radius: 50%;
         background: linear-gradient(180deg, #f2f5ff 0%, #edf2ff 100%);
         color: #4273ff;
@@ -668,7 +677,8 @@ include __DIR__ . '/header.php';
     }
 
     .dh-solution-card h3 {
-        margin: 0 0 12px;
+        min-height: 0;
+        margin: 0;
         color: #202a53;
         font-size: 1.8rem;
         line-height: 1.25;
@@ -676,7 +686,7 @@ include __DIR__ . '/header.php';
     }
 
     .dh-solution-card p {
-        margin: 0 auto 18px;
+        margin: 0 auto;
         max-width: 215px;
         color: #697593;
         font-size: 1rem;
@@ -686,7 +696,7 @@ include __DIR__ . '/header.php';
     .dh-solution-divider {
         width: 100%;
         height: 1px;
-        margin: 0 0 18px;
+        margin: 0;
         background: linear-gradient(90deg, rgba(114, 136, 255, 0) 0%, rgba(114, 136, 255, 0.18) 50%, rgba(114, 136, 255, 0) 100%);
     }
 
@@ -712,6 +722,7 @@ include __DIR__ . '/header.php';
         justify-content: center;
         gap: 10px;
         width: 100%;
+        margin-top: 0;
         min-height: 54px;
         border-radius: 14px;
         border: 1px solid rgba(82, 122, 255, 0.5);
@@ -826,17 +837,20 @@ include __DIR__ . '/header.php';
     }
 
     .dh-solutions-head {
-        max-width: 760px;
-        margin-bottom: 34px;
+        width: 100%;
+        max-width: none;
+        margin: 0 auto 34px;
+        text-align: center;
     }
 
     .dh-solutions-title {
         margin: 0 0 12px;
         color: #1a244b;
-        font-size: clamp(2rem, 3.8vw, 3.1rem);
+        font-size: clamp(1.5rem, 2.8vw, 3.1rem);
         line-height: 1.12;
         font-weight: 800;
         letter-spacing: -0.04em;
+        white-space: nowrap;
     }
 
     .dh-solutions-text {
@@ -853,6 +867,10 @@ include __DIR__ . '/header.php';
     }
 
     .dh-solution-card {
+        display: grid;
+        grid-template-rows: 98px minmax(4.5rem, auto) minmax(0, 1fr) 1px 54px;
+        gap: 16px;
+        height: 100%;
         padding: 28px 24px 22px;
         border-radius: 26px;
         background: rgba(255, 255, 255, 0.95);
@@ -871,9 +889,10 @@ include __DIR__ . '/header.php';
         display: inline-flex;
         align-items: center;
         justify-content: center;
+        justify-self: center;
         width: 98px;
         height: 98px;
-        margin-bottom: 20px;
+        margin-bottom: 0;
         border-radius: 50%;
         background: linear-gradient(180deg, #f2f5ff 0%, #edf2ff 100%);
         color: #4273ff;
@@ -882,7 +901,8 @@ include __DIR__ . '/header.php';
     }
 
     .dh-solution-card h3 {
-        margin: 0 0 12px;
+        min-height: 0;
+        margin: 0;
         color: #202a53;
         font-size: 1.8rem;
         line-height: 1.25;
@@ -890,7 +910,7 @@ include __DIR__ . '/header.php';
     }
 
     .dh-solution-card p {
-        margin: 0 auto 18px;
+        margin: 0 auto;
         max-width: 215px;
         color: #697593;
         font-size: 1rem;
@@ -900,7 +920,7 @@ include __DIR__ . '/header.php';
     .dh-solution-divider {
         width: 100%;
         height: 1px;
-        margin: 0 0 18px;
+        margin: 0;
         background: linear-gradient(90deg, rgba(114, 136, 255, 0) 0%, rgba(114, 136, 255, 0.18) 50%, rgba(114, 136, 255, 0) 100%);
     }
 
@@ -926,6 +946,7 @@ include __DIR__ . '/header.php';
         justify-content: center;
         gap: 10px;
         width: 100%;
+        margin-top: 0;
         min-height: 54px;
         border-radius: 14px;
         border: 1px solid rgba(82, 122, 255, 0.5);
@@ -1006,6 +1027,128 @@ include __DIR__ . '/header.php';
             radial-gradient(circle at top center, rgba(113, 102, 255, 0.14) 0%, rgba(113, 102, 255, 0) 44%),
             linear-gradient(180deg, #f7f8ff 0%, #f3f6ff 100%);
         overflow: hidden;
+    }
+
+    .dh-domain-registration {
+        position: relative;
+        padding: 84px 0;
+        overflow: hidden;
+        background:
+            radial-gradient(circle at 82% 45%, rgba(80, 119, 255, 0.1), transparent 28%),
+            linear-gradient(180deg, #f5f6ff 0%, #f8f9ff 100%);
+    }
+
+    .dh-domain-registration-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+        align-items: center;
+        gap: 64px;
+    }
+
+    .dh-domain-registration-title {
+        max-width: 760px;
+        margin: 0 0 20px;
+        color: #1a244b;
+        font-size: clamp(2.2rem, 4vw, 3.4rem);
+        line-height: 1.12;
+        font-weight: 800;
+        letter-spacing: -0.04em;
+    }
+
+    .dh-domain-registration-text {
+        max-width: 700px;
+        margin: 0;
+        color: #697593;
+        font-size: 1.02rem;
+        line-height: 1.8;
+    }
+
+    .dh-domain-registration-text + .dh-domain-registration-text {
+        margin-top: 16px;
+    }
+
+    .dh-domain-registration-panel {
+        position: relative;
+        padding: 34px;
+        border: 1px solid rgba(114, 136, 255, 0.16);
+        border-radius: 28px;
+        background: rgba(255, 255, 255, 0.9);
+        box-shadow: 0 24px 60px rgba(89, 107, 184, 0.12);
+    }
+
+    .dh-domain-registration-panel::before {
+        position: absolute;
+        top: 0;
+        right: 32px;
+        left: 32px;
+        height: 3px;
+        border-radius: 0 0 4px 4px;
+        background: linear-gradient(90deg, #5f63ff, #4d8dff);
+        content: "";
+    }
+
+    .dh-domain-registration-panel-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 58px;
+        height: 58px;
+        margin-bottom: 20px;
+        border-radius: 18px;
+        background: #edf2ff;
+        color: #4273ff;
+        font-size: 26px;
+    }
+
+    .dh-domain-registration-panel h3 {
+        margin: 0 0 22px;
+        color: #202a53;
+        font-size: 1.4rem;
+        font-weight: 800;
+    }
+
+    .dh-domain-registration-features {
+        display: grid;
+        gap: 16px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    .dh-domain-registration-features li {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        color: #586785;
+        font-size: 0.98rem;
+        line-height: 1.55;
+    }
+
+    .dh-domain-registration-features i {
+        flex: 0 0 auto;
+        margin-top: 3px;
+        color: #4d7bff;
+    }
+
+    @media (max-width: 991px) {
+        .dh-domain-registration-layout {
+            grid-template-columns: 1fr;
+            gap: 36px;
+        }
+
+        .dh-domain-registration-panel {
+            max-width: 680px;
+        }
+    }
+
+    @media (max-width: 767px) {
+        .dh-domain-registration {
+            padding: 64px 0;
+        }
+
+        .dh-domain-registration-panel {
+            padding: 28px 24px;
+        }
     }
 
     .dh-offer-services::before,
@@ -1273,44 +1416,6 @@ include __DIR__ . '/header.php';
         margin: 0;
     }
 
-    .dh-faq-support {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        margin-top: 28px;
-    }
-
-    .dh-faq-support-icon {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        width: 52px;
-        height: 52px;
-        border-radius: 50%;
-        background: linear-gradient(180deg, #eef2ff 0%, #e6edff 100%);
-        color: #5864ff;
-        font-size: 1.35rem;
-        box-shadow: 0 14px 28px rgba(95, 99, 255, 0.14);
-    }
-
-    .dh-faq-support-copy p {
-        margin: 0 0 4px;
-        color: #7b84a2;
-        font-size: 0.96rem;
-    }
-
-    .dh-faq-support-copy a {
-        color: #4d67ff;
-        font-size: 1rem;
-        font-weight: 700;
-        text-decoration: none;
-    }
-
-    .dh-faq-support-copy a i {
-        margin-left: 8px;
-        font-size: 0.9rem;
-    }
-
     .dh-faq-media {
         display: flex;
         align-items: center;
@@ -1355,9 +1460,6 @@ include __DIR__ . '/header.php';
             padding: 0 18px 18px 18px;
         }
 
-        .dh-faq-support {
-            align-items: flex-start;
-        }
     }
 
     @media (max-width: 991px) {
@@ -1369,6 +1471,11 @@ include __DIR__ . '/header.php';
     @media (max-width: 767px) {
         .dh-solutions-grid {
             grid-template-columns: 1fr;
+        }
+
+        .dh-solutions-title {
+            font-size: clamp(1.75rem, 7vw, 2.4rem);
+            white-space: normal;
         }
     }
 
@@ -1414,8 +1521,8 @@ include __DIR__ . '/header.php';
                             <span>&bull;</span>
                             <span>Reliable</span>
                         </div>
-                        <h1 class="dh-title">Premium Domain &amp; <span>Hosting Solutions</span></h1>
-                        <p class="dh-lead">Launch your website with secure hosting, lightning-fast performance, and trusted domain management tailored for startups, growing brands, and enterprise teams.</p>
+                        <h1 class="dh-title">Domain and   <span>Hosting Services in Mumbai </span></h1>
+                        <p class="dh-lead">Technofra is a domain and hosting provider in Mumbai for startups, growing brands and enterprises. Register your domain, launch on fast and secure hosting, and get expert support from one team that keeps your website online.</p>
                         <div class="dh-actions">
                             <a href="contact.php" class="dh-btn-primary">
                                 <i class="fa fa-rocket"></i>
@@ -1444,9 +1551,9 @@ include __DIR__ . '/header.php';
                 <div class="col-lg-6">
                     <div class="dh-about-copy">
                         <span class="dh-about-kicker">About Our Services</span>
-                        <h2 class="dh-about-title">Why Choose Our Domain &amp; Hosting Services</h2>
-                        <p>We provide secure, reliable, and high-performance domain and hosting solutions designed to help businesses build a strong online presence. From domain registration to managed hosting, we make it easy to launch and grow your website with confidence.</p>
-                        <p>Our team focuses on speed, uptime, security, and support so your website stays accessible and performs smoothly. Whether you need hosting for a small business website, an online store, or a growing platform, we deliver solutions tailored to your needs.</p>
+                        <h2 class="dh-about-title"> Why Choose Technofra as Your Web Hosting Company in Mumbai</h2>
+                        <p>Looking for the best web hosting company in Mumbai? Your website needs more than server space. It needs fast load times, strong security and a team you can reach when something goes wrong. Technofra brings domain registration, managed hosting, SSL and support together under one roof, so your business has a solid base online from day one.</p>
+                        <p>We focus on speed, uptime, security and support, and we shape every setup around what you run, whether that is a small business website, an online store or a growing platform.</p>
 
                         <div class="dh-about-mini-grid">
                             <div class="dh-about-mini">
@@ -1479,8 +1586,8 @@ include __DIR__ . '/header.php';
     <section class="dh-solutions">
         <div class="container">
             <div class="dh-solutions-head">
-                <h2 class="dh-solutions-title">Domain &amp; Hosting Solutions</h2>
-                <p class="dh-solutions-text">Choose the right domain and hosting package for your website, business, or online store.</p>
+                <h2 class="dh-solutions-title">Web Hosting Services in Mumbai for Every Business</h2>
+                <p class="dh-solutions-text">Pick the plan that fits your website today and move up as your traffic grows.</p>
             </div>
             <div class="dh-solutions-grid">
                 <div class="dh-solution-card">
@@ -1488,7 +1595,7 @@ include __DIR__ . '/header.php';
                         <i class="fa fa-globe"></i>
                     </div>
                     <h3>Domain Registration</h3>
-                    <p>Search, register, and manage your perfect domain name with ease.</p>
+                    <p>Search, register and manage your domain name in a few clicks, with the extension that suits your brand.</p>
                     <div class="dh-solution-divider"></div>
                     <a href="contact.php" class="dh-solution-btn">
                         <span>Contact Us</span>
@@ -1500,7 +1607,7 @@ include __DIR__ . '/header.php';
                         <i class="fa fa-server"></i>
                     </div>
                     <h3>Shared Hosting</h3>
-                    <p>Affordable hosting for small websites with reliable speed and security.</p>
+                    <p> Affordable hosting for small business websites and blogs, with reliable speed and built-in security.</p>
                     <div class="dh-solution-divider"></div>
                     <a href="contact.php" class="dh-solution-btn">
                         <span>Contact Us</span>
@@ -1512,7 +1619,7 @@ include __DIR__ . '/header.php';
                         <i class="fa fa-database"></i>
                     </div>
                     <h3>VPS Hosting</h3>
-                    <p>Powerful virtual servers with better performance and full control.</p>
+                    <p> Virtual private servers that give you more power, better performance and full control.</p>
                     <div class="dh-solution-divider"></div>
                     <a href="contact.php" class="dh-solution-btn">
                         <span>Contact Us</span>
@@ -1524,7 +1631,7 @@ include __DIR__ . '/header.php';
                         <i class="fa fa-cloud-upload"></i>
                     </div>
                     <h3>Cloud Hosting</h3>
-                    <p>Scalable cloud infrastructure built for uptime, flexibility, and growth.</p>
+                    <p> Scalable cloud infrastructure built for uptime, flexibility and growth.</p>
                     <div class="dh-solution-divider"></div>
                     <a href="contact.php" class="dh-solution-btn">
                         <span>Contact Us</span>
@@ -1534,12 +1641,34 @@ include __DIR__ . '/header.php';
             </div>
         </div>
     </section>
+    <section class="dh-domain-registration">
+        <div class="container">
+            <div class="dh-domain-registration-layout">
+                <div class="dh-domain-registration-content">
+                    <h2 class="dh-domain-registration-title">Domain Registration Services in Mumbai</h2>
+                    <p class="dh-domain-registration-text">Your domain name is the first thing customers see. Our domain registration services in Mumbai help you find an available name, register it in minutes and stay on top of renewals, so you never lose the address your customers know.</p>
+                    <p class="dh-domain-registration-text">We also set up your DNS, connect your domain to your website and business email, and keep your domain and hosting in one account so they are easy to manage.</p>
+                </div>
+                <aside class="dh-domain-registration-panel" aria-label="Domain registration services">
+                    <div class="dh-domain-registration-panel-icon">
+                        <i class="fa fa-globe" aria-hidden="true"></i>
+                    </div>
+                    <h3>Domain essentials, together</h3>
+                    <ul class="dh-domain-registration-features">
+                        <li><i class="fa fa-check-circle" aria-hidden="true"></i><span>Find and register your domain name</span></li>
+                        <li><i class="fa fa-check-circle" aria-hidden="true"></i><span>Stay on top of domain renewals</span></li>
+                        <li><i class="fa fa-check-circle" aria-hidden="true"></i><span>Connect DNS, your website and business email</span></li>
+                    </ul>
+                </aside>
+            </div>
+        </div>
+    </section>
     <section class="dh-offer-services">
         <div class="container">
             <div class="dh-offer-head">
                 <span class="dh-offer-kicker">Our Services</span>
                 <h2 class="dh-offer-title">What We Offer for Your Website</h2>
-                <p class="dh-offer-text">Explore the essential services that help businesses secure their domain, protect their website, and maintain reliable hosting performance.</p>
+                <p class="dh-offer-text">Our website hosting services in Mumbai cover the essentials your site needs to stay fast, safe and online.</p>
             </div>
             <div class="dh-offer-grid">
                 <div class="dh-offer-card">
@@ -1547,42 +1676,42 @@ include __DIR__ . '/header.php';
                         <i class="fa fa-globe"></i>
                     </div>
                     <h3>Domain Registration</h3>
-                    <p>Register professional domain names with the extensions that best match your business, brand, or project goals.</p>
+                    <p> Register and renew domain names with the extensions your business needs, all from one account.</p>
                 </div>
                 <div class="dh-offer-card">
                     <div class="dh-offer-icon">
                         <i class="fa fa-code-fork"></i>
                     </div>
                     <h3>DNS Management</h3>
-                    <p>Manage DNS records with ease so your domain connects correctly to websites, email services, and other online tools.</p>
+                    <p>We manage your DNS records so your domain connects correctly to your website, email and other tools.</p>
                 </div>
                 <div class="dh-offer-card">
                     <div class="dh-offer-icon">
                         <i class="fa fa-shield"></i>
                     </div>
                     <h3>SSL Security</h3>
-                    <p>Protect visitor data with SSL support that improves trust, encrypts connections, and strengthens website security.</p>
+                    <p>SSL certificates encrypt every connection, protect your visitors' data and show customers your site is secure.</p>
                 </div>
                 <div class="dh-offer-card">
                     <div class="dh-offer-icon">
                         <i class="fa fa-cloud-upload"></i>
                     </div>
                     <h3>Backup Protection</h3>
-                    <p>Keep your website safe with backup options that help restore important files and content when needed.</p>
+                    <p> Backup options let you restore your files and content quickly if something goes wrong.</p>
                 </div>
                 <div class="dh-offer-card">
                     <div class="dh-offer-icon">
                         <i class="fa fa-server"></i>
                     </div>
                     <h3>99.9% Uptime</h3>
-                    <p>Benefit from stable hosting performance designed to keep your website accessible and responsive throughout the day.</p>
+                    <p>Stable servers keep your website available to customers around the clock.</p>
                 </div>
                 <div class="dh-offer-card">
                     <div class="dh-offer-icon">
                         <i class="fa fa-headphones"></i>
                     </div>
                     <h3>Support Center</h3>
-                    <p>Reach out for technical help whenever you need guidance with setup, migration, renewals, or hosting concerns.</p>
+                    <p>Get help with setup, migration, renewals and hosting issues from our technical team.</p>
                 </div>
             </div>
         </div>
@@ -1598,41 +1727,41 @@ include __DIR__ . '/header.php';
                         <details class="dh-faq-item" open>
                             <summary class="dh-faq-question">
                                 <span class="dh-faq-number">01</span>
-                                <span class="dh-faq-label">How do I register a domain name?</span>
+                                <span class="dh-faq-label"> How do I register a domain with Technofra? </span>
                                 <i class="fa fa-angle-down dh-faq-icon"></i>
                             </summary>
                             <div class="dh-faq-answer">
-                                <p>Choose your preferred name, check availability, and complete the registration process in minutes.</p>
+                                <p> Choose a name, check that it is available and complete registration in minutes. Our team can also connect it to your hosting and email.</p>
                             </div>
                         </details>
                         <details class="dh-faq-item">
                             <summary class="dh-faq-question">
                                 <span class="dh-faq-number">02</span>
-                                <span class="dh-faq-label">What hosting plan is best for a small business?</span>
+                                <span class="dh-faq-label"> Which hosting plan is best for a small business? </span>
                                 <i class="fa fa-angle-down dh-faq-icon"></i>
                             </summary>
                             <div class="dh-faq-answer">
-                                <p>Shared or managed hosting is usually the best starting point for small business websites that need speed, security, and low maintenance.</p>
+                                <p> Shared or managed hosting is usually the best place to start. As your traffic grows, you can move up to VPS or cloud hosting.</p>
                             </div>
                         </details>
                         <details class="dh-faq-item">
                             <summary class="dh-faq-question">
                                 <span class="dh-faq-number">03</span>
-                                <span class="dh-faq-label">Do you provide SSL certificates?</span>
+                                <span class="dh-faq-label">Do you provide SSL certificates? </span>
                                 <i class="fa fa-angle-down dh-faq-icon"></i>
                             </summary>
                             <div class="dh-faq-answer">
-                                <p>Yes, we provide SSL support to help protect customer data, encrypt connections, and improve website trust.</p>
+                                <p>Yes. We provide SSL support to secure your website and protect your visitors' data.</p>
                             </div>
                         </details>
                         <details class="dh-faq-item">
                             <summary class="dh-faq-question">
                                 <span class="dh-faq-number">04</span>
-                                <span class="dh-faq-label">Can I migrate my website to your hosting?</span>
+                                <span class="dh-faq-label"> Can you migrate my existing website to Technofra? </span>
                                 <i class="fa fa-angle-down dh-faq-icon"></i>
                             </summary>
                             <div class="dh-faq-answer">
-                                <p>Yes, we can help move your website, databases, and email configuration with minimal downtime during migration.</p>
+                                <p>Yes. We move your website files, databases and email with minimal downtime.</p>
                             </div>
                         </details>
                         <details class="dh-faq-item">
@@ -1642,16 +1771,19 @@ include __DIR__ . '/header.php';
                                 <i class="fa fa-angle-down dh-faq-icon"></i>
                             </summary>
                             <div class="dh-faq-answer">
-                                <p>Our support team is available to help with setup, renewals, troubleshooting, hosting issues, and general technical guidance.</p>
+                                <p>Yes. Our support covers setup, renewals, troubleshooting and hosting issues.</p>
                             </div>
                         </details>
-                    </div>
-                    <div class="dh-faq-support">
-                        <span class="dh-faq-support-icon"><i class="fa fa-headphones"></i></span>
-                        <div class="dh-faq-support-copy">
-                            <p>Still have questions? We're here to help.</p>
-                            <a href="contact.php">Contact our support team <i class="fa fa-arrow-right"></i></a>
-                        </div>
+                         <details class="dh-faq-item">
+                            <summary class="dh-faq-question">
+                                <span class="dh-faq-number">06</span>
+                                <span class="dh-faq-label">Why choose a domain and hosting provider in Mumbai? </span>
+                                <i class="fa fa-angle-down dh-faq-icon"></i>
+                            </summary>
+                            <div class="dh-faq-answer">
+                                <p>A local provider gives you a team that understands how businesses in India work. With Technofra, your domain, hosting, SSL and email are handled by one team, so you have a single point of contact for everything.</p>
+                            </div>
+                        </details>
                     </div>
                 </div>
                 <div class="dh-faq-media">
