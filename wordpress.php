@@ -1182,6 +1182,33 @@ include __DIR__ . '/header.php';
         }
     }
 
+    .faq-sec5 .faq-content5 .faq-content4 .sec-title {
+        max-width: 100%;
+    }
+
+    .faq-sec5 .faq-content5 .title {
+        font-size: 50px;
+        line-height: 1.2;
+    }
+
+    @media (max-width: 1025px) {
+        .faq-sec5 .faq-content5 .title {
+            font-size: 38px;
+        }
+    }
+
+    @media (max-width: 767px) {
+        .faq-sec5 .faq-content5 .title {
+            font-size: 28px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .faq-sec5 .faq-content5 .title {
+            font-size: 22px;
+        }
+    }
+
     @media (min-width: 1200px) and (max-width: 1400px) {
         .ibt-section-gap {
             padding-top: 50px;
@@ -1245,15 +1272,15 @@ include __DIR__ . '/header.php';
                 <div class="feature-img8">
                     <div class="tab-content" id="myTabContent">
                         <div class="tab-pane fade show active" id="home" role="tabpanel" aria-labelledby="home-tab">
-                            <img src="assets/images/feature/multiple-device-accessibility.png" alt="Multiple device accessibility">
+                            <img src="assets/images/feature/multiple-device-accessibility.webp" alt="Multiple device accessibility">
                             <h4 class="title"></h4>
                         </div>
                         <div class="tab-pane fade" id="profile" role="tabpanel" aria-labelledby="profile-tab">
-                            <img src="assets/images/feature/seo-friendly.png" alt="SEO Friendly">
+                            <img src="assets/images/feature/seo-friendly.webp" alt="SEO Friendly">
                             <h4 class="title"></h4>
                         </div>
                         <div class="tab-pane fade" id="contact" role="tabpanel" aria-labelledby="contact-tab">
-                            <img src="assets/images/feature/low-investment.png" alt="Low Investment, High Return">
+                            <img src="assets/images/feature/low-investment.webp" alt="Low Investment, High Return">
                             <h4 class="title"></h4>
                         </div>
                     </div>
