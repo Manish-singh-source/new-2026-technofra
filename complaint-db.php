@@ -3,24 +3,23 @@
 
 function FragoDb(): mysqli
 {
-    $config = require __DIR__ . '/contact-config.php';
+    // Use the same database connection as the Book Call system.
+    $config = require __DIR__ . '/book-call-config.php';
     $db = $config['db'] ?? [];
 
     $host = trim((string) ($db['host'] ?? '')) ?: 'localhost';
     $port = (int) ($db['port'] ?? 3306);
-    // XAMPP's standard local MySQL account is root with no password. Production
-    // credentials continue to come from contact-config.local.php or environment variables.
+    // Local and live credentials are supplied by book-call-config.local.php
+    // or by the corresponding environment variables.
     $user = (string) ($db['username'] ?? '') ?: 'root';
     $password = (string) ($db['password'] ?? '');
     $database = trim((string) ($db['database'] ?? '')) ?: 'tech_2026_manish';
 
     mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
-    $mysqli = new mysqli($host, $user, $password, '', $port);
+    // The Book Call database already exists and the database user may not have
+    // permission to create databases, so connect directly to it.
+    $mysqli = new mysqli($host, $user, $password, $database, $port);
     $mysqli->set_charset('utf8mb4');
-
-    $safeDatabase = str_replace('`', '``', $database);
-    $mysqli->query("CREATE DATABASE IF NOT EXISTS `{$safeDatabase}` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci");
-    $mysqli->select_db($database);
     $mysqli->query("CREATE TABLE IF NOT EXISTS Frago_complaints (
         id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
         complaint_id VARCHAR(40) NOT NULL UNIQUE,
