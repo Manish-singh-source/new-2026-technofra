@@ -11,7 +11,7 @@ unset($_SESSION['Frago_notice'], $_SESSION['Frago_form']);
 
 function FragoEscape($value): string { return htmlspecialchars((string) $value, ENT_QUOTES, 'UTF-8'); }
 
-$currentPage = basename(parse_url($_SERVER['REQUEST_URI'] ?? '/fragocomplaint.php', PHP_URL_PATH));
+$currentPage = parse_url($_SERVER['REQUEST_URI'] ?? '/fragomatrixcomplaint', PHP_URL_PATH) ?: '/fragomatrixcomplaint';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $fields = [
