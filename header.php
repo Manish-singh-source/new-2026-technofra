@@ -240,7 +240,7 @@
     <?php endif; ?>
 
     <!-- Make these async - only used for specific components -->
-    <!-- adding this for page speed test -->
+    <!-- Async for page speed; omitted when disabled or on social media marketing. -->
     <?php if (empty($disableSwiper) && !$isSmmPage): ?>
         <link rel="stylesheet" href="assets/css/plugins/swiper-bundle.min.css" media="print" onload="this.media='all'">
         <noscript>
@@ -248,7 +248,7 @@
         </noscript>
     <?php endif; ?>
 
-    <!-- adding this for page speed test -->
+    <!-- Async for page speed; omitted when disabled or on social media marketing. -->
     <?php if (empty($disableLightGallery) && !$isSmmPage): ?>
         <link rel="stylesheet" href="assets/css/plugins/lightgallery-bundle.min.css" media="print" onload="this.media='all'">
         <noscript>

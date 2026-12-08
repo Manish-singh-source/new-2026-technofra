@@ -151,7 +151,7 @@
   <!-- Js Plugin -->
   <script src="assets/js/bootstrap.min.js" defer></script>
   <?php if (empty($lightJs)): /* light pages skip slider/animation/smooth-scroll libraries */ ?>
-      <!-- adding this for page speed test -->
+      <!-- Load for page speed unless disabled or on social media marketing. -->
       <?php if (empty($disableSwiper) && basename($_SERVER['SCRIPT_NAME'] ?? '') !== 'social-media-marketing.php'): ?>
           <script src="assets/js/vendor/swiper-bundle.min.js" defer></script>
       <?php endif; ?>

@@ -1,6 +1,7 @@
 <?php
 session_start();
-$pageTitle = 'WordPress Development Services | Custom Websites & Solutions | Technofra';
+$pageTitle = 'WordPress Development Company in Mumbai | Technofra';
+$metaDescription = 'Technofra, a WordPress development company in Mumbai, builds custom, responsive, SEO-friendly websites, WooCommerce stores and plugins. Book a call today.';
 $bookCallStatus = $_SESSION['book_call_status'] ?? null;
 unset($_SESSION['book_call_status']);
 $bodyClass = 'hero-video-page';
@@ -707,11 +708,481 @@ include __DIR__ . '/header.php';
         }
     }
 
-    @media (min-width: 1200px) and (max-width: 1400px) {
-        .feature-img8 img {
-            object-fit: fill;
+    .wp-hero-btns {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px
+    }
+
+    .wp-sec-intro {
+        font-size: 16px;
+        line-height: 30px;
+        font-weight: 500;
+        color: var(--color-content-black2);
+        margin: 16px 0 0
+    }
+
+    .project-sec .wp-sec-intro {
+        color: inherit;
+        opacity: .85;
+        max-width: 760px
+    }
+
+    .wp-why-layout {
+        display: grid;
+        grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr);
+        gap: 48px;
+        align-items: stretch;
+    }
+
+    .wp-why-sidebar {
+        height: 100%;
+        box-sizing: border-box;
+        padding: 36px 32px;
+        border-radius: 28px;
+        background: linear-gradient(180deg, #f6faff 0%, #edf4ff 100%);
+        border: 1px solid #d5e3f6;
+    }
+
+    .wp-why-sidebar .sec-title {
+        margin-bottom: 0;
+    }
+
+    .wp-why-sidebar .sec-title .title {
+        font-size: 34px;
+        line-height: 43px;
+        letter-spacing: -0.02em;
+    }
+
+    .wp-why-desc {
+        margin: 18px 0 0;
+        font-size: 16px;
+        line-height: 28px;
+        font-weight: 500;
+        color: var(--color-content-black2);
+    }
+
+    .wp-why-action {
+        margin-top: 26px;
+    }
+
+    .wp-why-action .ibt-btn {
+        background: var(--color-primary, #003366);
+        color: var(--color-content-white, #fff);
+    }
+
+    .wp-why-action .ibt-btn:hover {
+        background: #1e5fa4;
+        color: #fff;
+    }
+
+    .wp-why-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .wp-why-card {
+        height: 100%;
+        padding: 28px 26px;
+        border-radius: 24px;
+        background: #fff;
+        border: 1px solid #d8e5f5;
+        box-shadow: 0 12px 28px rgba(16, 24, 40, .04);
+        transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    }
+
+    .wp-why-card:hover {
+        transform: translateY(-4px);
+        border-color: #9dc0ec;
+        box-shadow: 0 18px 36px rgba(13, 50, 109, .08);
+    }
+
+    .wp-why-card-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 18px;
+    }
+
+    .wp-why-icon {
+        width: 48px;
+        height: 48px;
+        border-radius: 14px;
+        background: linear-gradient(135deg, #f3f7ff 0%, #e7f0ff 100%);
+        border: 1px solid #cfe0f5;
+        color: #003366;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+    }
+
+    .wp-why-icon svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .wp-why-num {
+        font-size: 13px;
+        font-weight: 700;
+        color: #2c84c8;
+        background: #f4f8ff;
+        border: 1px solid #dce8fa;
+        padding: 4px 11px;
+        border-radius: 999px;
+    }
+
+    .wp-why-card .title {
+        font-size: 19px;
+        font-weight: 600;
+        line-height: 1.35;
+        margin: 0 0 10px;
+        color: var(--color-heading);
+    }
+
+    .wp-why-card p {
+        font-size: 15.5px;
+        line-height: 27px;
+        font-weight: 500;
+        margin: 0;
+        color: var(--color-content-black2);
+    }
+
+    @media (max-width: 1199px) {
+        .wp-why-layout {
+            grid-template-columns: 1fr;
+            gap: 28px;
         }
 
+        .wp-why-sidebar .sec-title .title {
+            font-size: 30px;
+            line-height: 38px;
+        }
+    }
+
+    @media (max-width: 640px) {
+        .wp-why-sidebar {
+            padding: 26px 20px;
+            border-radius: 22px;
+        }
+
+        .wp-why-sidebar .sec-title .title {
+            font-size: 26px;
+            line-height: 34px;
+        }
+
+        .wp-why-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .feature-sec8 .row {
+        align-items: center;
+    }
+
+    .feature-img8 {
+        height: auto;
+        overflow: visible;
+    }
+
+    .feature-img8 .tab-content,
+    .feature-img8 .tab-pane {
+        height: auto;
+    }
+
+    .feature-img8 img {
+        display: block;
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        border-radius: 25px;
+    }
+
+    .feature-tabs8 .sec-title {
+        margin-bottom: 20px;
+    }
+
+    .feature-tabs8 .sec-title .title {
+        font-size: 28px;
+        line-height: 36px;
+        letter-spacing: -0.02em;
+    }
+
+    .feature-tabs8 .sec-title .wp-sec-intro {
+        margin-top: 10px;
+    }
+
+    .feature-tabs8 .feature-block8 .title {
+        font-size: 18px;
+        line-height: 30px;
+    }
+
+    .feature-tabs8 .feature-block8 p {
+        font-size: 15px;
+        line-height: 27px;
+    }
+
+    .feature-tabs8 .nav-tabs8 {
+        margin: 0;
+    }
+
+    @media (max-width: 1200px) {
+        .feature-tabs8 .sec-title .title {
+            font-size: 26px;
+            line-height: 34px;
+        }
+    }
+
+    @media (max-width: 991px) {
+        .feature-img8 {
+            margin-bottom: 40px;
+        }
+    }
+
+    @media (max-width: 767px) {
+        .feature-tabs8 .sec-title .title {
+            font-size: 22px;
+            line-height: 30px;
+        }
+    }
+
+    .wp-services-sec {
+        position: relative;
+        background: #ffffff;
+    }
+
+    .wp-services-sec .container {
+        max-width: 1440px;
+    }
+
+    .wp-services-head {
+        max-width: 820px;
+        margin: 0 auto 48px;
+        text-align: center;
+    }
+
+    .wp-services-head .sec-title {
+        margin-bottom: 0;
+        text-align: center;
+    }
+
+    .wp-services-head .sec-title .title {
+        font-size: 34px;
+        line-height: 44px;
+        letter-spacing: -0.02em;
+        text-align: center;
+    }
+
+    .wp-services-intro {
+        max-width: 680px;
+        margin: 14px auto 0;
+        font-size: 16px;
+        line-height: 28px;
+        font-weight: 500;
+        color: var(--color-content-black2);
+        text-align: center;
+    }
+
+    .wp-flow-wrap {
+        display: flex;
+        align-items: stretch;
+        justify-content: center;
+        padding: 12px 8px 28px;
+    }
+
+    .wp-flow-step {
+        position: relative;
+        flex: 1 1 0;
+        min-width: 0;
+        display: flex;
+    }
+
+    .wp-flow-step+.wp-flow-step {
+        margin-left: -10px;
+    }
+
+    .wp-flow-step.is-down {
+        margin-top: 110px;
+        margin-bottom: 0;
+    }
+
+    .wp-flow-step.is-up {
+        margin-top: 0;
+        margin-bottom: 110px;
+    }
+
+    .wp-flow-card {
+        position: relative;
+        z-index: 2;
+        margin: 11px;
+        width: 100%;
+        border-radius: 18px;
+        background: #fff;
+        padding: 24px 18px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        box-shadow: 0 22px 42px -12px var(--glow);
+        transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .wp-flow-step:hover .wp-flow-card {
+        transform: translateY(-4px);
+    }
+
+    .wp-flow-frame {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 4;
+    }
+
+    .wp-flow-border {
+        position: absolute;
+        inset: 0;
+        border-radius: 26px;
+        border: 2px solid var(--accent);
+    }
+
+    .wp-flow-step.is-down:not(.is-last) .wp-flow-border {
+        clip-path: polygon(0 0, 56% 0, 56% 36%, 100% 36%, 100% 100%, 0 100%);
+    }
+
+    .wp-flow-step.is-up .wp-flow-border {
+        clip-path: polygon(0 0, 100% 0, 100% 64%, 56% 64%, 56% 100%, 0 100%);
+    }
+
+    .wp-flow-arrow {
+        position: absolute;
+        right: -6px;
+        width: 14px;
+        height: 14px;
+        color: var(--accent);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .wp-flow-step.is-down .wp-flow-arrow {
+        top: calc(36% - 7px);
+    }
+
+    .wp-flow-step.is-up .wp-flow-arrow {
+        top: calc(64% - 7px);
+    }
+
+    .wp-flow-icon {
+        width: 34px;
+        height: 34px;
+        color: #111827;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+    }
+
+    .wp-flow-icon svg {
+        width: 28px;
+        height: 28px;
+    }
+
+    .wp-flow-step.is-down .wp-flow-icon {
+        margin-bottom: 14px;
+    }
+
+    .wp-flow-step.is-up .wp-flow-icon {
+        margin-top: 16px;
+    }
+
+    .wp-flow-title {
+        font-size: 15.5px;
+        font-weight: 700;
+        line-height: 1.35;
+        color: var(--accent);
+        margin: 0 0 10px;
+    }
+
+    .wp-flow-desc {
+        font-size: 13px;
+        line-height: 1.62;
+        font-weight: 500;
+        color: #525d6d;
+        margin: 0;
+    }
+
+    @media (max-width: 1199px) {
+        .wp-services-head {
+            max-width: 720px;
+            margin-bottom: 34px;
+        }
+
+        .wp-services-head .sec-title .title {
+            font-size: 30px;
+            line-height: 38px;
+        }
+
+        .wp-flow-wrap {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+            padding: 0;
+        }
+
+        .wp-flow-step+.wp-flow-step {
+            margin-left: 0;
+        }
+
+        .wp-flow-step.is-down,
+        .wp-flow-step.is-up {
+            margin-top: 0;
+            margin-bottom: 0;
+        }
+
+        .wp-flow-step.is-down:not(.is-last) .wp-flow-border,
+        .wp-flow-step.is-up .wp-flow-border {
+            clip-path: none;
+        }
+
+        .wp-flow-arrow {
+            display: none;
+        }
+
+        .wp-flow-step.is-up .wp-flow-icon {
+            order: -1;
+            margin-top: 0;
+            margin-bottom: 14px;
+        }
+
+        .wp-flow-card {
+            padding: 26px 22px;
+        }
+
+        .wp-flow-title {
+            font-size: 17px;
+        }
+
+        .wp-flow-desc {
+            font-size: 14px;
+        }
+    }
+
+    @media (max-width: 767px) {
+        .wp-services-head .sec-title .title {
+            font-size: 26px;
+            line-height: 34px;
+        }
+
+        .wp-flow-wrap {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    @media (min-width: 1200px) and (max-width: 1400px) {
         .ibt-section-gap {
             padding-top: 50px;
             padding-bottom: 50px;
@@ -727,10 +1198,20 @@ include __DIR__ . '/header.php';
 <div class="hero-style13">
     <div class="container">
         <div class="hero-content13">
-            <h1 class="title"> <img src ="./assets/images/new/wordpress.webp" style="width: 100px;"><br>Best WordPress Development Company for Scalable Business Websites
+            <h1 class="title"> <img src="./assets/images/new/wordpress.webp" alt="WordPress" style="width: 100px;"><br>WordPress Development Company in Mumbai for Scalable Business Websites
             </h1>
-            <p>Looking for a reliable WordPress development company? Technofra delivers high-performing, secure, and scalable WordPress solutions tailored to your business needs.
-            </p>
+            <!-- <p class="mb-3">Technofra is a WordPress development company in Mumbai that builds fast, secure and scalable websites for growing businesses. Whether you need a custom WordPress website, an online store or a new plugin, our team handles design, development, SEO and support under one roof.</p> -->
+            <p>Every site we deliver is a responsive WordPress website that looks right on mobile, tablet and desktop. It is also an SEO-friendly WordPress website, built to rank on Google from launch day.</p>
+            <div class="wp-hero-btns">
+                <a href="index.php#book-call-widget" class="ibt-btn">
+                    <span>Book a Call</span>
+                    <i class="icon-arrow-top"></i>
+                </a>
+                <a href="contact.php" class="ibt-btn ibt-btn-outline">
+                    <span>Enquiry Now</span>
+                    <i class="icon-arrow-top"></i>
+                </a>
+            </div>
             <!-- 
             <div class="d-flex align-items-center justify-content-center mt-5">
                 <div class=''>
@@ -762,7 +1243,6 @@ include __DIR__ . '/header.php';
         <div class="row">
             <div class="col-lg-6">
                 <div class="feature-img8">
-                    <div class="empty4"></div>
                     <div class="tab-content" id="myTabContent">
                         <div class="tab-pane fade show active" id="home" role="tabpanel" aria-labelledby="home-tab">
                             <img src="assets/images/feature/multiple-device-accessibility.png" alt="Multiple device accessibility">
@@ -773,7 +1253,7 @@ include __DIR__ . '/header.php';
                             <h4 class="title"></h4>
                         </div>
                         <div class="tab-pane fade" id="contact" role="tabpanel" aria-labelledby="contact-tab">
-                            <img src="assets/images/feature/low-investment.png" alt="AI Agency & Technology HTML Template">
+                            <img src="assets/images/feature/low-investment.png" alt="Low Investment, High Return">
                             <h4 class="title"></h4>
                         </div>
                     </div>
@@ -782,34 +1262,34 @@ include __DIR__ . '/header.php';
             <div class="col-lg-6">
                 <div class="feature-tabs8">
                     <div class="sec-title">
-                        <span class="sub-title">how it works</span>
-                        <h2 class="title animated-heading">Benefits of WordPress Website Development</h2>
+                        <h2 class="title animated-heading">Benefits of Working with a WordPress Development Company</h2>
+                        <p class="wp-sec-intro">A professional WordPress development company turns WordPress's flexibility into a site that loads fast, ranks well and is easy for your team to manage.</p>
                     </div>
                     <ul class="nav nav-tabs8" id="myTab" role="tablist">
                         <li class="nav-item" role="presentation">
                             <a href="#" title="" class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#home" role="tab" aria-controls="home" aria-selected="true">
                                 <div class="feature-block8">
-                                    <img src="assets/images/feature/feature8-1.svg" alt="AI Agency & Technology HTML Template">
-                                    <h4 class="title">01. Multiple device accessibility</h4>
-                                    <p>WordPress is a powerful platform that simplifies creating responsive, mobile-optimized websites for all devices.</p>
+                                    <img src="assets/images/feature/feature8-1.svg" alt="">
+                                    <h3 class="title">Responsive WordPress Website on Every Device</h3>
+                                    <p>We build every responsive WordPress website mobile-first. Layouts, menus and images adapt to any screen, so visitors get the same smooth experience on a phone, tablet or desktop. Google indexes the mobile version of your site first, so this matters for rankings too.</p>
                                 </div>
                             </a>
                         </li>
                         <li class="nav-item" role="presentation">
                             <a href="#" title="" class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile" role="tab" aria-controls="profile" aria-selected="false">
                                 <div class="feature-block8">
-                                    <img src="assets/images/feature/feature8-2.svg" alt="AI Agency & Technology HTML Template">
-                                    <h4 class="title">02. SEO Friendly</h4>
-                                    <p>Building a website is easier with WordPress, thanks to built-in SEO tools that help optimize content for keywords and phrases.</p>
+                                    <img src="assets/images/feature/feature8-2.svg" alt="">
+                                    <h3 class="title">SEO-Friendly WordPress Website from Day One</h3>
+                                    <p>An SEO-friendly WordPress website starts with clean code, fast load times and a clear heading structure. We configure Yoast or Rank Math, XML sitemaps, schema markup and keyword-rich URLs so your pages are ready to rank.</p>
                                 </div>
                             </a>
                         </li>
                         <li class="nav-item" role="presentation">
                             <a href="#" title="" class="nav-link" id="contact-tab" data-bs-toggle="tab" data-bs-target="#contact" role="tab" aria-controls="contact" aria-selected="false">
                                 <div class="feature-block8">
-                                    <img src="assets/images/feature/feature8-3.svg" alt="AI Agency & Technology HTML Template">
-                                    <h4 class="title">03. Low Investment</h4>
-                                    <p>WordPress offers a cost-effective solution for small businesses and helps large businesses save time for other priorities.</p>
+                                    <img src="assets/images/feature/feature8-3.svg" alt="">
+                                    <h3 class="title">Low Investment, High Return</h3>
+                                    <p>WordPress is open source, so there are no licence fees. Small businesses launch at a lower cost, and larger companies save time with reusable themes, plugins and an easy dashboard.</p>
                                 </div>
                             </a>
                         </li>
@@ -828,45 +1308,34 @@ include __DIR__ . '/header.php';
             <div class="ser-info19">
                 <div class="service-block19">
                     <img src="assets/images/service/service/service-s1.png" alt="WordPress Website Design & Development">
-                    <!-- <h4 class="title">Achievements of our startup</h4> -->
+
                 </div>
             </div>
             <div class="ser-info19">
                 <div class="service-block19 v1">
-                    <img src="assets/images/service/service/service-s2.png" alt="AI Agency & Technology HTML Template">
-                    <!-- <h4 class="title2">Aiero</h4> -->
-                </div>
-                <div class="ser-content19">
-                    <div class="ser-counter19">
-                        <div class="counter-box19 m-0">
-                            <span class="counter-number" data-target="150">0</span>
-                            <span class="counter-text">K</span>
-                        </div>
-                        <span class="sub-title">Active users every day</span>
-                    </div>
+                    <img src="assets/images/service/service/service-s2.png" alt="WordPress development">
                 </div>
             </div>
             <div class="ser-info19">
                 <div class="service-block19 v1">
-                    <img src="assets/images/service/service/service-s3.png" alt="AI Agency & Technology HTML Template">
+                    <img src="assets/images/service/service/service-s3.png" alt="WordPress development">
                 </div>
                 <div class="service-block19 m-0">
-                    <img src="assets/images/service/ser19-4.png" alt="AI Agency & Technology HTML Template">
-                    <h4 class="title">Professional team & tech</h4>
+                    <img src="assets/images/service/ser19-4.png" alt="WordPress development team">
                 </div>
             </div>
             <div class="ser-info19">
                 <div class="service-block19 v1">
-                    <img src="assets/images/service/service/service-s4.png" alt="AI Agency & Technology HTML Template">
+                    <img src="assets/images/service/service/service-s4.png" alt="WordPress development">
                 </div>
                 <div class="service-block19 m-0">
-                    <img src="assets/images/service/ser19-6.png" alt="AI Agency & Technology HTML Template">
+                    <img src="assets/images/service/ser19-6.png" alt="WordPress development">
                 </div>
             </div>
             <div class="ser-info19 m-0">
                 <div class="service-block19 v2">
-                    <img src="assets/images/service/service/service-s5.png" alt="AI Agency & Technology HTML Template">
-                    <!-- <h4 class="title">Programming & development</h4> -->
+                    <img src="assets/images/service/service/service-s5.png" alt="WordPress development">
+
                 </div>
             </div>
         </div>
@@ -874,114 +1343,150 @@ include __DIR__ . '/header.php';
 </div>
 
 
-<section class="feature-sec3 ibt-section-gap">
-    <!-- <div class="anim-img"><img src="assets/images/layers/shap.png" alt="AI Agency & Technology HTML Template">
-    </div> -->
+<section class="wp-services-sec ibt-section-gap">
     <div class="container">
-        <div class="title-area">
-            <div class="row">
-                <div class="col-lg-6">
-                    <div class="sec-title">
-                        <span class="sub-title">features</span>
-                        <h2 class="title animated-heading">WordPress Solutions
-                        </h2>
-                        <p class="title-p animated-heading">That Help Your Business Grow</p>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <div class="title-content">
-                        <h4 class="title">Wordpress</h4>
-                        <p>We design, develop and optimize WordPress websites that are fast, secure, scalable and built to convert visitors into customers.</p>
-                    </div>
-                </div>
+        <div class="wp-services-head">
+            <div class="sec-title">
+                <h2 class="title animated-heading">WordPress Development Services That Help Your Business Grow</h2>
             </div>
+            <p class="wp-services-intro">As a full-service WordPress development company, Technofra covers every stage of your website, from first design to long-term care.</p>
         </div>
-        <div class="row">
-            <div class="col-lg-6">
-                <div class="feature-img2">
-                    <div class="tab-content" id="myTabContent">
-                        <div class="tab-pane fade show active" id="home" role="tabpanel" aria-labelledby="home-tab">
-                            <img src="assets/images/feature/feature.png" alt="AI Agency & Technology HTML Template">
-                        </div>
-                        <div class="tab-pane fade" id="profile" role="tabpanel" aria-labelledby="profile-tab">
-                            <img src="assets/images/feature/feature.png" alt="AI Agency & Technology HTML Template">
-                        </div>
-                        <div class="tab-pane fade" id="contact" role="tabpanel" aria-labelledby="contact-tab">
-                            <img src="assets/images/feature/feature.png" alt="AI Agency & Technology HTML Template">
-                        </div>
-                        <div class="tab-pane fade" id="cont" role="tabpanel" aria-labelledby="cont-tab">
-                            <img src="assets/images/feature/feature.png" alt="AI Agency & Technology HTML Template">
-                        </div>
+        <?php
+        $wpServices = [
+            [
+                'pos' => 'is-down',
+                'accent' => '#003366',
+                'glow' => 'rgba(0, 51, 102, 0.24)',
+                'title' => 'Custom WordPress Website Development',
+                'desc' => 'No templates and no shortcuts. We design and code a custom WordPress website around your brand, content and conversion goals. Custom themes and Gutenberg blocks give your team full control without touching code.',
+                'icon' => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>',
+            ],
+            [
+                'pos' => 'is-up',
+                'accent' => '#16a34a',
+                'glow' => 'rgba(22, 163, 74, 0.26)',
+                'title' => 'WordPress E-commerce Development',
+                'desc' => 'Our WordPress e-commerce development service turns WooCommerce into a complete online store. We set up product catalogues, secure checkout, payment gateways, shipping rules and inventory management, as we did for e-commerce clients like WOTM and ISH.',
+                'icon' => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>',
+            ],
+            [
+                'pos' => 'is-down',
+                'accent' => '#0284c7',
+                'glow' => 'rgba(2, 132, 199, 0.26)',
+                'title' => 'WordPress Plugin Development',
+                'desc' => 'When an off-the-shelf plugin can\'t do the job, our WordPress plugin development team builds one that can. We create custom plugins for bookings, CRM and ERP integrations, APIs and custom dashboards, coded to WordPress standards and kept lightweight.',
+                'icon' => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>',
+            ],
+            [
+                'pos' => 'is-up',
+                'accent' => '#8258c8',
+                'glow' => 'rgba(130, 88, 200, 0.28)',
+                'title' => 'Speed & SEO Optimization',
+                'desc' => 'We improve Core Web Vitals, compress images, set up caching and clean up the database so your site loads fast and climbs search rankings.',
+                'icon' => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>',
+            ],
+            [
+                'pos' => 'is-down is-last',
+                'accent' => '#d97706',
+                'glow' => 'rgba(217, 119, 6, 0.26)',
+                'title' => 'WordPress Maintenance Services',
+                'desc' => 'Our WordPress maintenance services keep your site secure after launch, with regular core, theme and plugin updates, backups, malware protection and technical support. Hand the upkeep to us and focus on your business.',
+                'icon' => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>',
+            ],
+        ];
+        ?>
+        <div class="wp-flow-wrap">
+            <?php foreach ($wpServices as $i => $svc): ?>
+                <?php $isUp = ($svc['pos'] === 'is-up'); ?>
+                <?php $isLast = ($i === count($wpServices) - 1); ?>
+                <article class="wp-flow-step <?php echo $svc['pos']; ?>" style="--accent: <?php echo $svc['accent']; ?>; --glow: <?php echo $svc['glow']; ?>;">
+                    <div class="wp-flow-frame" aria-hidden="true">
+                        <div class="wp-flow-border"></div>
+                        <?php if (!$isLast): ?>
+                            <span class="wp-flow-arrow">
+                                <?php if ($isUp): ?>
+                                    <svg viewBox="0 0 12 12" width="12" height="12" fill="currentColor">
+                                        <polygon points="6,11 1,2 11,2" />
+                                    </svg>
+                                <?php else: ?>
+                                    <svg viewBox="0 0 12 12" width="12" height="12" fill="currentColor">
+                                        <polygon points="6,1 11,10 1,10" />
+                                    </svg>
+                                <?php endif; ?>
+                            </span>
+                        <?php endif; ?>
                     </div>
-                </div>
-            </div>
-            <div class="col-lg-6">
-                <div class="feature-tabs">
-                    <ul class="nav nav-tabs" id="myTab" role="tablist">
-                        <li class="nav-item" role="presentation">
-                            <a href="#" title="" class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#home" role="tab" aria-controls="home" aria-selected="true">
-                                <div class="feature-block">
-                                    <img src="assets/images/feature/feature3-1.svg" alt="AI Agency & Technology HTML Template">
-                                    <h4 class="title">WordPress Website Design</h4>
-                                    <p>Modern UI/UX focused websites designed for speed, conversions and brand identity.
-                                    </p>
-                                </div>
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a href="#" title="" class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile" role="tab" aria-controls="profile" aria-selected="false">
-                                <div class="feature-block">
-                                    <img src="assets/images/feature/feature3-2.svg" alt="AI Agency & Technology HTML Template">
-                                    <h4 class="title">Custom WordPress Development</h4>
-                                    <p>Custom themes, plugins and scalable solutions built specifically for your business.
-                                    </p>
-                                </div>
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a href="#" title="" class="nav-link" id="contact-tab" data-bs-toggle="tab" data-bs-target="#contact" role="tab" aria-controls="contact" aria-selected="false">
-                                <div class="feature-block">
-                                    <img src="assets/images/feature/feature3-3.svg" alt="AI Agency & Technology HTML Template">
-                                    <h4 class="title">Speed & SEO Optimization</h4>
-                                    <p>Improve Core Web Vitals, Google rankings and loading speed for better conversions.
-                                    </p>
-                                </div>
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a href="#" class="nav-link" id="cont-tab" data-bs-toggle="tab" data-bs-target="#cont" role="tab" aria-controls="cont" aria-selected="false">
-                                <div class="feature-block">
-                                    <img src="assets/images/feature/feature3-4.svg" alt="AI Agency & Technology HTML Template">
-                                    <h4 class="title">Maintenance & Support</h4>
-                                    <p>Regular updates, backups, malware protection and technical support.
-                                    </p>
-                                </div>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
+                    <div class="wp-flow-card">
+                        <?php if (!$isUp): ?>
+                            <div class="wp-flow-icon"><?php echo $svc['icon']; ?></div>
+                        <?php endif; ?>
+                        <h3 class="wp-flow-title"><?php echo htmlspecialchars($svc['title'], ENT_QUOTES, 'UTF-8'); ?></h3>
+                        <p class="wp-flow-desc"><?php echo htmlspecialchars($svc['desc'], ENT_QUOTES, 'UTF-8'); ?></p>
+                        <?php if ($isUp): ?>
+                            <div class="wp-flow-icon"><?php echo $svc['icon']; ?></div>
+                        <?php endif; ?>
+                    </div>
+                </article>
+            <?php endforeach; ?>
         </div>
     </div>
 </section>
 
 
-<footer class="footer-style2">
-    <div class="footer-top">
-        <div class="container">
-            <div class="footer-content">
-                <div>
-                    <h2 class="title">Enquiry Now or reach out to us today!</h2>
-                    <p class="sub-title">Get Your Quote or Call : +91 8080 80 3374</p>
+<section class="wp-why ibt-section-gapBottom">
+    <div class="container">
+        <div class="wp-why-layout">
+            <div class="wp-why-sidebar">
+                <div class="sec-title">
+                    <h2 class="title animated-heading">Why Choose Technofra as Your WordPress Development Company in Mumbai</h2>
                 </div>
-                <a href="contact.php" title="" class="ibt-btn ibt-btn-outline">
-                    <span>Enquiry Now</span>
-                    <i class="icon-arrow-top"></i>
-                </a>
+                <p class="wp-why-desc">Technofra is a WordPress development company in Mumbai that builds fast, secure and scalable websites for growing businesses. Whether you need a custom WordPress website, an online store or a new plugin, our team handles design, development, SEO and support under one roof.</p>
+                <div class="wp-why-action">
+                    <a href="enquirynow.php" class="ibt-btn">
+                        <span>Discuss Your Project</span>
+                        <i class="icon-arrow-top"></i>
+                    </a>
+                </div>
+            </div>
+            <?php
+            $wpWhyPillars = [
+                [
+                    'Local Mumbai Team',
+                    'Our office is in Kandivali (West), so you can meet us in person and work with a team in your time zone.',
+                    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>',
+                ],
+                [
+                    'Everything in One Place',
+                    'Design, development, SEO, hosting and WordPress maintenance services from a single team.',
+                    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>',
+                ],
+                [
+                    'Built to Perform',
+                    'Every project ships mobile-first, search-ready and tuned for speed.',
+                    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>',
+                ],
+                [
+                    'Proven Across Industries',
+                    'E-commerce stores, business websites and booking platforms, as our portfolio below shows.',
+                    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>',
+                ],
+            ];
+            ?>
+            <div class="wp-why-grid">
+                <?php foreach ($wpWhyPillars as $i => $pillar): ?>
+                    <article class="wp-why-card">
+                        <div class="wp-why-card-top">
+                            <span class="wp-why-icon"><?php echo $pillar[2]; ?></span>
+                            <span class="wp-why-num"><?php echo sprintf('%02d', $i + 1); ?></span>
+                        </div>
+                        <h3 class="title"><?php echo htmlspecialchars($pillar[0], ENT_QUOTES, 'UTF-8'); ?></h3>
+                        <p><?php echo htmlspecialchars($pillar[1], ENT_QUOTES, 'UTF-8'); ?></p>
+                    </article>
+                <?php endforeach; ?>
             </div>
         </div>
     </div>
-</footer>
+</section>
 
 
 
@@ -991,11 +1496,11 @@ include __DIR__ . '/header.php';
             <div class="row align-items-end">
                 <div class="col-xl-8 col-lg-12">
                     <div class="sec-title mb-0 white">
-                        <span class="sub-title">projects</span>
                         <h2 class="title animated-heading">Showcasing Our Creative Excellence</h2>
+                        <p class="wp-sec-intro">See the WordPress websites we've built, from WooCommerce stores like WOTM and ISH to the Urban Sports booking platform and corporate sites for growing brands.</p>
                     </div>
                 </div>
-                <div class="col-xl-4 col-lg-4 col-md-6 col-sm-8">
+                <div class="col-xl-4 col-lg-12">
                     <div class="user-count">
                         <div class="counter-box5">
                             <span class="counter-number" data-target="200">0</span>
@@ -1142,85 +1647,39 @@ include __DIR__ . '/header.php';
                         <div class="sec-title">
                             <h2 class="title animated-heading mb-0">Frequently Asked Questions</h2>
                         </div>
+                        <?php
+                        $wpFaqs = [
+                            ['Why should I hire a WordPress development company in Mumbai?', 'A local team knows your market, works in your time zone and can meet you in person. Technofra handles design, development, SEO and support from our Mumbai office.'],
+                            ['How much does a custom WordPress website cost?', 'Cost depends on the number of pages, design complexity, features and integrations. After a short discovery call, we share a detailed quote and timeline before any work starts.'],
+                            ['Do you offer WordPress e-commerce development?', 'Yes. We build WooCommerce stores with product catalogues, secure payment gateways, shipping, coupons and order management.'],
+                            ['Can you build a custom plugin for my website?', 'Yes. Our WordPress plugin development team builds custom plugins for bookings, integrations, custom post types and business workflows when existing plugins fall short.'],
+                            ['Will my website work on mobile and rank on Google?', 'Yes. Every site we build is mobile-first and fast-loading, with clean code, schema markup, an XML sitemap and on-page SEO set up before launch.'],
+                            ['What do your WordPress maintenance services include?', 'Regular WordPress core, theme and plugin updates, backups, malware protection and technical support.'],
+                            ['How can I secure my WordPress website?', 'Keep WordPress, themes and plugins updated, use strong passwords, install a security plugin, enable SSL and take regular backups. Our maintenance plans can handle all of this for you.'],
+                            ['What is the difference between WordPress.com and WordPress.org?', 'WordPress.com hosts your site for you, with limited control. WordPress.org is self-hosted software that gives you full control over themes, plugins and code, and is the version used for custom business websites.'],
+                        ];
+                        $wpFaqLast = count($wpFaqs) - 1;
+                        ?>
                         <div class="accordion4" id="accordionExample">
-                            <div class="accordion-item">
-                                <h2 class="accordion-header" id="headingOne">
-                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                                        <span class="accordion-title">
-                                            <span class="accordion-number">01</span> What is WordPress, and how does it work?
-                                        </span>
-                                        <i class="fontello icon-button-arrow-down"></i>
-                                    </button>
-                                </h2>
-                                <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
-                                    <div class="accordion-body">
-                                        WordPress is a free, open-source content management system (CMS) that allows you to create and manage websites. It provides themes, plugins, and an intuitive dashboard to customize your site without coding knowledge.
+                            <?php foreach ($wpFaqs as $i => $faq): $n = $i + 1;
+                                $open = $i === 0; ?>
+                                <div class="accordion-item<?php echo $i === $wpFaqLast ? ' mb-0' : ''; ?>">
+                                    <h3 class="accordion-header" id="wpFaqHeading<?php echo $n; ?>">
+                                        <button class="accordion-button<?php echo $open ? '' : ' collapsed'; ?>" type="button" data-bs-toggle="collapse" data-bs-target="#wpFaq<?php echo $n; ?>" aria-expanded="<?php echo $open ? 'true' : 'false'; ?>" aria-controls="wpFaq<?php echo $n; ?>">
+                                            <span class="accordion-title">
+                                                <span class="accordion-number"><?php echo sprintf('%02d', $n); ?></span>
+                                                <?php echo htmlspecialchars($faq[0], ENT_QUOTES, 'UTF-8'); ?>
+                                            </span>
+                                            <i class="fontello icon-button-arrow-down"></i>
+                                        </button>
+                                    </h3>
+                                    <div id="wpFaq<?php echo $n; ?>" class="accordion-collapse collapse<?php echo $open ? ' show' : ''; ?>" aria-labelledby="wpFaqHeading<?php echo $n; ?>" data-bs-parent="#accordionExample">
+                                        <div class="accordion-body">
+                                            <?php echo htmlspecialchars($faq[1], ENT_QUOTES, 'UTF-8'); ?>
+                                        </div>
                                     </div>
                                 </div>
-                            </div>
-                            <div class="accordion-item">
-                                <h2 class="accordion-header" id="headingTwo">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                                        <span class="accordion-title">
-                                            <span class="accordion-number">02</span>
-                                            What is the difference between WordPress.com and WordPress.org?
-                                        </span>
-                                        <i class="fontello icon-button-arrow-down"></i>
-                                    </button>
-                                </h2>
-                                <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
-                                    <div class="accordion-body">
-                                        WordPress.com is a hosted platform where your website is managed for you, while WordPress.org is a self-hosted solution where you need to install and manage WordPress on your own hosting server.
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="accordion-item">
-                                <h2 class="accordion-header" id="headingThree">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-                                        <span class="accordion-title">
-                                            <span class="accordion-number">03</span>
-                                            How do I install a WordPress theme?
-                                        </span>
-                                        <i class="fontello icon-button-arrow-down"></i>
-                                    </button>
-                                </h2>
-                                <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
-                                    <div class="accordion-body">
-                                        You can install a theme by navigating to your WordPress dashboard > Appearance > Themes > Add New, then choose a free theme from the library or upload a premium theme in .zip format.
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="accordion-item">
-                                <h2 class="accordion-header" id="headingfour">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefour" aria-expanded="false" aria-controls="collapsefour">
-                                        <span class="accordion-title">
-                                            <span class="accordion-number">04</span>What are WordPress plugins, and how do I install them?
-                                        </span>
-                                        <i class="fontello icon-button-arrow-down"></i>
-                                    </button>
-                                </h2>
-                                <div id="collapsefour" class="accordion-collapse collapse" aria-labelledby="headingfour" data-bs-parent="#accordionExample">
-                                    <div class="accordion-body">
-                                        Plugins are add-ons that enhance your WordPress site with additional features and functionalities. To install a plugin, go to Plugins > Add New in your dashboard, search for the plugin, or upload a .zip file of the plugin.
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="accordion-item mb-0">
-                                <h2 class="accordion-header" id="headingfive">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefive" aria-expanded="false" aria-controls="collapsefive">
-                                        <span class="accordion-title">
-                                            <span class="accordion-number">05</span>
-                                            How can I secure my WordPress website?
-                                        </span>
-                                        <i class="fontello icon-button-arrow-down"></i>
-                                    </button>
-                                </h2>
-                                <div id="collapsefive" class="accordion-collapse collapse" aria-labelledby="headingfive" data-bs-parent="#accordionExample">
-                                    <div class="accordion-body">
-                                        You can secure your WordPress site by keeping WordPress, themes, and plugins updated, using strong passwords, installing a security plugin (like Wordfence or Sucuri), enabling SSL, and regularly backing up your website.
-                                    </div>
-                                </div>
-                            </div>
+                            <?php endforeach; ?>
                         </div>
                     </div>
                 </div>
@@ -1236,7 +1695,7 @@ include __DIR__ . '/header.php';
         <?php echo htmlspecialchars($bookCallStatus['message']); ?>
     </div>
 <?php endif; ?>
-<section class="eep-hero ibt-section-gapTop" id="book-call-widget">
+<!-- <section class="eep-hero ibt-section-gapTop" id="book-call-widget">
     <div class="eep-container container2">
         <div class="eep-contact-wrap">
             <div class="eep-calendar-card">
@@ -1301,7 +1760,7 @@ include __DIR__ . '/header.php';
             </div>
         </div>
     </div>
-</section>
+</section> -->
 <div class="eep-book-modal" id="bookCallModal" aria-hidden="true">
     <div class="eep-book-modal-dialog">
         <div class="eep-book-modal-head">
