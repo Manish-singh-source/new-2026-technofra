@@ -14,23 +14,25 @@
     $tfReqPath  = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
     $tfReqDir   = substr($tfReqPath, 0, strrpos($tfReqPath, '/') + 1);
     if ($tfReqDir !== $tfSiteBase): ?>
-    <base href="<?php echo htmlspecialchars($tfSiteBase, ENT_QUOTES, 'UTF-8'); ?>">
-    <script>
-        // With <base> set, "#section" links would jump to the home page; keep them on this page.
-        document.addEventListener('click', function(e) {
-            var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
-            if (!a || e.defaultPrevented) return;
-            var h = a.getAttribute('href');
-            e.preventDefault();
-            if (h.length > 1) {
-                var t = document.getElementById(decodeURIComponent(h.slice(1)));
-                if (t) {
-                    t.scrollIntoView({ behavior: 'smooth' });
-                    history.replaceState(null, '', location.pathname + location.search + h);
+        <base href="<?php echo htmlspecialchars($tfSiteBase, ENT_QUOTES, 'UTF-8'); ?>">
+        <script>
+            // With <base> set, "#section" links would jump to the home page; keep them on this page.
+            document.addEventListener('click', function(e) {
+                var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+                if (!a || e.defaultPrevented) return;
+                var h = a.getAttribute('href');
+                e.preventDefault();
+                if (h.length > 1) {
+                    var t = document.getElementById(decodeURIComponent(h.slice(1)));
+                    if (t) {
+                        t.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                        history.replaceState(null, '', location.pathname + location.search + h);
+                    }
                 }
-            }
-        });
-    </script>
+            });
+        </script>
     <?php endif; ?>
     <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') === 'social-media-marketing.php'): ?>
         <link rel="preload"
@@ -181,7 +183,15 @@
 
 
     <!-- Load Font Awesome CSS asynchronously -->
-    <link rel="stylesheet" href="assets/css/font-awesome.min.css" media="print" onload="this.media='all'">
+    <!-- <link rel="stylesheet" href="assets/css/font-awesome.min.css" media="print" onload="this.media='all'"> -->
+
+    <!-- adding this for page speed test -->
+    <?php if (empty($disableLegacyFontAwesome)): ?>
+        <link rel="stylesheet"
+            href="assets/css/font-awesome.min.css"
+            media="print"
+            onload="this.media='all'">
+    <?php endif; ?>
 
     <!-- fontello font css -->
     <link rel="stylesheet" href="assets/css/plugins/fontello-enqueue.css" media="print" onload="this.media='all'">
@@ -230,14 +240,33 @@
     <?php endif; ?>
 
     <!-- Make these async - only used for specific components -->
+<<<<<<< HEAD
+    <!-- <link rel="stylesheet" href="assets/css/plugins/swiper-bundle.min.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="assets/css/plugins/swiper-bundle.min.css">
+    </noscript> -->
+    <!-- adding this for page speed test -->
+    <?php if (empty($disableSwiper)): ?>
+=======
     <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') !== 'social-media-marketing.php'): ?>
+>>>>>>> 37b9b7047a5229dfb720f63ca05766b7c2f29f80
         <link rel="stylesheet" href="assets/css/plugins/swiper-bundle.min.css" media="print" onload="this.media='all'">
         <noscript>
             <link rel="stylesheet" href="assets/css/plugins/swiper-bundle.min.css">
         </noscript>
     <?php endif; ?>
 
+<<<<<<< HEAD
+    <!-- <link rel="stylesheet" href="assets/css/plugins/lightgallery-bundle.min.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="assets/css/plugins/lightgallery-bundle.min.css">
+    </noscript> -->
+
+    <!-- adding this for page speed test -->
+    <?php if (empty($disableLightGallery)): ?>
+=======
     <?php if (basename($_SERVER['SCRIPT_NAME']) !== 'social-media-marketing.php'): ?>
+>>>>>>> 37b9b7047a5229dfb720f63ca05766b7c2f29f80
         <link rel="stylesheet" href="assets/css/plugins/lightgallery-bundle.min.css" media="print" onload="this.media='all'">
         <noscript>
             <link rel="stylesheet" href="assets/css/plugins/lightgallery-bundle.min.css">

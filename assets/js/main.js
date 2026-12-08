@@ -68,7 +68,7 @@ var SideMenu = {
 
     // Sub-menu hover handling
     var subMenus = document.querySelectorAll(
-      ".sub-menu .sub-menu, .menu-style1 > ul > li .sub-menu"
+      ".sub-menu .sub-menu, .menu-style1 > ul > li .sub-menu",
     );
     subMenus.forEach(function (subMenu) {
       var parent = subMenu.parentElement;
@@ -102,7 +102,7 @@ var SideMenu2 = {
         toggle.addEventListener("click", function () {
           var menuName = this.getAttribute("data-menu");
           var menu = document.querySelector(
-            '.side-menu2[data-menu="' + menuName + '"]'
+            '.side-menu2[data-menu="' + menuName + '"]',
           );
 
           if (menu) {
@@ -156,7 +156,9 @@ var SideMenu2 = {
       });
 
       // Side menu dropdown toggle
-      var sideSubMenuLinks = document.querySelectorAll(".side-menu2 .sub-menu > a");
+      var sideSubMenuLinks = document.querySelectorAll(
+        ".side-menu2 .sub-menu > a",
+      );
       sideSubMenuLinks.forEach(function (link) {
         link.addEventListener("click", function (e) {
           e.preventDefault();
@@ -199,7 +201,7 @@ var SideMenu3 = {
     // but is missing a critical component (overlay, toggle, or close button).
     if (!overlay3 || !toggles3.length || !closeBtn3) {
       console.error(
-        "SideMenu3 container found, but some elements not found. Check your selectors: .overlay3, .hamburger3, or .close-btn."
+        "SideMenu3 container found, but some elements not found. Check your selectors: .overlay3, .hamburger3, or .close-btn.",
       );
       return;
     }
@@ -233,7 +235,7 @@ var SideMenu3 = {
 
     // Nested submenu toggle
     var nestedMenuItems = sideMenu3.querySelectorAll(
-      ".inner-menu .sub-menu > a"
+      ".inner-menu .sub-menu > a",
     );
     nestedMenuItems.forEach(function (link) {
       link.addEventListener("click", function (e) {
@@ -314,7 +316,7 @@ var SidebarToggle = {
       ".side-bar2",
       ".sidebar-toggle",
       ".sidebar-close",
-      ".sidebar-overlay"
+      ".sidebar-overlay",
     );
 
     // Sidebar 3
@@ -322,7 +324,7 @@ var SidebarToggle = {
       ".side-bar3",
       ".sidebar-toggle3",
       ".sidebar-close3",
-      ".sidebar-overlay3"
+      ".sidebar-overlay3",
     );
   },
 
@@ -464,7 +466,7 @@ var CounterAnimation = {
             }
           });
         },
-        { threshold: 0.5 }
+        { threshold: 0.5 },
       );
 
       counters.forEach(function (counter) {
@@ -531,7 +533,7 @@ var SearchPopup = {
           : e.target.closest(".popup-search");
         var popupId = button.getAttribute("data-popup");
         var popup = document.querySelector(
-          '.search-popup[data-popup="' + popupId + '"]'
+          '.search-popup[data-popup="' + popupId + '"]',
         );
         if (popup) {
           popup.classList.add("active");
@@ -571,7 +573,7 @@ var SearchPopup = {
           e.stopPropagation();
         }
       },
-      true
+      true,
     ); // Use capture phase to ensure this runs first
   },
 };
@@ -733,7 +735,11 @@ var ActiveMenu = {
         var link = links[i];
         var href = link.getAttribute("href");
         // Same-site links only; link.pathname is already resolved against <base>.
-        if (href && href.charAt(0) !== "#" && link.host === window.location.host) {
+        if (
+          href &&
+          href.charAt(0) !== "#" &&
+          link.host === window.location.host
+        ) {
           var linkPage = pageKey(link.pathname);
           if (linkPage === currentPage) {
             link.classList.add("active");
@@ -790,6 +796,22 @@ var ActiveMenu = {
 // ============================
 
 var GsapAnimations = {
+  // init: function () {
+  //   if (typeof gsap === "undefined" || typeof ScrollTrigger === "undefined")
+  //     return;
+
+  //   gsap.registerPlugin(ScrollTrigger);
+
+  //   this.animateSubtitles();
+  //   this.animateHeadings();
+  //   this.initHeroSlider();
+  //   this.animateContactButtons();
+  //   this.animateDemoImages();
+  //   this.animateSection24();
+  //   this.animateServiceCards();
+  // },
+
+  // adding this for page speed test
   init: function () {
     if (typeof gsap === "undefined" || typeof ScrollTrigger === "undefined")
       return;
@@ -797,7 +819,11 @@ var GsapAnimations = {
     gsap.registerPlugin(ScrollTrigger);
 
     this.animateSubtitles();
-    this.animateHeadings();
+
+    if (!document.body.classList.contains("webdev-deferred-headings")) {
+      this.animateHeadings();
+    }
+
     this.initHeroSlider();
     this.animateContactButtons();
     this.animateDemoImages();
@@ -808,20 +834,23 @@ var GsapAnimations = {
   // =====================================
   // SUBTITLE ANIMATION
   // =====================================
-	  animateSubtitles: function () {
-	    const subtitles = document.querySelectorAll(".sec-title .sub-title");
-	
-	    subtitles.forEach(function (sub) {
-	      const text = sub.textContent.trim().replace(/^\[\s*/, "").replace(/\s*\]$/, "");
-	      sub.innerHTML = '<span class="sub-text">' + text + "</span>";
-	      const innerSpan = sub.querySelector(".sub-text");
-	
-	      gsap.set(innerSpan, {
-	        width: 1,
-	        display: "inline-block",
-	        overflow: "hidden",
-	        whiteSpace: "nowrap",
-	      });
+  animateSubtitles: function () {
+    const subtitles = document.querySelectorAll(".sec-title .sub-title");
+
+    subtitles.forEach(function (sub) {
+      const text = sub.textContent
+        .trim()
+        .replace(/^\[\s*/, "")
+        .replace(/\s*\]$/, "");
+      sub.innerHTML = '<span class="sub-text">' + text + "</span>";
+      const innerSpan = sub.querySelector(".sub-text");
+
+      gsap.set(innerSpan, {
+        width: 1,
+        display: "inline-block",
+        overflow: "hidden",
+        whiteSpace: "nowrap",
+      });
 
       gsap.to(innerSpan, {
         width: innerSpan.scrollWidth,
@@ -913,7 +942,7 @@ var GsapAnimations = {
 
     // Get all elements to animate
     const elements = slide.querySelectorAll(
-      ".title, .hero-btn2 p, .ibt-btn, .exp-box"
+      ".title, .hero-btn2 p, .ibt-btn, .exp-box",
     );
     gsap.set(elements, { y: 50, opacity: 0 });
 
@@ -929,19 +958,19 @@ var GsapAnimations = {
       tl.to(
         paragraph,
         { y: 0, opacity: 1, duration: 0.5, ease: "power3.out" },
-        "-=0.4"
+        "-=0.4",
       );
     if (btn)
       tl.to(
         btn,
         { y: 0, opacity: 1, duration: 0.5, ease: "power3.out" },
-        "-=0.4"
+        "-=0.4",
       );
     if (expBox)
       tl.to(
         expBox,
         { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" },
-        "-=0.3"
+        "-=0.3",
       );
   },
 
@@ -1038,7 +1067,7 @@ var GsapAnimations = {
             toggleActions: "play none none none",
             once: true,
           },
-        }
+        },
       );
     });
   },
@@ -1048,7 +1077,7 @@ var GsapAnimations = {
   // =====================================
   animateServiceCards: function () {
     const serviceCards = document.querySelectorAll(
-      ".ser-card14-card1, .ser-card14-card2, .ser-card14-card3, .ser-card14-card4, .ser-card14-card5"
+      ".ser-card14-card1, .ser-card14-card2, .ser-card14-card3, .ser-card14-card4, .ser-card14-card5",
     );
 
     if (!serviceCards.length) return;
@@ -1070,7 +1099,7 @@ var GsapAnimations = {
             toggleActions: "play none none none",
             once: true,
           },
-        }
+        },
       );
     });
   },
@@ -1600,7 +1629,7 @@ var IsotopeFilter = {
 
       // Default First Active
       var firstItem = document.querySelector(
-        "#custom-filter li:first-child > a"
+        "#custom-filter li:first-child > a",
       );
       if (firstItem) firstItem.classList.add("is-checked");
 
@@ -1634,7 +1663,7 @@ var AieroEffects = {
   init: function () {
     var customCursor = document.querySelector(".custom-cursor");
     var cursorBlocks = document.querySelectorAll(
-      ".project-block8, .project-block7, .project-img10, .test-block5"
+      ".project-block8, .project-block7, .project-img10, .test-block5",
     );
 
     if (customCursor && cursorBlocks.length) {
@@ -1741,7 +1770,7 @@ var ThemeToggle = {
     var body = document.body;
     var themeBtn = document.getElementById("themeBtn");
     var darkModeImages = document.querySelectorAll(
-      ".darkModeTrigger, .darkModeTriggerImg, .darkModeTriggerImg2"
+      ".darkModeTrigger, .darkModeTriggerImg, .darkModeTriggerImg2",
     );
 
     // ✅ Apply stored preferences on page load
@@ -1790,7 +1819,7 @@ var ThemeToggle = {
 var AieroParallax = {
   init: function () {
     const parallaxSections = document.querySelectorAll(
-      ".contact-banner3, .newsletter-banner, .video-banner4"
+      ".contact-banner3, .newsletter-banner, .video-banner4",
     );
     if (!parallaxSections.length) return;
 
@@ -1982,7 +2011,7 @@ var OGLDeformEffect = {
           renderer.render({ scene: mesh });
         }
         update();
-      }
+      },
     );
   },
 };
@@ -2176,57 +2205,102 @@ var LenisScroll = {
 };
 
 // Pure JS modules (NO jQuery dependency)
-function safeInit(fn) { try { fn(); } catch (e) { if (window.console) console.warn("init skipped:", e && e.message); } }
+function safeInit(fn) {
+  try {
+    fn();
+  } catch (e) {
+    if (window.console) console.warn("init skipped:", e && e.message);
+  }
+}
 document.addEventListener("DOMContentLoaded", function () {
   // Side menus (ensure DOM ready and after layout/UI elements)
-  safeInit(function () { SideMenu.init(); });
-  safeInit(function () { SideMenu2.init(); });
-  safeInit(function () { SideMenu3.init(); });
-  safeInit(function () { SidebarToggle.init(); });
+  safeInit(function () {
+    SideMenu.init();
+  });
+  safeInit(function () {
+    SideMenu2.init();
+  });
+  safeInit(function () {
+    SideMenu3.init();
+  });
+  safeInit(function () {
+    SidebarToggle.init();
+  });
 
   // Layout / core
-  safeInit(function () { Preloader.init(); });
-  safeInit(function () { ThemeToggle.init(); });
-  safeInit(function () { StickyHeader.init(); });
-  safeInit(function () { AieroParallax.init(); });
+  safeInit(function () {
+    Preloader.init();
+  });
+  safeInit(function () {
+    ThemeToggle.init();
+  });
+  safeInit(function () {
+    StickyHeader.init();
+  });
+  safeInit(function () {
+    AieroParallax.init();
+  });
 
   // Visual effects / animations
-  safeInit(function () { LenisScroll.init(); });
-  safeInit(function () { GsapAnimations.init(); });
-  safeInit(function () { AieroEffects.init(); });
-  safeInit(function () { OGLDeformEffect.init(".hero-style8", "assets/images/bg/hero8.png"); });
-  safeInit(function () { OGLDeformEffect.init(".main-sec6", "assets/images/bg/intro-bg.png"); });
+  safeInit(function () {
+    LenisScroll.init();
+  });
+  safeInit(function () {
+    GsapAnimations.init();
+  });
+  safeInit(function () {
+    AieroEffects.init();
+  });
+  safeInit(function () {
+    OGLDeformEffect.init(".hero-style8", "assets/images/bg/hero8.png");
+  });
+  safeInit(function () {
+    OGLDeformEffect.init(".main-sec6", "assets/images/bg/intro-bg.png");
+  });
 
   // Media
-  safeInit(function () { VideoModal.init(); });
-  safeInit(function () { LightGalleryInit.init(); });
+  safeInit(function () {
+    VideoModal.init();
+  });
+  safeInit(function () {
+    LightGalleryInit.init();
+  });
 
   // UI components
-  safeInit(function () { SwiperSliders.init(); });
-  safeInit(function () { SignupToggle.init(); });
-  safeInit(function () { ScrollToTop.init(); });
-  safeInit(function () { PasswordToggle.init(); });
-  safeInit(function () { HorizontalScroll.init(); });
-  safeInit(function () { PriceFilter.init(); });
-  safeInit(function () { SearchPopup.init(); });
-  safeInit(function () { ActiveMenu.init(); });
-  safeInit(function () { CounterAnimation.init(); });
-  safeInit(function () { IsotopeFilter.init(); });
+  safeInit(function () {
+    SwiperSliders.init();
+  });
+  safeInit(function () {
+    SignupToggle.init();
+  });
+  safeInit(function () {
+    ScrollToTop.init();
+  });
+  safeInit(function () {
+    PasswordToggle.init();
+  });
+  safeInit(function () {
+    HorizontalScroll.init();
+  });
+  safeInit(function () {
+    PriceFilter.init();
+  });
+  safeInit(function () {
+    SearchPopup.init();
+  });
+  safeInit(function () {
+    ActiveMenu.init();
+  });
+  safeInit(function () {
+    CounterAnimation.init();
+  });
+  safeInit(function () {
+    IsotopeFilter.init();
+  });
 });
-
 
 /**
  * ============================
  * END OF FILE
  * ============================
  */
-
-
-
-
-
-
-
-
-
-
