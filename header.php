@@ -240,33 +240,16 @@
     <?php endif; ?>
 
     <!-- Make these async - only used for specific components -->
-<<<<<<< HEAD
-    <!-- <link rel="stylesheet" href="assets/css/plugins/swiper-bundle.min.css" media="print" onload="this.media='all'">
-    <noscript>
-        <link rel="stylesheet" href="assets/css/plugins/swiper-bundle.min.css">
-    </noscript> -->
-    <!-- adding this for page speed test -->
-    <?php if (empty($disableSwiper)): ?>
-=======
-    <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') !== 'social-media-marketing.php'): ?>
->>>>>>> 37b9b7047a5229dfb720f63ca05766b7c2f29f80
+    <!-- skipped on pages that set $disableSwiper, and on the social media marketing page -->
+    <?php if (empty($disableSwiper) && !$isSmmPage): ?>
         <link rel="stylesheet" href="assets/css/plugins/swiper-bundle.min.css" media="print" onload="this.media='all'">
         <noscript>
             <link rel="stylesheet" href="assets/css/plugins/swiper-bundle.min.css">
         </noscript>
     <?php endif; ?>
 
-<<<<<<< HEAD
-    <!-- <link rel="stylesheet" href="assets/css/plugins/lightgallery-bundle.min.css" media="print" onload="this.media='all'">
-    <noscript>
-        <link rel="stylesheet" href="assets/css/plugins/lightgallery-bundle.min.css">
-    </noscript> -->
-
-    <!-- adding this for page speed test -->
-    <?php if (empty($disableLightGallery)): ?>
-=======
-    <?php if (basename($_SERVER['SCRIPT_NAME']) !== 'social-media-marketing.php'): ?>
->>>>>>> 37b9b7047a5229dfb720f63ca05766b7c2f29f80
+    <!-- skipped on pages that set $disableLightGallery, and on the social media marketing page -->
+    <?php if (empty($disableLightGallery) && !$isSmmPage): ?>
         <link rel="stylesheet" href="assets/css/plugins/lightgallery-bundle.min.css" media="print" onload="this.media='all'">
         <noscript>
             <link rel="stylesheet" href="assets/css/plugins/lightgallery-bundle.min.css">
