@@ -1203,7 +1203,7 @@ include __DIR__ . '/header.php';
             <!-- <p class="mb-3">Technofra is a WordPress development company in Mumbai that builds fast, secure and scalable websites for growing businesses. Whether you need a custom WordPress website, an online store or a new plugin, our team handles design, development, SEO and support under one roof.</p> -->
             <p>Every site we deliver is a responsive WordPress website that looks right on mobile, tablet and desktop. It is also an SEO-friendly WordPress website, built to rank on Google from launch day.</p>
             <div class="wp-hero-btns">
-                <a href="#book-call-widget" class="ibt-btn">
+                <a href="index.php#book-call-widget" class="ibt-btn">
                     <span>Book a Call</span>
                     <i class="icon-arrow-top"></i>
                 </a>
@@ -1442,7 +1442,7 @@ include __DIR__ . '/header.php';
                 </div>
                 <p class="wp-why-desc">Technofra is a WordPress development company in Mumbai that builds fast, secure and scalable websites for growing businesses. Whether you need a custom WordPress website, an online store or a new plugin, our team handles design, development, SEO and support under one roof.</p>
                 <div class="wp-why-action">
-                    <a href="#book-call-widget" class="ibt-btn">
+                    <a href="enquirynow.php" class="ibt-btn">
                         <span>Discuss Your Project</span>
                         <i class="icon-arrow-top"></i>
                     </a>
