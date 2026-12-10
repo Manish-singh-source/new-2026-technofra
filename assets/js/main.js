@@ -820,7 +820,7 @@ var GsapAnimations = {
 
     this.animateSubtitles();
 
-    if (!document.body.classList.contains("webdev-deferred-headings")) {
+    if (!(document.body.classList.contains("webdev-deferred-headings") || document.body.classList.contains("wordpress-deferred-headings"))) {
       this.animateHeadings();
     }
 
@@ -2118,12 +2118,7 @@ var LenisScroll = {
     this.lenis = lenis;
 
     // Smoother RAF loop
-    function raf(time) {
-      lenis.raf(time);
-      requestAnimationFrame(raf);
-    }
-
-    requestAnimationFrame(raf);
+    
 
     // Integrate with GSAP ScrollTrigger
     lenis.on("scroll", ScrollTrigger.update);

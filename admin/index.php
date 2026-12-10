@@ -8,9 +8,9 @@ if (empty($_SESSION['Frago_admin_csrf'])) {
     $_SESSION['Frago_admin_csrf'] = bin2hex(random_bytes(32));
 }
 
-$adminActionUrl = strtok($_SERVER['REQUEST_URI'] ?? '/fragomatrixcomplaint/admin', '?');
+$adminActionUrl = strtok($_SERVER['REQUEST_URI'] ?? '/fragomatrixits/admin', '?');
 $projectBase = '';
-if (preg_match('#^(.*)/fragomatrixcomplaint(?:\.php)?/admin(?:/register)?/?$#', $adminActionUrl, $matches)) {
+if (preg_match('#^(.*)/fragomatrixits(?:\.php)?/admin(?:/register)?/?$#', $adminActionUrl, $matches)) {
     $projectBase = rtrim($matches[1], '/');
 } elseif (preg_match('#^(.*)/admin/?$#', $adminActionUrl, $matches)) {
     $projectBase = rtrim($matches[1], '/');
