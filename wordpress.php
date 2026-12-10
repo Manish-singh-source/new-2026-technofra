@@ -4,7 +4,8 @@ $pageTitle = 'WordPress Development Company in Mumbai | Technofra';
 $metaDescription = 'Technofra, a WordPress development company in Mumbai, builds custom, responsive, SEO-friendly websites, WooCommerce stores and plugins. Book a call today.';
 $bookCallStatus = $_SESSION['book_call_status'] ?? null;
 unset($_SESSION['book_call_status']);
-$bodyClass = 'hero-video-page';
+$bodyClass = 'hero-video-page wordpress-deferred-headings';
+$disableLightGallery = true;
 include __DIR__ . '/header.php';
 ?>
 <style>
@@ -1272,15 +1273,15 @@ include __DIR__ . '/header.php';
                 <div class="feature-img8">
                     <div class="tab-content" id="myTabContent">
                         <div class="tab-pane fade show active" id="home" role="tabpanel" aria-labelledby="home-tab">
-                            <img src="assets/images/feature/multiple-device-accessibility.webp" alt="Multiple device accessibility">
+                            <img src="assets/images/feature/multiple-device-accessibility.png" alt="Multiple device accessibility" loading="lazy" decoding="async">
                             <h4 class="title"></h4>
                         </div>
                         <div class="tab-pane fade" id="profile" role="tabpanel" aria-labelledby="profile-tab">
-                            <img src="assets/images/feature/seo-friendly.webp" alt="SEO Friendly">
+                            <img src="assets/images/feature/seo-friendly.png" alt="SEO Friendly" loading="lazy" decoding="async">
                             <h4 class="title"></h4>
                         </div>
                         <div class="tab-pane fade" id="contact" role="tabpanel" aria-labelledby="contact-tab">
-                            <img src="assets/images/feature/low-investment.webp" alt="Low Investment, High Return">
+                            <img src="assets/images/feature/low-investment.png" alt="Low Investment, High Return" loading="lazy" decoding="async">
                             <h4 class="title"></h4>
                         </div>
                     </div>
@@ -1334,34 +1335,34 @@ include __DIR__ . '/header.php';
         <div class="ser-box19">
             <div class="ser-info19">
                 <div class="service-block19">
-                    <img src="assets/images/service/service/service-s1.png" alt="WordPress Website Design & Development">
+                    <img src="assets/images/service/service/service-s1.png" alt="WordPress Website Design & Development" loading="lazy" decoding="async">
 
                 </div>
             </div>
             <div class="ser-info19">
                 <div class="service-block19 v1">
-                    <img src="assets/images/service/service/service-s2.png" alt="WordPress development">
+                    <img src="assets/images/service/service/service-s2.png" alt="WordPress development" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="ser-info19">
                 <div class="service-block19 v1">
-                    <img src="assets/images/service/service/service-s3.png" alt="WordPress development">
+                    <img src="assets/images/service/service/service-s3.png" alt="WordPress development" loading="lazy" decoding="async">
                 </div>
                 <div class="service-block19 m-0">
-                    <img src="assets/images/service/ser19-4.png" alt="WordPress development team">
+                    <img src="assets/images/service/ser19-4.png" alt="WordPress development team" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="ser-info19">
                 <div class="service-block19 v1">
-                    <img src="assets/images/service/service/service-s4.png" alt="WordPress development">
+                    <img src="assets/images/service/service/service-s4.png" alt="WordPress development" loading="lazy" decoding="async">
                 </div>
                 <div class="service-block19 m-0">
-                    <img src="assets/images/service/ser19-6.png" alt="WordPress development">
+                    <img src="assets/images/service/ser19-6.png" alt="WordPress development" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="ser-info19 m-0">
                 <div class="service-block19 v2">
-                    <img src="assets/images/service/service/service-s5.png" alt="WordPress development">
+                    <img src="assets/images/service/service/service-s5.png" alt="WordPress development" loading="lazy" decoding="async">
 
                 </div>
             </div>
@@ -1832,4 +1833,66 @@ include __DIR__ . '/header.php';
 
 
 <script src='assets/js/book-call-widget.js' defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const headings = document.querySelectorAll(
+        ".wordpress-deferred-headings .title.animated-heading"
+    );
+
+    if (!headings.length || !window.gsap || !window.ScrollTrigger) {
+        return;
+    }
+
+    const initialized = new WeakSet();
+
+    function animateHeading(title) {
+        if (initialized.has(title)) return;
+        initialized.add(title);
+
+        const words = title.textContent.trim().split(/\s+/);
+
+        title.innerHTML = words.map(function (word) {
+            const letters = word.split("").map(function (letter) {
+                return '<span class="letter">' + letter + '</span>';
+            }).join("");
+
+            return '<span class="word">' + letters + '</span>';
+        }).join('<span class="space"> </span>');
+
+        gsap.from(title.querySelectorAll(".letter"), {
+            y: 40,
+            opacity: 0,
+            stagger: 0.04,
+            duration: 0.9,
+            ease: "power3.out",
+            delay: 0.3,
+            scrollTrigger: {
+                trigger: title,
+                start: "top 85%",
+                once: true
+            }
+        });
+    }
+
+    if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (!entry.isIntersecting) return;
+
+                animateHeading(entry.target);
+                observer.unobserve(entry.target);
+            });
+        }, {
+            rootMargin: "200px 0px",
+            threshold: 0
+        });
+
+        headings.forEach(function (heading) {
+            observer.observe(heading);
+        });
+    } else {
+        headings.forEach(animateHeading);
+    }
+});
+</script>
 <?php include __DIR__ . '/footer.php'; ?>
