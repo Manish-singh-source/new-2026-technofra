@@ -11,9 +11,9 @@ unset($_SESSION['Frago_notice'], $_SESSION['Frago_form']);
 
 function FragoEscape($value): string { return htmlspecialchars((string) $value, ENT_QUOTES, 'UTF-8'); }
 
-$currentPage = parse_url($_SERVER['REQUEST_URI'] ?? '/fragomatrixcomplaint', PHP_URL_PATH) ?: '/fragomatrixcomplaint';
+$currentPage = parse_url($_SERVER['REQUEST_URI'] ?? '/fragomatrixits', PHP_URL_PATH) ?: '/fragomatrixits';
 $projectBase = '';
-if (preg_match('#^(.*)/fragomatrixcomplaint(?:\.php)?/?$#', $currentPage, $matches)) {
+if (preg_match('#^(.*)/fragomatrixits(?:\.php)?/?$#', $currentPage, $matches)) {
     $projectBase = rtrim($matches[1], '/');
 }
 $assetBase = $projectBase . '/assets';
