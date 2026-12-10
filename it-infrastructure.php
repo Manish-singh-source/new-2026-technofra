@@ -1,5 +1,6 @@
 <?php
-$pageTitle = 'IT Infrastructure || Technofra Website';
+$pageTitle = 'IT Infrastructure Services in Mumbai | Technofra';
+$metaDescription = 'Technofra offers IT infrastructure solutions in Mumbai: server management, cloud infrastructure services, networking and IT support in Kandivali West.';
 $bodyClass = 'hero-video-page';
 include __DIR__ . '/header.php';
 ?>
@@ -163,6 +164,11 @@ include __DIR__ . '/header.php';
         line-height: 1.08;
         font-weight: 800;
         letter-spacing: -0.04em;
+    }
+
+    .it-infra-overview__solutions-title {
+        margin: 36px 0 30px;
+        text-align: center;
     }
 
     .it-infra-overview__title-accent {
@@ -997,6 +1003,7 @@ include __DIR__ . '/header.php';
             max-width: 210px;
         }
     }
+
 </style>
 
 <section class="it-infra-hero">
@@ -1004,10 +1011,9 @@ include __DIR__ . '/header.php';
         <div class="row it-infra-hero__row">
             <div class="col-lg-5">
                 <div class="it-infra-hero__content">
-                    <h1 class="it-infra-hero__title">IT Infrastructure Services &amp; Solutions</h1>
+                    <h1 class="it-infra-hero__title"> IT Infrastructure Services in Mumbai</h1>
                     <p class="it-infra-hero__text">
-                        Secure, scalable, and reliable technology solutions for modern businesses with cloud readiness,
-                        network support, and infrastructure management.
+                       Secure, scalable and reliable IT Infrastructure Solutions in Mumbai for growing businesses. We cover cloud readiness, networking, server management and ongoing support.
                     </p>
                     <a href="contact.php" class="it-infra-hero__btn">
                         <span>Contact Us</span>
@@ -1031,14 +1037,14 @@ include __DIR__ . '/header.php';
         <div class="it-infra-overview__panel">
             <div class="row align-items-center">
                 <div class="col-lg-6">
-                    <span class="it-infra-overview__eyebrow">Welcome To Technofra</span>
+                    
                     <h2 class="it-infra-overview__title">
-                        Powering Businesses with Reliable IT Infrastructure
+                           Powering Businesses with Reliable IT Infrastructure Services in Mumbai
+
                         <span class="it-infra-overview__title-accent">Solutions</span>
                     </h2>
                     <p class="it-infra-overview__text">
-                        We design, deploy, and manage secure and scalable IT infrastructure that keeps your business
-                        running smoothly, efficiently, and future-ready.
+                       Technofra designs, deploys and manages secure, scalable IT environments that keep your business running smoothly and ready for growth
                     </p>
 
                     <div class="it-infra-overview__stats">
@@ -1049,7 +1055,7 @@ include __DIR__ . '/header.php';
                             <div class="it-infra-overview__stat-content">
                                 <strong>14+</strong>
                                 <span>Years of Experience</span>
-                                <p>Delivering robust IT infrastructure solutions across industries.</p>
+                                <p> we provide end-to-end IT Infrastructure Management Services, from planning and hardware setup to cloud migration and 24/7 monitoring. Your team can focus on the business while we look after the technology.</p>
                             </div>
                         </div>
 
@@ -1078,14 +1084,16 @@ include __DIR__ . '/header.php';
                 </div>
             </div>
 
+            <h2 class="it-infra-overview__title it-infra-overview__solutions-title">Our IT Infrastructure Solutions</h2>
             <div class="it-infra-overview__cards">
                 <div class="it-infra-overview__card">
                     <div class="it-infra-overview__card-icon">
                         <i class="fas fa-cloud"></i>
                     </div>
                     <div>
+                         
                         <h3>Cloud Infrastructure</h3>
-                        <p>Build and scale with secure, flexible cloud solutions.</p>
+                        <p>Flexible, secure cloud setups, migrations and hybrid environments that grow with your business.</p>
                     </div>
                 </div>
 
@@ -1095,7 +1103,7 @@ include __DIR__ . '/header.php';
                     </div>
                     <div>
                         <h3>Network Solutions</h3>
-                        <p>High-performance networks designed for reliability.</p>
+                        <p>Fast, reliable LAN, WAN and Wi-Fi networks from a trusted IT Networking Company in Mumbai.</p>
                     </div>
                 </div>
 
@@ -1105,7 +1113,7 @@ include __DIR__ . '/header.php';
                     </div>
                     <div>
                         <h3>Data Security</h3>
-                        <p>Protect your data with advanced security and compliance.</p>
+                        <p>Firewalls, endpoint protection and compliance-ready security for your critical data.</p>
                     </div>
                 </div>
 
@@ -1115,7 +1123,7 @@ include __DIR__ . '/header.php';
                     </div>
                     <div>
                         <h3>IT Support &amp; Management</h3>
-                        <p>24/7 monitoring and support to keep your systems running.</p>
+                        <p> Round-the-clock monitoring, helpdesk and on-site IT Support Services in Kandivali West and across Mumbai.</p>
                     </div>
                 </div>
             </div>
@@ -1127,9 +1135,8 @@ include __DIR__ . '/header.php';
     <div class="container">
         <div class="it-infra-services__panel">
             <div class="it-infra-services__head">
-                <span class="it-infra-services__eyebrow">Why Choose Us</span>
-                <h2 class="it-infra-services__title">Reliable IT Infrastructure Services</h2>
-                <p class="it-infra-services__text">End-to-end solutions that keep your business secure, connected, and scalable.</p>
+                <h2 class="it-infra-services__title"> Reliable IT Infrastructure Management Services</h2>
+                   
             </div>
 
             <div class="it-infra-services__grid">
@@ -1138,7 +1145,7 @@ include __DIR__ . '/header.php';
                         <div class="it-infra-services__icon"><i class="fas fa-network-wired"></i></div>
                         <div>
                             <h3>Network Infrastructure</h3>
-                            <p>Design and optimize stable enterprise networks.</p>
+                            <p> Design, cabling and optimisation of enterprise networks. As an experienced IT Networking Company in Mumbai, we build networks that stay fast and secure.</p>
                         </div>
                     </div>
 
@@ -1146,7 +1153,7 @@ include __DIR__ . '/header.php';
                         <div class="it-infra-services__icon"><i class="fas fa-cloud"></i></div>
                         <div>
                             <h3>Cloud Services</h3>
-                            <p>Flexible cloud solutions for growth and agility.</p>
+                            <p>Cloud Infrastructure Services on leading platforms, covering setup, migration, cost control and management.</p>
                         </div>
                     </div>
 
@@ -1154,7 +1161,7 @@ include __DIR__ . '/header.php';
                         <div class="it-infra-services__icon"><i class="fas fa-server"></i></div>
                         <div>
                             <h3>Server Management</h3>
-                            <p>Monitor and maintain high-performance servers.</p>
+                            <p>Proactive Server Management Services including installation, patching, performance tuning, virtualisation and 24/7 health monitoring.</p>
                         </div>
                     </div>
                 </div>
@@ -1168,12 +1175,21 @@ include __DIR__ . '/header.php';
                     </div>
                 </div>
 
+                  <div class="it-infra-services__list">
+                    <div class="it-infra-services__item">
+                        <div class="it-infra-services__icon"><i class="fas fa-database"></i></div>
+                        <div>
+                            <h3>IT Hardware & Networking: </h3>
+                            <p> End-to-end IT Hardware and Networking Solutions: servers, desktops, routers, switches, firewalls and structured cabling, supplied, installed and maintained.</p>
+                        </div>
+                    </div>
+
                 <div class="it-infra-services__list">
                     <div class="it-infra-services__item">
                         <div class="it-infra-services__icon"><i class="fas fa-database"></i></div>
                         <div>
                             <h3>Data Storage and Backup</h3>
-                            <p>Protect critical data with secure backup systems.</p>
+                            <p>Automated backups, NAS/SAN storage and disaster-recovery plans to protect your data.</p>
                         </div>
                     </div>
 
@@ -1181,7 +1197,7 @@ include __DIR__ . '/header.php';
                         <div class="it-infra-services__icon"><i class="fas fa-shield-alt"></i></div>
                         <div>
                             <h3>Security Solutions</h3>
-                            <p>Strengthen infrastructure with advanced protection.</p>
+                            <p> Multi-layered protection for networks, servers and endpoints.</p>
                         </div>
                     </div>
 
@@ -1189,7 +1205,7 @@ include __DIR__ . '/header.php';
                         <div class="it-infra-services__icon"><i class="fas fa-user-cog"></i></div>
                         <div>
                             <h3>IT Consulting and Strategy</h3>
-                            <p>Align technology planning with business goals.</p>
+                            <p>Technology roadmaps that match your infrastructure to your business goals.</p>
                         </div>
                     </div>
                 </div>
@@ -1203,7 +1219,7 @@ include __DIR__ . '/header.php';
             <div class="it-infra-strategy__head">
                 <span class="it-infra-strategy__badge">
                     <i class="fas fa-check-circle"></i>
-                    <span>Strategy</span>
+                    
                 </span>
                 <h2 class="it-infra-strategy__title">
                     Empowering Businesses with Reliable
@@ -1217,7 +1233,7 @@ include __DIR__ . '/header.php';
                     <div class="it-infra-strategy__step">01</div>
                     <h3>Infrastructure Planning</h3>
                     <div class="it-infra-strategy__line"></div>
-                    <p>We assess your business needs and design a robust IT infrastructure strategy that ensures performance, security, and scalability.</p>
+                    <p>We study your business needs and design a plan for performance, security and scalability.</p>
                 </div>
 
                 <div class="it-infra-strategy__card it-infra-strategy__card--active">
@@ -1225,7 +1241,7 @@ include __DIR__ . '/header.php';
                     <div class="it-infra-strategy__step">02</div>
                     <h3>Deployment &amp; Integration</h3>
                     <div class="it-infra-strategy__line"></div>
-                    <p>We deploy and integrate reliable infrastructure solutions including networks, servers, cloud, and security to keep your operations running smoothly.</p>
+                    <p>We deploy networks, servers, cloud and security systems with minimal disruption to your operations.</p>
                 </div>
 
                 <div class="it-infra-strategy__card">
@@ -1233,7 +1249,42 @@ include __DIR__ . '/header.php';
                     <div class="it-infra-strategy__step">03</div>
                     <h3>Management &amp; Optimization</h3>
                     <div class="it-infra-strategy__line"></div>
-                    <p>We continuously monitor, manage, and optimize your IT environment to ensure reliability, security, and maximum efficiency.</p>
+                    <p>Our IT Infrastructure Management Services continuously monitor, manage and fine-tune your environment.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="it-infra-strategy">
+    <div class="container">
+        <div class="it-infra-strategy__inner">
+            <div class="it-infra-strategy__head">
+                <h2 class="it-infra-strategy__title">Empowering Businesses with Scalable IT Infrastructure Solutions in Mumbai</h2>
+            </div>
+
+            <div class="it-infra-strategy__grid">
+                <div class="it-infra-strategy__card">
+                    <img src="assets/images/it-infrastructure/ii1.png" alt="Infrastructure planning" class="it-infra-strategy__visual">
+                    <div class="it-infra-strategy__step">01</div>
+                    <h3>Infrastructure Planning</h3>
+                    <div class="it-infra-strategy__line"></div>
+                    <p>We study your business needs and design a plan for performance, security and scalability.</p>
+                </div>
+
+                <div class="it-infra-strategy__card it-infra-strategy__card--active">
+                    <img src="assets/images/it-infrastructure/ii2.png" alt="Deployment and integration" class="it-infra-strategy__visual">
+                    <div class="it-infra-strategy__step">02</div>
+                    <h3>Deployment &amp; Integration</h3>
+                    <div class="it-infra-strategy__line"></div>
+                    <p>We deploy networks, servers, cloud and security systems with minimal disruption to your operations.</p>
+                </div>
+
+                <div class="it-infra-strategy__card">
+                    <img src="assets/images/it-infrastructure/ii3.png" alt="Management and optimisation" class="it-infra-strategy__visual">
+                    <div class="it-infra-strategy__step">03</div>
+                    <h3>Management &amp; Optimisation</h3>
+                    <div class="it-infra-strategy__line"></div>
+                    <p>Our IT Infrastructure Management Services continuously monitor, manage and fine-tune your environment.</p>
                 </div>
             </div>
         </div>
