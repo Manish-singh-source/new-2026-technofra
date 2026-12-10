@@ -895,7 +895,7 @@
     .crm-hero-bg {
         min-height: 650px;
         padding-top: 80px;
-        background: url('../images/bg/banner_crm2.png') center top / cover no-repeat;
+        background: url('../images/bg/banner_crm2.webp') center top / cover no-repeat;
     }
 
     .crm-content {
@@ -1791,5 +1791,23 @@
 @media (prefers-reduced-motion: reduce) {
     .tf-crm-showcase-pagination .swiper-pagination-bullet {
         transition: none;
+    }
+}
+
+/* CRM FAQ VIEWPORT ANIMATION OPTIMIZATION */
+@media (prefers-reduced-motion: no-preference) {
+    .tf-crm-page .tf-crm-faq-track {
+        animation-play-state: paused;
+    }
+
+    .tf-crm-page .tf-crm-faq.crm-faq-in-view .tf-crm-faq-track {
+        animation-play-state: running;
+    }
+
+    .tf-crm-page .tf-crm-faq.crm-faq-in-view
+    .tf-crm-faq-marquee:hover .tf-crm-faq-track,
+    .tf-crm-page .tf-crm-faq.crm-faq-in-view
+    .tf-crm-faq-marquee:focus-within .tf-crm-faq-track {
+        animation-play-state: paused;
     }
 }

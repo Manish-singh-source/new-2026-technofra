@@ -2,6 +2,7 @@
 $pageTitle = 'CRM Development Company in Mumbai | Custom CRM | Technofra';
 $metaDescription = 'Looking for a CRM Development Company in Mumbai? Technofra builds custom CRM software that tracks leads, automates follow-ups and grows sales. Get a quote.';
 $bodyClass = 'hero-video-page crm-development-page';
+$disableLightGallery = true;
 $pageStylesheet = 'assets/css/crm-development.css?v=' . (int) filemtime(__DIR__ . '/assets/css/crm-development.css');
 include __DIR__ . '/header.php';
 ?>
@@ -180,7 +181,7 @@ include __DIR__ . '/header.php';
                             <p>We build for this reality. Expect WhatsApp-first follow-ups, rupee-based quotations, Tally sync and lead sources that Indian businesses rely on every day. That's the difference a local partner makes.</p>
                         </div>
                         <div class="tf-crm-showcase-media tf-crm-showcase-media--contain">
-                            <img src="assets/images/crm3.png" alt="Custom CRM dashboard overview">
+                            <img loading="lazy" decoding="async" src="assets/images/crm3.png" alt="Custom CRM dashboard overview">
                         </div>
                     </div>
                 </div>
@@ -193,7 +194,7 @@ include __DIR__ . '/header.php';
                             <p>There's real value in working with CRM Software Developers in Mumbai who share your time zone, your language and your city's way of doing business. You can walk into our Kandivali office, sit with the people writing your code, and sort out a question over chai instead of a week-long email thread. We understand GST invoicing, Indian payment gateways, regional-language needs and the WhatsApp-first way most Indian customers like to talk.</p>
                         </div>
                         <div class="tf-crm-showcase-media">
-                            <img src="assets/images/new/best-digital-marketing-agency-in-mumbai-team.webp" alt="CRM development team collaborating in Mumbai office">
+                            <img loading="lazy" decoding="async" src="assets/images/new/best-digital-marketing-agency-in-mumbai-team.webp" alt="CRM development team collaborating in Mumbai office">
                         </div>
                     </div>
                 </div>
@@ -281,7 +282,7 @@ include __DIR__ . '/header.php';
 
                     <div class="tf-crm-showcase-media tf-crm-showcase-media--contain">
 
-                        <img src="assets/images/crm3.png"
+                        <img loading="lazy" decoding="async" src="assets/images/crm3.png"
                             alt="Custom CRM dashboard overview">
 
                     </div>
@@ -359,7 +360,7 @@ include __DIR__ . '/header.php';
 
                     <div class="tf-crm-showcase-media">
 
-                        <img src="assets/images/new/best-digital-marketing-agency-in-mumbai-team.webp"
+                        <img loading="lazy" decoding="async" src="assets/images/new/best-digital-marketing-agency-in-mumbai-team.webp"
                             alt="CRM development team collaborating in Mumbai office">
 
                     </div>
@@ -577,9 +578,14 @@ include __DIR__ . '/header.php';
     document.addEventListener('DOMContentLoaded', function() {
         if (typeof Swiper !== 'function') return;
 
-        const carousel = document.getElementById('crm-why');
-        if (carousel) {
-            new Swiper(carousel.querySelector('.tf-crm-why-slider'), {
+        function initWhySlider() {
+            const carousel = document.getElementById('crm-why');
+            if (!carousel) return;
+
+            const slider = carousel.querySelector('.tf-crm-why-slider');
+            if (!slider || slider.swiper) return;
+
+            new Swiper(slider, {
                 slidesPerView: 1,
                 spaceBetween: 12,
                 speed: 650,
@@ -603,9 +609,14 @@ include __DIR__ . '/header.php';
             });
         }
 
-        const showcaseBanner = document.getElementById('crm-showcase-banner');
-        if (showcaseBanner) {
-            new Swiper(showcaseBanner.querySelector('.tf-crm-showcase-slider'), {
+        function initShowcaseSlider() {
+            const showcaseBanner = document.getElementById('crm-showcase-banner');
+            if (!showcaseBanner) return;
+
+            const slider = showcaseBanner.querySelector('.tf-crm-showcase-slider');
+            if (!slider || slider.swiper) return;
+
+            new Swiper(slider, {
                 slidesPerView: 1,
                 speed: 650,
                 loop: true,
@@ -623,8 +634,69 @@ include __DIR__ . '/header.php';
                 }
             });
         }
-    });
 
+        const sliders = [
+            {
+                element: document.getElementById('crm-why'),
+                initialize: initWhySlider
+            },
+            {
+                element: document.getElementById('crm-showcase-banner'),
+                initialize: initShowcaseSlider
+            }
+        ];
+
+        if (!('IntersectionObserver' in window)) {
+            sliders.forEach(item => item.initialize());
+            return;
+        }
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+
+                const item = sliders.find(
+                    slider => slider.element === entry.target
+                );
+
+                if (!item) return;
+
+                item.initialize();
+                observer.unobserve(entry.target);
+            });
+        }, {
+            rootMargin: '400px 0px',
+            threshold: 0
+        });
+
+        sliders.forEach(item => {
+            if (item.element) observer.observe(item.element);
+        });
+    });
+    // CRM FAQ VIEWPORT ANIMATION CONTROL
+    (function() {
+        const faq = document.querySelector('.tf-crm-faq');
+        if (!faq) return;
+
+        if (!('IntersectionObserver' in window)) {
+            faq.classList.add('crm-faq-in-view');
+            return;
+        }
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                faq.classList.toggle(
+                    'crm-faq-in-view',
+                    entry.isIntersecting
+                );
+            });
+        }, {
+            rootMargin: '300px 0px',
+            threshold: 0
+        });
+
+        observer.observe(faq);
+    })();
     if (window.matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches) {
         const banner = document.querySelector('.crm-hero-bg');
         const copy = banner.querySelector('.crm-content');

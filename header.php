@@ -6,6 +6,7 @@
 
 <head>
     <meta charset="UTF-8">
+
     <?php
     // Folder-style addresses (e.g. /ppc-company-mumbai/) make the browser resolve relative
     // paths like "assets/css/..." against that folder, so CSS, images and links 404.
@@ -33,6 +34,12 @@
                 }
             });
         </script>
+    <?php endif; ?>
+    <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') === 'crm-development.php'): ?>
+        <link rel="preload"
+              as="image"
+              href="<?php echo htmlspecialchars($tfSiteBase, ENT_QUOTES, 'UTF-8'); ?>assets/images/bg/banner_crm2.webp"
+              fetchpriority="high">
     <?php endif; ?>
     <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') === 'social-media-marketing.php'): ?>
         <link rel="preload"
@@ -157,6 +164,12 @@
     <!-- favicon -->
     <link rel="icon" type="image/png" href="assets/images/favicon.ico">
 
+    <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') === 'crm-development.php'): ?>
+        <link rel="preload"
+              as="image"
+              href="<?php echo htmlspecialchars($tfSiteBase, ENT_QUOTES, 'UTF-8'); ?>assets/images/bg/banner_crm2.webp"
+              fetchpriority="high">
+    <?php endif; ?>
     <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') === 'social-media-marketing.php'): ?>
 
         <link rel="stylesheet"
