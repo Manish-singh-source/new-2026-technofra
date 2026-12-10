@@ -228,6 +228,7 @@
         $currentPage !== 'index.php'
         && $currentPage !== ''
         && !$isSmmPage
+        && empty($optimizeDomainHosting)
     ):
     ?>
         <link rel="stylesheet" href="assets/css/style2.min.css">
@@ -254,7 +255,7 @@
 
     <!-- Make these async - only used for specific components -->
     <!-- Async for page speed; omitted when disabled or on social media marketing. -->
-    <?php if (empty($disableSwiper) && !$isSmmPage): ?>
+    <?php if (empty($optimizeDomainHosting) && empty($disableSwiper) && !$isSmmPage): ?>
         <link rel="stylesheet" href="assets/css/plugins/swiper-bundle.min.css" media="print" onload="this.media='all'">
         <noscript>
             <link rel="stylesheet" href="assets/css/plugins/swiper-bundle.min.css">
@@ -262,7 +263,7 @@
     <?php endif; ?>
 
     <!-- Async for page speed; omitted when disabled or on social media marketing. -->
-    <?php if (empty($disableLightGallery) && !$isSmmPage): ?>
+    <?php if (empty($optimizeDomainHosting) && empty($disableLightGallery) && !$isSmmPage): ?>
         <link rel="stylesheet" href="assets/css/plugins/lightgallery-bundle.min.css" media="print" onload="this.media='all'">
         <noscript>
             <link rel="stylesheet" href="assets/css/plugins/lightgallery-bundle.min.css">
@@ -279,6 +280,20 @@
             height: auto
         }
     </style>
+
+    <!-- adding this for page speed test -->
+    <?php if (basename($_SERVER['SCRIPT_NAME']) === 'domain-hosting.php'): ?>
+        <link
+            rel="preload"
+            as="image"
+            imagesrcset="
+                ./assets/images/domain-hosting/domain-hosting-480.webp 480w,
+                ./assets/images/domain-hosting/domain-hosting-768.webp 768w,
+                ./assets/images/domain-hosting/domain-hosting.webp 1024w
+            "
+            imagesizes="(max-width: 991px) calc(100vw - 30px), 50vw"
+            fetchpriority="high">
+    <?php endif; ?>
 
 </head>
 
