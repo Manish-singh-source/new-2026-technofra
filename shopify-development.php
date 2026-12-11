@@ -3,6 +3,7 @@ $pageTitle = 'Shopify Development Company in Mumbai | Technofra';
 $metaDescription = 'Technofra is a Shopify development company in Mumbai (Kandivali) offering custom Shopify website development, store setup & design. Get a free consultation.';
 // $metaKeywords = 'Shopify development company, Shopify development company in Mumbai, Shopify website development, Shopify experts India, Shopify development company in Mumbai for ecommerce brands, Shopify store setup services India, Shopify development company in Kandivali, shopify development services in mumbai, Shopify development companies, Shopify development services, Shopify website development, shopify web development company, Shopify agency, shopify web development agency, shopify website developer, Shopify ecommerce development';
 $bodyClass = 'hero-video-page';
+$disableShopifyStyle2 = true;
 include __DIR__ . '/header.php';
 ?>
 <style>
@@ -188,7 +189,7 @@ include __DIR__ . '/header.php';
     /* adding for Page speed test */
     /* Shopify hero heading image optimization */
     .gradient-title9 span {
-        background-image: url("assets/images/hero/shopify-text-1200-q85.webp");
+        background-image: url("assets/images/hero/shopify-text-1200-q70.webp");
     }
 
 
@@ -515,7 +516,7 @@ include __DIR__ . '/header.php';
                 <div class="swiper-slide">
                     <article class="portfolio-card">
                         <div class="portfolio-card__media">
-                            <img src="assets/images/project/wotm.webp" alt="WOTM Shopify store">
+                            <img loading="lazy" decoding="async" src="assets/images/project/wotm.webp" alt="WOTM Shopify store">
                         </div>
                         <div class="portfolio-card__body">
                             <span class="portfolio-card__tag">WOTM</span>
@@ -527,7 +528,7 @@ include __DIR__ . '/header.php';
                 <div class="swiper-slide">
                     <article class="portfolio-card">
                         <div class="portfolio-card__media">
-                            <img src="assets/images/project/ish.webp" alt="ISH Shopify store">
+                            <img loading="lazy" decoding="async" src="assets/images/project/ish.webp" alt="ISH Shopify store">
                         </div>
                         <div class="portfolio-card__body">
                             <span class="portfolio-card__tag">ISH</span>
@@ -539,7 +540,7 @@ include __DIR__ . '/header.php';
                 <div class="swiper-slide">
                     <article class="portfolio-card">
                         <div class="portfolio-card__media">
-                            <img src="assets/images/project/link-promtion.webp" alt="Link Promotions Shopify store">
+                            <img loading="lazy" decoding="async" src="assets/images/project/link-promtion.webp" alt="Link Promotions Shopify store">
                         </div>
                         <div class="portfolio-card__body">
                             <span class="portfolio-card__tag">Link Promotions</span>
@@ -551,7 +552,7 @@ include __DIR__ . '/header.php';
                 <div class="swiper-slide">
                     <article class="portfolio-card">
                         <div class="portfolio-card__media">
-                            <img src="assets/images/project/aeritx.webp" alt="Aeritx Shopify store">
+                            <img loading="lazy" decoding="async" src="assets/images/project/aeritx.webp" alt="Aeritx Shopify store">
                         </div>
                         <div class="portfolio-card__body">
                             <span class="portfolio-card__tag">Aeritx</span>
@@ -563,7 +564,7 @@ include __DIR__ . '/header.php';
                 <div class="swiper-slide">
                     <article class="portfolio-card">
                         <div class="portfolio-card__media">
-                            <img src="assets/images/project/karantelecom.webp" alt="Karantelecom Shopify store">
+                            <img loading="lazy" decoding="async" src="assets/images/project/karantelecom.webp" alt="Karantelecom Shopify store">
                         </div>
                         <div class="portfolio-card__body">
                             <span class="portfolio-card__tag">Karan Telecom</span>
@@ -575,7 +576,7 @@ include __DIR__ . '/header.php';
                 <div class="swiper-slide">
                     <article class="portfolio-card">
                         <div class="portfolio-card__media">
-                            <img src="assets/images/project/transhubtech.webp" alt="Transhub Tech Shopify store">
+                            <img loading="lazy" decoding="async" src="assets/images/project/transhubtech.webp" alt="Transhub Tech Shopify store">
                         </div>
                         <div class="portfolio-card__body">
                             <span class="portfolio-card__tag">Transhub Tech</span>
@@ -587,7 +588,7 @@ include __DIR__ . '/header.php';
                 <div class="swiper-slide">
                     <article class="portfolio-card">
                         <div class="portfolio-card__media">
-                            <img src="assets/images/project/urbon.webp" alt="Urbon Shopify store">
+                            <img loading="lazy" decoding="async" src="assets/images/project/urbon.webp" alt="Urbon Shopify store">
                         </div>
                         <div class="portfolio-card__body">
                             <span class="portfolio-card__tag">Urban</span>
@@ -599,7 +600,7 @@ include __DIR__ . '/header.php';
                 <div class="swiper-slide">
                     <article class="portfolio-card">
                         <div class="portfolio-card__media">
-                            <img src="assets/images/project/vp&son.webp" alt="VP & Son Shopify store">
+                            <img loading="lazy" decoding="async" src="assets/images/project/vp&son.webp" alt="VP & Son Shopify store">
                         </div>
                         <div class="portfolio-card__body">
                             <span class="portfolio-card__tag">VP & Son</span>

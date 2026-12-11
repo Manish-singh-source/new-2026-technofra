@@ -41,6 +41,12 @@
               href="<?php echo htmlspecialchars($tfSiteBase, ENT_QUOTES, 'UTF-8'); ?>assets/images/bg/banner_crm2.webp"
               fetchpriority="high">
     <?php endif; ?>
+    <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') === 'shopify-development.php'): ?>
+        <link rel="preload"
+              as="image"
+              href="<?php echo htmlspecialchars($tfSiteBase, ENT_QUOTES, 'UTF-8'); ?>assets/images/new/bannerbg.webp"
+              fetchpriority="high">
+    <?php endif; ?>
     <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') === 'social-media-marketing.php'): ?>
         <link rel="preload"
               href="assets/css/plugins/bootstrap.min.css"
@@ -170,6 +176,12 @@
               href="<?php echo htmlspecialchars($tfSiteBase, ENT_QUOTES, 'UTF-8'); ?>assets/images/bg/banner_crm2.webp"
               fetchpriority="high">
     <?php endif; ?>
+    <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') === 'shopify-development.php'): ?>
+        <link rel="preload"
+              as="image"
+              href="<?php echo htmlspecialchars($tfSiteBase, ENT_QUOTES, 'UTF-8'); ?>assets/images/new/bannerbg.webp"
+              fetchpriority="high">
+    <?php endif; ?>
     <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') === 'social-media-marketing.php'): ?>
 
         <link rel="stylesheet"
@@ -229,6 +241,7 @@
         && $currentPage !== ''
         && !$isSmmPage
         && empty($optimizeDomainHosting)
+        && empty($disableShopifyStyle2)
     ):
     ?>
         <link rel="stylesheet" href="assets/css/style2.min.css">
