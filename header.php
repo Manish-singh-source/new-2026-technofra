@@ -133,6 +133,13 @@
     }
     ?>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <?php if (!empty($preloadItInfraHero)): ?>
+        <link rel="preload"
+              as="image"
+              imagesrcset="assets/images/it-infrastructure/banner-mobile.webp 720w, assets/images/it-infrastructure/banner.webp 1024w"
+              imagesizes="(max-width: 767px) calc(100vw - 32px), 600px"
+              fetchpriority="high">
+    <?php endif; ?>
     <title><?php echo htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8'); ?></title>
     <?php if ($canonicalUrl !== false && $canonicalUrl !== ''): ?>
         <link rel="canonical" href="<?php echo htmlspecialchars($canonicalUrl, ENT_QUOTES, 'UTF-8'); ?>">
@@ -242,6 +249,7 @@
         && !$isSmmPage
         && empty($optimizeDomainHosting)
         && empty($disableShopifyStyle2)
+        && empty($disableStyle2)
     ):
     ?>
         <link rel="stylesheet" href="assets/css/style2.min.css">

@@ -2,7 +2,13 @@
 $pageTitle = 'IT Infrastructure Services in Mumbai | Technofra';
 $metaDescription = 'Technofra offers IT infrastructure solutions in Mumbai: server management, cloud infrastructure services, networking and IT support in Kandivali West.';
 $bodyClass = 'hero-video-page';
+$disableSwiper = true;
+$disableLightGallery = true;
+$disableStyle2 = true;
+$preloadItInfraHero = true;
+
 include __DIR__ . '/header.php';
+
 ?>
 
 <style>
@@ -1024,7 +1030,7 @@ include __DIR__ . '/header.php';
             <div class="col-lg-7">
                 <div class="it-infra-hero__visual">
                     <div class="it-infra-hero__image-wrap">
-                        <img src="assets/images/it-infrastructure/banner.png" alt="IT infrastructure hero visual" class="it-infra-hero__image">
+                        <img src="assets/images/it-infrastructure/banner.webp" srcset="assets/images/it-infrastructure/banner-mobile.webp 720w, assets/images/it-infrastructure/banner.webp 1024w" sizes="(max-width: 767px) calc(100vw - 32px), 600px" loading="eager" fetchpriority="high" decoding="async" alt="IT infrastructure hero visual" class="it-infra-hero__image" width="1024" height="1024">
                     </div>
                 </div>
             </div>
@@ -1078,7 +1084,7 @@ include __DIR__ . '/header.php';
                 <div class="col-lg-6">
                     <div class="it-infra-overview__visual">
                         <div class="it-infra-overview__image-wrap">
-                            <img src="assets/images/it-infrastructure/about.png" alt="Reliable IT infrastructure solutions" class="it-infra-overview__image">
+                            <img src="assets/images/it-infrastructure/about.webp" srcset="assets/images/it-infrastructure/about-mobile.webp 700w, assets/images/it-infrastructure/about.webp 1024w" sizes="(max-width: 767px) calc(100vw - 44px), 550px" loading="lazy" decoding="async" alt="Reliable IT infrastructure solutions" class="it-infra-overview__image" width="1024" height="1024">
                         </div>
                     </div>
                 </div>
@@ -1171,7 +1177,7 @@ include __DIR__ . '/header.php';
                     <div class="it-infra-services__ring"></div>
                     <div class="it-infra-services__platform"></div>
                     <div class="it-infra-services__image-wrap">
-                        <img src="assets/images/it-infrastructure/why.png" alt="Reliable IT infrastructure services" class="it-infra-services__image">
+                        <img src="assets/images/it-infrastructure/why.webp" srcset="assets/images/it-infrastructure/why-mobile.webp 360w, assets/images/it-infrastructure/why.webp 800w" sizes="(max-width: 767px) 180px, 400px" loading="lazy" decoding="async" alt="Reliable IT infrastructure services" class="it-infra-services__image" width="800" height="800">
                     </div>
                 </div>
 
@@ -1229,7 +1235,7 @@ include __DIR__ . '/header.php';
 
             <div class="it-infra-strategy__grid">
                 <div class="it-infra-strategy__card">
-                    <img src="assets/images/it-infrastructure/ii1.png" alt="Infrastructure planning" class="it-infra-strategy__visual">
+                    <img src="assets/images/it-infrastructure/ii1.webp" loading="lazy" decoding="async" alt="Infrastructure planning" class="it-infra-strategy__visual" width="800" height="800">
                     <div class="it-infra-strategy__step">01</div>
                     <h3>Infrastructure Planning</h3>
                     <div class="it-infra-strategy__line"></div>
@@ -1237,7 +1243,7 @@ include __DIR__ . '/header.php';
                 </div>
 
                 <div class="it-infra-strategy__card it-infra-strategy__card--active">
-                    <img src="assets/images/it-infrastructure/ii2.png" alt="Deployment and integration" class="it-infra-strategy__visual">
+                    <img src="assets/images/it-infrastructure/ii2.webp" loading="lazy" decoding="async" alt="Deployment and integration" class="it-infra-strategy__visual" width="800" height="800">
                     <div class="it-infra-strategy__step">02</div>
                     <h3>Deployment &amp; Integration</h3>
                     <div class="it-infra-strategy__line"></div>
@@ -1245,7 +1251,7 @@ include __DIR__ . '/header.php';
                 </div>
 
                 <div class="it-infra-strategy__card">
-                    <img src="assets/images/it-infrastructure/ii3.png" alt="Management and optimization" class="it-infra-strategy__visual">
+                    <img src="assets/images/it-infrastructure/ii3.webp" loading="lazy" decoding="async" alt="Management and optimization" class="it-infra-strategy__visual" width="800" height="800">
                     <div class="it-infra-strategy__step">03</div>
                     <h3>Management &amp; Optimization</h3>
                     <div class="it-infra-strategy__line"></div>
@@ -1264,7 +1270,7 @@ include __DIR__ . '/header.php';
 
             <div class="it-infra-strategy__grid">
                 <div class="it-infra-strategy__card">
-                    <img src="assets/images/it-infrastructure/ii1.png" alt="Infrastructure planning" class="it-infra-strategy__visual">
+                    <img src="assets/images/it-infrastructure/ii1.webp" loading="lazy" decoding="async" alt="Infrastructure planning" class="it-infra-strategy__visual" width="800" height="800">
                     <div class="it-infra-strategy__step">01</div>
                     <h3>Infrastructure Planning</h3>
                     <div class="it-infra-strategy__line"></div>
@@ -1272,7 +1278,7 @@ include __DIR__ . '/header.php';
                 </div>
 
                 <div class="it-infra-strategy__card it-infra-strategy__card--active">
-                    <img src="assets/images/it-infrastructure/ii2.png" alt="Deployment and integration" class="it-infra-strategy__visual">
+                    <img src="assets/images/it-infrastructure/ii2.webp" loading="lazy" decoding="async" alt="Deployment and integration" class="it-infra-strategy__visual" width="800" height="800">
                     <div class="it-infra-strategy__step">02</div>
                     <h3>Deployment &amp; Integration</h3>
                     <div class="it-infra-strategy__line"></div>
@@ -1280,7 +1286,7 @@ include __DIR__ . '/header.php';
                 </div>
 
                 <div class="it-infra-strategy__card">
-                    <img src="assets/images/it-infrastructure/ii3.png" alt="Management and optimisation" class="it-infra-strategy__visual">
+                    <img src="assets/images/it-infrastructure/ii3.webp" loading="lazy" decoding="async" alt="Management and optimisation" class="it-infra-strategy__visual" width="800" height="800">
                     <div class="it-infra-strategy__step">03</div>
                     <h3>Management &amp; Optimisation</h3>
                     <div class="it-infra-strategy__line"></div>
