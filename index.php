@@ -2963,8 +2963,8 @@ include __DIR__ . '/header.php'; ?>
             loop
             playsinline
             preload="metadata"
-            data-desktop-src="assets/images/new/Des-Banner.mp4"
-            data-mobile-src="assets/images/new/Mob-Banner.mp4">
+            data-desktop-src="assets/images/new/techno_des.mp4"
+            data-mobile-src="assets/images/new/techno_mob.mp4">
             <source type="video/mp4">
         </video>
         <div class="hero-overlay4"></div>
