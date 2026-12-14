@@ -2453,7 +2453,7 @@ include __DIR__ . '/header.php';
             <!-- LEFT COLUMN -->
             <div class="col-12 col-lg-6 ppc-left-col">
 
-                <h1 class="ppc-heading">Best SEO Services in Mumbai Focused on Business Results</h1>
+                <h2 class="ppc-heading">Best SEO Services in Mumbai Focused on Business Results</h2>    
                 <p class="ppc-desc">
                     SEO should be more than achieving higher rankings. The right strategy should help your business attract relevant users and turn organic visibility into enquiries and sales.
                 </p>
