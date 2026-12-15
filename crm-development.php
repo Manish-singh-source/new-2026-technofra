@@ -217,7 +217,7 @@ include __DIR__ . '/header.php';
                         <div class="tf-crm-showcase-copy">
                             <span class="tf-crm-showcase-icon" aria-hidden="true"><i class="fas fa-chart-line"></i></span>
                             <h2>Make Your CRM Part of a Bigger Growth Plan</h2>
-                            <p>A CRM works best when the leads flowing into it are strong. Many clients pair their CRM with our <a href="digital-marketing.php">Digital Marketing</a> services, from Search Engine Optimization (SEO) and <a href="social-media-marketing.php">Social Media Marketing</a> to <a href="content-marketing.php">Content Marketing</a>. We can also handle your <a href="domain-hosting.php">Domain &amp; Hosting</a> and <a href="it-infrastructure.php">IT Infrastructure</a>, so your CRM runs on a fast, secure setup.</p>
+                            <p>A CRM works best when the leads flowing into it are strong. Many clients pair their CRM with our <a href="digital-marketing.php">Digital Marketing</a> services, from Search Engine Optimization (SEO) and <a href="social-media-marketing.php">Social Media Marketing</a> to <a href="content-marketing.php">Content Marketing</a>. We can also handle your <a href="https://blueorbith.com/" target="_blank" rel="noopener">Domain &amp; Hosting</a> and <a href="https://gridinfinity.com/" target="_blank" rel="noopener">IT Infrastructure</a>, so your CRM runs on a fast, secure setup.</p>
                         </div>
                         <div class="tf-crm-showcase-media tf-crm-showcase-media--contain tf-crm-showcase-media--glow">
                             <img src="assets/images/new/digitalmarketing-banner.webp" alt="Digital marketing services including SEO, social media, paid ads and lead generation" width="1000" height="750" loading="lazy">
@@ -347,11 +347,11 @@ include __DIR__ . '/header.php';
                         <p>
                             We handle the full setup of crm in cloud computing,
                             including secure
-                            <a href="https://technofra.com/domain-hosting.php">
+                            <a href="https://blueorbith.com/" target="_blank" rel="noopener">
                                 domain and hosting</a>.
                             For businesses that need the CRM on their own premises,
                             our
-                            <a href="https://technofra.com/it-infrastructure.php">
+                            <a href="https://gridinfinity.com/" target="_blank" rel="noopener">
                                 IT infrastructure team</a>
                             can set up a private server instead.
                         </p>

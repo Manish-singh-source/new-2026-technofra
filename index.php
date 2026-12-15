@@ -3161,7 +3161,7 @@ include __DIR__ . '/header.php'; ?>
                 <article class="technofra-service-card">
                     <div class="service-card-icon"><i class="fa-solid fa-server" aria-hidden="true"></i></div>
                     <h3>Domain &amp; Hosting</h3>
-                    <p>Secure domains, reliable hosting, and dependable support for your online presence.</p><a class="service-card-link" href="domain-hosting.php">Explore More <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    <p>Secure domains, reliable hosting, and dependable support for your online presence.</p><a class="service-card-link" href="https://blueorbith.com/" target="_blank" rel="noopener">Explore More <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
                 </article>
             </div>
         </div>

@@ -517,8 +517,8 @@ $offcanvasLogoUrl = 'assets/images/new/logo.png?v=' . $logoAssetVersion;
                 <li><a href='content-marketing-company-mumbai/'>Content Marketing</a></li>
                 <li><a href='https://markidentitiez.com/' target="_blank">Branding</a></li>
                 <li><a href='ui-ux-design-services-mumbai/'>UI/UX</a></li>
-                <li><a href='domain-hosting.php'>Domain & Hosting</a></li>
-                <li><a href="it-infrastructure.php">IT Infrastructure</a></li>
+                <li><a href="https://blueorbith.com/" target="_blank" rel="noopener">Domain & Hosting</a></li>
+                <li><a href="https://gridinfinity.com/" target="_blank" rel="noopener">IT Infrastructure</a></li>
             </ul>
         </li>
         <li><a href='portfolios.php'>Portfolio</a></li>
@@ -619,8 +619,8 @@ $offcanvasLogoUrl = 'assets/images/new/logo.png?v=' . $logoAssetVersion;
                                     <div class="mega-menu-group">
                                         <h4 class="mega-menu-heading">Hosting & IT Services</h4>
                                         <ul class="mega-menu-list">
-                                            <li><a href='domain-hosting.php'><span class="mega-menu-icon"><i class="fa-solid fa-server"></i></span><span>Domain & Hosting</span></a></li>
-                                            <li><a href="it-infrastructure.php"><span class="mega-menu-icon"><i class="fa-solid fa-cloud"></i></span><span>IT Infrastructure</span></a></li>
+                                            <li><a href="https://blueorbith.com/" target="_blank" rel="noopener"><span class="mega-menu-icon"><i class="fa-solid fa-server"></i></span><span>Domain & Hosting</span></a></li>
+                                            <li><a href="https://gridinfinity.com/" target="_blank" rel="noopener"><span class="mega-menu-icon"><i class="fa-solid fa-cloud"></i></span><span>IT Infrastructure</span></a></li>
                                         </ul>
                                     </div>
                                 </li>
@@ -760,8 +760,8 @@ $offcanvasLogoUrl = 'assets/images/new/logo.png?v=' . $logoAssetVersion;
                                             <div class="mega-menu-group">
                                                 <h4 class="mega-menu-heading">Hosting & IT Services</h4>
                                                 <ul class="mega-menu-list">
-                                                    <li><a href='domain-hosting.php'><span class="mega-menu-icon"><i class="fa-solid fa-server"></i></span><span>Domain & Hosting</span></a></li>
-                                                    <li><a href="it-infrastructure.php"><span class="mega-menu-icon"><i class="fa-solid fa-cloud"></i></span><span>IT Infrastructure</span></a></li>
+                                                    <li><a href="https://blueorbith.com/" target="_blank" rel="noopener"><span class="mega-menu-icon"><i class="fa-solid fa-server"></i></span><span>Domain & Hosting</span></a></li>
+                                                    <li><a href="https://gridinfinity.com/" target="_blank" rel="noopener"><span class="mega-menu-icon"><i class="fa-solid fa-cloud"></i></span><span>IT Infrastructure</span></a></li>
                                                 </ul>
                                             </div>
                                         </li>
